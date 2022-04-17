@@ -40,25 +40,17 @@
             <div class="container-fluid">
               <div class="row">
                 <div class="col-xl-12">
-                  <div
-                    class="d-flex justify-content-between flex-wrap align-items-center"
-                  >
+                  <div class="d-flex justify-content-between flex-wrap align-items-center">
                     <div class="header-info-left">
-                      <ul>
-                        <li>Location: 76/A, Kings road, NY</li>
-                        <li>Mail Us: [email]@email.com</li>
-                      </ul>
+                      <p class="text-white">Conselho Superior de Magistratura Judicial</p>
                     </div>
                     <div class="header-info-right">
                       <ul class="header-social">
-                        <li>
-                          <a href="#"><i class="fab fa-facebook"></i></a>
-                        </li>
-                        <li>
-                          <a href="#"><i class="fab fa-twitter"></i></a>
-                        </li>
-                        
-                     
+                        <li><a href="javascript:trocarIdioma('pt')" data-toggle="tooltip" title="Português"><img
+                              src="assets/img/flag/pt.png" alt="" width="20"></a></li>
+                        <li><a href="javascript:trocarIdioma('en')" data-toggle="tooltip" title="Inglês"><img
+                              src="assets/img/flag/uk.png" alt="" width="20"></a></li>
+  
                       </ul>
                     </div>
                   </div>
@@ -66,48 +58,38 @@
               </div>
             </div>
           </div>
+  
           <div class="header-bottom header-sticky">
             <div class="container-fluid">
-              <div
-                class="d-flex align-items-center justify-content-between flex-wrap position-relative"
-              >
+  
+              <div class="d-flex align-items-center justify-content-between flex-wrap position-relative">
                 <div class="left-side d-flex align-items-center">
-                  <div class="logo">
+                  <div class="logo my-2">
                     <a href="index.html">
-                      <img
-                        src="assets/img/logo/xlogo.png.pagespeed.ic.vA9YnNrkYf.png"
-                        alt=""
-                    /></a>
-                  </div>
-
-                  <div class="main-menu d-none d-lg-block">
-                    <nav>
-                      <ul id="navigation">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="practice.html">Practice Area</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li>
-                          <a href="blog.html">Blog</a>
-                          <ul class="submenu">
-                            <li><a href="blog.html">Blog</a></li>
-                            <li>
-                              <a href="blog_details.html">Blog Details</a>
-                            </li>
-                            <li><a href="elements.html">Elements</a></li>
-                          </ul>
-                        </li>
-                        <li><a href="contact.html">Contact</a></li>
-                      </ul>
-                    </nav>
+                      <img src="assets/img/logo/logo.png" alt="" width="50" /></a>
                   </div>
                 </div>
-                <div class="header-right-btn f-right ml-15">
-                  <a href="#" class="btn_2">Make An Appointment</a>
-                  <a href="#" class="header-btn2"
-                    >Call Us: <span> +1 (78) 673 3567</span></a
-                  >
+                <div class="right-side main-menu d-none d-lg-block">
+                  <nav>
+                    <ul id="navigation">
+                      <li><a href="index.html">Home</a></li>
+                      <li>
+                        <a href="#">O Conselho</a>
+                        <ul class="submenu">
+                          <li><a href="#"></a></li>
+                          <li><a href="#">Estrutura e Funcionamento</a></li>
+                          <li><a href="#">Serviços de Apoio</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="blog.html">Notícias</a></li>
+                      <li><a href="#">Publicações</a></li>
+                      <li><a href="contact.html">Contactos</a></li>
+                    </ul>
+                  </nav>
                 </div>
-
+  
+  
                 <div class="col-12">
                   <div class="mobile_menu d-block d-lg-none"></div>
                 </div>
@@ -415,79 +397,85 @@
         </div>
       </div>
     </main>
+  
     <footer>
       <div class="footer-wrappper">
         <div class="footer-area footer-padding">
           <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-xl-8 col-lg-10">
-                <div class="single-footer-caption text-center">
-                  <div class="single-footer-caption mb-30">
-                    <div class="footer-logo mb-15">
-                      <a href="index.html"
-                        ><img
-                          src="assets/img/logo/xlogo2_footer.png.pagespeed.ic.n3snmwKgv3.png"
-                          alt=""
-                      /></a>
-                    </div>
-                    <div class="footer-tittle">
-                      <div class="footer-pera">
-                        <p>
-                          Bring to the table win-win survival strategies to
-                          ensure proactive domination. At the end of the day,
-                          going forward, a new normal that has evolved from
-                          generation.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+            <div class="footer-menu">
+              <div class="row">
+                <div class="col-md-6 col-lg-3">
+                  <img src="assets/img/logo/logo.png" width="100" alt="">
+                  <p class="mt-4">Lorem ipsum dolor sit amet.
+                    Lorem ipsum dolor sit amet.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
                 </div>
-
-                <div class="footer-menu">
-                  <nav>
+                <div class="col-md-6 col-lg-3">
+                  <h4 class="text-white">Informações</h4>
+  
+                  <ul>
+                    <li><a href="{{ route('site.news') }}">Notícias</a></li>
+                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+  
+                  </ul>
+  
+                </div>
+                <div class="col-md-6 col-lg-3">
+                  <h4 class="text-white">Informações</h4>
+                  <p>
                     <ul>
-                      <li><a href="index.html">Home</a></li>
-                      <li><a href="practice.html">Practice Area</a></li>
-                      <li><a href="about.html">About</a></li>
-                      <li><a href="blog.html">Blog</a></li>
-                      <li><a href="contact.html">Contact</a></li>
+                      <li><a href="{{ route('site.news') }}">Notícias</a></li>
+  
+                      <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                      <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                      <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
                     </ul>
-                  </nav>
+                  </p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                  <h4 class="text-white">Links Úteis</h4>
+                  <p>
+  
+                    <ul>
+  
+                      <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                      <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                      <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                      <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+  
+                    </ul>
+                  </p>
                 </div>
               </div>
             </div>
           </div>
         </div>
-
+  
         <div class="footer-bottom-area">
           <div class="container">
             <div class="bottom-top">
               <div class="row">
                 <div class="col-xl-12">
-                  <div
-                    class="d-flex justify-content-between flex-wrap align-items-center"
-                  >
+                  <div class="d-flex justify-content-between flex-wrap align-items-center">
                     <div class="footer-info-left d-none d-lg-block">
                       <ul>
-                        <li>Call Us: +1 (78) 673 3567</li>
-                        <li>
-                          email@email.com
-                        </li>
+                        <li>Telefone: +244 222 000 000</li>
+                        <li>Email: geral@csmj.ao</li>
                       </ul>
                     </div>
                     <div class="footer-info-right">
                       <ul class="footer-social">
-                        <li>
-                          <a href="#"><i class="fab fa-facebook"></i></a>
-                        </li>
-                        <li>
-                          <a href="#"><i class="fab fa-twitter"></i></a>
-                        </li>
-                        
-                     
+  
+                        <li><a href="javascript:trocarIdioma('pt')" data-toggle="tooltip" title="Português"><img
+                              src="assets/img/flag/pt.png" alt="" width="20"></a></li>
+                        <li><a href="javascript:trocarIdioma('en')" data-toggle="tooltip" title="Inglês"><img
+                              src="assets/img/flag/uk.png" alt="" width="20"></a></li>
+  
                       </ul>
                     </div>
-                    <a href="#" class="btn_1">Make An Appointment</a>
                   </div>
                 </div>
               </div>
@@ -497,23 +485,8 @@
                 <div class="col-xl-12">
                   <div class="footer-copy-right text-center">
                     <p>
-                      Copyright &copy;
-                     
-                      <script>
-                        document.write(new Date().getFullYear());
-                      </script>
-                      All rights reserved | This template is made with
-                      <i
-                        class="fa fa-heart color-danger"
-                        aria-hidden="true"
-                      ></i>
-                      by
-                      <a
-                        href="https://colorlib.com"
-                        target="_blank"
-                        rel="nofollow noopener"
-                        >Colorlib</a
-                      >
+                      Conselho Superior de Magistratura Judicial © Todos Direitos Reservados | By
+                      <a href="https://www.infosi.gov.ao/">INFOSI</a>
                     </p>
                   </div>
                 </div>
@@ -523,6 +496,7 @@
         </div>
       </div>
     </footer>
+  
 
     <div id="back-top">
       <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>

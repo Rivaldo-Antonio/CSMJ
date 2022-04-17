@@ -26,7 +26,7 @@ h6 {
 
 p {
     font-family: "Roboto", sans-serif;
-    color: #fff;
+    color: #2d0000;
     font-size: 16px;
     line-height: 30px;
     margin-bottom: 15px;
@@ -608,7 +608,7 @@ hr {
 }
 
 .header-btn2 span {
-    color: #b40000;
+    color: #2D0000;
     font-family: "Roboto", sans-serif;
     font-size: 16px;
     border-bottom: 1px dotted rgba(180, 0, 0, .3);
@@ -773,8 +773,8 @@ hr {
 }
 
 .btn_2:hover {
-    background-color: #b40000;
-    border: 1px solid #b40000;
+    background-color: #2D0000;
+    border: 1px solid #2D0000;
     color: #fff!important
 }
 
@@ -792,25 +792,25 @@ hr {
 
 .boxed-btn {
     background: #fff;
-    color: #b40000!important;
+    color: #2D0000!important;
     display: inline-block;
     padding: 18px 44px;
     font-family: "Baskervville", serif;
     font-size: 14px;
     font-weight: 400;
     border: 0;
-    border: 1px solid #b40000;
+    border: 1px solid #2D0000;
     letter-spacing: 1px;
     text-align: center;
-    color: #b40000;
+    color: #2D0000;
     text-transform: uppercase;
     cursor: pointer
 }
 
 .boxed-btn:hover {
-    background: #b40000;
+    background: #2D0000;
     color: #fff!important;
-    border: 1px solid #b40000
+    border: 1px solid #2D0000
 }
 
 .boxed-btn:focus {
@@ -956,7 +956,7 @@ hr {
 }
 
 .header-area .main-header .main-menu {
-    margin-left: 60px
+    margin-left: 60px;
 }
 
 @media only screen and (min-width:1200px) and (max-width:1400px) {
@@ -1024,11 +1024,11 @@ hr {
     -ms-transition: all .4s ease-out 0s;
     -o-transition: all .4s ease-out 0s;
     transition: all .4s ease-out 0s;
-    background: #b40000
+    background: #2D0000
 }
 
 .header-area .main-header .main-menu ul>li:hover>a {
-    color: #b40000
+    color: #2D0000
 }
 
 .header-area .main-header .main-menu ul>li:hover>a::after {
@@ -1081,7 +1081,7 @@ hr {
 }
 
 .header-area .main-header .main-menu ul ul.submenu>li>a:hover {
-    color: #b40000;
+    color: #2D0000;
     background: none
 }
 
@@ -1468,7 +1468,7 @@ hr {
 }
 
 .our-practice-area .single-services1 .services-cap h5 a:hover {
-    color: #b40000
+    color: #2D0000
 }
 
 .our-practice-area .single-services1 .services-cap p {
@@ -1484,7 +1484,7 @@ hr {
 }
 
 .our-practice-area .single-services1:hover .services-ion span {
-    color: #b40000
+    color: #2D0000
 }
 
 .form-wrapper {
@@ -1804,7 +1804,7 @@ hr {
 .single-services .services-caption span {
     margin-bottom: 15px;
     line-height: 13px;
-    color: #b40000;
+    color: #2D0000;
     font-weight: 400;
     font-size: 16px;
     display: block
@@ -1818,7 +1818,7 @@ hr {
 }
 
 .single-services .services-caption h3 a:hover {
-    color: #b40000
+    color: #2D0000
 }
 
 @media only screen and (min-width:768px) and (max-width:991px) {
@@ -1872,7 +1872,7 @@ hr {
     width: 194px;
     height: 171px;
     padding: 18px 10px;
-    background: #b40000;
+    background: #2D0000;
     text-align: center
 }
 
@@ -1903,7 +1903,7 @@ hr {
 }
 
 .about-low-area .experience span {
-    color: #b40000;
+    color: #2D0000;
     font-size: 60px;
     font-weight: 500
 }
@@ -2012,7 +2012,7 @@ hr {
 
 .contact-wrappers .wantToWork-caption h2 {
     font-family: "Roboto", sans-serif;
-    color: #b40000;
+    color: #2D0000;
     font-size: 24px;
     line-height: 1.5;
     margin-bottom: 27px;
@@ -2350,7 +2350,7 @@ hr {
 }
 
 .want-wrapper .btn2 {
-    background: #b40000;
+    background: #2D0000;
     color: #ffff;
     font-size: 18px;
     font-weight: 700;
@@ -2400,27 +2400,30 @@ hr {
 }
 
 .footer-wrappper {
-    background: #2d0000
+    background: #2d0000;
+    padding: 30px 88px 0 88px;
 }
 
 .footer-wrappper .footer-area .footer-pera p {
     color: #fff;
-    font-size: 18px;
-    margin-bottom: 21px;
-    line-height: 1.8;
-    font-weight: 300
+    font-size: 14px;
+    margin-bottom: 19px;
+    line-height: 1.8
+}
+.footer-wrappper .footer-area .footer-menu h4 {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 30px;
+    font-weight: bold
 }
 
 .footer-wrappper .footer-area .footer-menu {
-    text-align: center;
+    text-align: left;
     margin-bottom: 28px
 }
 
 .footer-wrappper .footer-area .footer-menu ul>li {
-    display: inline-block;
-    position: relative;
-    z-index: 1;
-    margin: 0 14px
+    margin-bottom: 15px
 }
 
 .footer-wrappper .footer-area .footer-menu ul>li:last-child {
@@ -2442,17 +2445,9 @@ hr {
 .footer-wrappper .footer-area .footer-menu ul>li a {
     font-family: "Roboto", sans-serif;
     color: #fff;
-    font-weight: 400;
-    padding: 29px 7px;
-    display: block;
+    font-weight: 300;
     font-size: 18px;
-    -webkit-transition: all .3s ease-out 0s;
-    -moz-transition: all .3s ease-out 0s;
-    -ms-transition: all .3s ease-out 0s;
-    -o-transition: all .3s ease-out 0s;
-    transition: all .3s ease-out 0s;
-    text-transform: capitalize;
-    position: relative
+    text-decoration: underline transparent
 }
 
 @media only screen and (min-width:992px) and (max-width:1199px) {
@@ -2468,7 +2463,8 @@ hr {
 }
 
 .footer-wrappper .footer-area .footer-menu ul>li:hover>a {
-    color: #ff6f00
+    color: #ff6f00;
+    text-decoration: underline;
 }
 
 .footer-wrappper .footer-bottom-area .bottom-top {
@@ -2584,7 +2580,7 @@ hr {
 }
 
 .footer-wrappper .footer-bottom-area .footer-border .footer-copy-right p a:hover {
-    color: #b40000
+    color: #fff
 }
 
 .blog_area a {
@@ -2593,14 +2589,6 @@ hr {
     transition: .4s
 }
 
-.blog_area a:hover,
-.blog_area a :hover {
-    background: -webkit-linear-gradient(131deg, #b40000 0%, #b40000 99%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-decoration: none;
-    transition: .4s
-}
 
 .blog_item {
     margin-bottom: 50px
@@ -2626,7 +2614,7 @@ hr {
 }
 
 .blog_details a:hover {
-    color: #b40000
+    color: #2D0000
 }
 
 .blog_details h2 {
@@ -2684,7 +2672,7 @@ hr {
     left: 10px;
     display: block;
     color: #fff;
-    background-color: #b40000;
+    background-color: #2D0000;
     padding: 8px 15px;
     border-radius: 5px
 }
@@ -2766,7 +2754,7 @@ hr {
 }
 
 .blog_right_sidebar .search_widget .input-group button {
-    background: #b40000;
+    background: #2D0000;
     border-left: 0;
     border: 1px solid #f0e9ff;
     padding: 12px 15px;
@@ -2884,7 +2872,7 @@ hr {
 }
 
 .blog_right_sidebar .tag_cloud_widget ul li a:hover {
-    background: #b40000;
+    background: #2D0000;
     color: #fff!important;
     -webkit-text-fill-color: #fff;
     text-decoration: none;
@@ -3069,7 +3057,7 @@ hr {
 }
 
 .single-post-area .blog-author a:hover {
-    color: #b40000
+    color: #2D0000
 }
 
 .single-post-area .blog-author p {
