@@ -4579,3 +4579,14 @@ del {
 .switch-wrap {
     margin-bottom: 10px
 }
+
+.single-slide{
+
+}
+
+.single-slide{
+    width: 100%;
+    height: 500px;
+    object-fit:cover;
+    object-position: center center;
+}
