@@ -34,55 +34,67 @@
   <header>
     <div class="header-area">
       <div class="main-header">
-        <div class="header-top d-none d-sm-block">
-          <div class="container-fluid">
-            <div class="row">
-              <div class="col-xl-12">
-                <div class="d-flex justify-content-between flex-wrap align-items-center">
-                  <div class="header-info-left">
-                    <p>Conselho Superior de Magistratura Judicial</p>
-                  </div>
-                  <div class="header-info-right">
-                    <ul class="header-social">
-                      <li><a href="javascript:trocarIdioma('pt')" data-toggle="tooltip" title="Português"><img
-                            src="assets/img/flag/pt.png" alt="" width="20"></a></li>
-                      <li><a href="javascript:trocarIdioma('en')" data-toggle="tooltip" title="Inglês"><img
-                            src="assets/img/flag/uk.png" alt="" width="20"></a></li>
+   
+        <div class="header-bottom header-sticky" style="background-color: #951c12;">
+          <div class="container-fluid" >
 
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="header-bottom header-sticky">
-          <div class="container-fluid">
-
-            <div class="d-flex align-items-center justify-content-between flex-wrap position-relative">
+            <div class="d-flex align-items-center justify-content-between flex-wrap position-relative" >
               <div class="left-side d-flex align-items-center">
                 <div class="logo my-2">
                   <a href="index.html">
-                    <img src="assets/img/logo/logo.png" alt="" width="50" /></a>
+                    <img src="assets/img/logo/icon-cmj.png" alt="" width="250" /></a>
                 </div>
               </div>
               <div class="right-side main-menu d-none d-lg-block">
                 <nav>
                   <ul id="navigation">
                     <li><a href="index.html">Home</a></li>
-                    <li>
-                      <a href="#">O Conselho</a>
+                    <li><a href="#">CSMJ</a>
                       <ul class="submenu">
-                        <li><a href="#"></a></li>
-                        <li><a href="#">Estrutura e Funcionamento</a></li>
-                        <li><a href="#">Serviços de Apoio</a></li>
+                        <li><a href="#">Membros</a>
+                          <ul class="submenu">
+                            <li><a href="#">Presidente</a></li>
+                            <li><a href="#">Vogais</a></li>
+                            <li><a href="#">Secretariado Exectivo</a></li>
+                            <li><a href="#">Documentação</a>
+                              <ul class="submenu">
+                                <li><a href="#">Plenário / Deliberações</a></li>
+                                <li><a href="#">Comissão Permante / Deliberações</a></li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
                       </ul>
                     </li>
 
-                    <li><a href="blog.html">Notícias</a></li>
-                    <li><a href="#">Publicações</a></li>
-                    <li><a href="contact.html">Contactos</a></li>
+                    <li><a href="blog.html">Noticias</a></li>
+                    <li><a href="#">Tribunais</a>
+                      <ul class="submenu">
+                        <li><a href="#">Tribunal Supremo</a></li>
+                        <li><a href="#">Tibunal da Relação</a></li>
+                        <li><a href="#">Tribunal da 1ª Instância</a></li>
+                      </ul>
+                    </li>
+
+                    <li><a href="#">Jurisprudencia</a></li>
+
+                    <li><a href="">Actividades</a>
+                      <ul class="submenu">
+                        <li><a href="#">Comunicação</a>
+                          <ul class="submenu">
+                            <li><a href="#">Comunicados </a></li>
+                            <li><a href="#">Circulares</a></li>
+                            <li><a href="#">Intervenções e Mensagens</a></li>
+                            <li><a href="#">Actividade Inspectiva</a></li>
+                            <li><a href="#">Calendário de Actividades</a></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+
+                    <li><a href="contact.html">Espaço Utente</a>
+                      
+                    </li>
                   </ul>
                 </nav>
               </div>
@@ -213,8 +225,8 @@
         <div class="container">
           <div class="footer-menu">
             <div class="row">
-              <div class="col-md-6 col-lg-3">
-                <img src="assets/img/logo/logo.png" width="100" alt="">
+              <div class="col-md-6 col-lg-3 text-center">
+                <img src="assets/img/logo/icon-cmj.png" width="300" alt="">
                 <p class="mt-4">Lorem ipsum dolor sit amet.
                   Lorem ipsum dolor sit amet.
                   Lorem ipsum dolor sit amet consectetur adipisicing elit.
@@ -235,27 +247,27 @@
               <div class="col-md-6 col-lg-3">
                 <h4 class="text-white">Informações</h4>
                 <p>
-                  <ul>
-                    <li><a href="{{ route('site.news') }}">Notícias</a></li>
+                <ul>
+                  <li><a href="{{ route('site.news') }}">Notícias</a></li>
 
-                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
-                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
-                    <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
-                  </ul>
+                  <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a href="{{ route('site.gallery') }}">Galerias</a></li>
+                </ul>
                 </p>
               </div>
               <div class="col-md-6 col-lg-3">
                 <h4 class="text-white">Links Úteis</h4>
                 <p>
 
-                  <ul>
+                <ul>
 
-                    <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
-                    <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
-                    <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
-                    <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
+                  <li><a target="_blank" href="{{ route('site.gallery') }}">Galerias</a></li>
 
-                  </ul>
+                </ul>
                 </p>
               </div>
             </div>
@@ -305,6 +317,7 @@
       </div>
     </div>
   </footer>
+
 
 
   <div id="back-top">

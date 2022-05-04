@@ -17,7 +17,7 @@ h4,
 h5,
 h6 {
     font-family: "Baskervville", serif;
-    color: #2d0000;
+    color: #951c12;
     margin-top: 0;
     font-style: normal;
     font-weight: 500;
@@ -26,7 +26,7 @@ h6 {
 
 p {
     font-family: "Roboto", sans-serif;
-    color: #2d0000;
+    color: #000;
     font-size: 16px;
     line-height: 30px;
     margin-bottom: 15px;
@@ -464,7 +464,7 @@ hr {
 }
 
 .section-tittle h2 {
-    color: #2d0000;
+    color: #951c12;
     font-size: 46px;
     display: block;
     font-weight: 400;
@@ -517,7 +517,7 @@ hr {
 .section-tittle h3 {
     font-size: 24px;
     font-weight: 400;
-    color: #2d0000;
+    color: #951c12;
     line-height: 1.4
 }
 
@@ -586,7 +586,7 @@ hr {
 }
 
 .browse-btn {
-    color: #2d0000!important;
+    color: #951c12!important;
     font-weight: 500;
     font-size: 16px;
     position: relative;
@@ -611,13 +611,13 @@ hr {
     padding: 20px 0!important;
     font-size: 18px!important;
     font-weight: 400!important;
-    color: #2d0000;
+    color: #951c12;
     font-family: "Roboto", sans-serif;
     margin-left: 26px
 }
 
 .header-btn2 span {
-    color: #2D0000;
+    color: #951c12;
     font-family: "Roboto", sans-serif;
     font-size: 16px;
     border-bottom: 1px dotted rgba(180, 0, 0, .3);
@@ -782,8 +782,8 @@ hr {
 }
 
 .btn_2:hover {
-    background-color: #2D0000;
-    border: 1px solid #2D0000;
+    background-color: #951c12;
+    border: 1px solid #951c12;
     color: #fff!important
 }
 
@@ -801,25 +801,25 @@ hr {
 
 .boxed-btn {
     background: #fff;
-    color: #2D0000!important;
+    color: #951c12!important;
     display: inline-block;
     padding: 18px 44px;
     font-family: "Baskervville", serif;
     font-size: 14px;
     font-weight: 400;
     border: 0;
-    border: 1px solid #2D0000;
+    border: 1px solid #951c12;
     letter-spacing: 1px;
     text-align: center;
-    color: #2D0000;
+    color: #951c12;
     text-transform: uppercase;
     cursor: pointer
 }
 
 .boxed-btn:hover {
-    background: #2D0000;
+    background: #951c12;
     color: #fff!important;
-    border: 1px solid #2D0000
+    border: 1px solid #951c12
 }
 
 .boxed-btn:focus {
@@ -831,7 +831,8 @@ hr {
 }
 
 .header-area .header-top {
-    background: #2e0000;
+    background: #fff;
+    color: #951c12;
     padding: 13px 88px
 }
 
@@ -999,7 +1000,7 @@ hr {
 
 .header-area .main-header .main-menu ul>li a {
     font-family: "Roboto", sans-serif;
-    color: #2d0000;
+    color: #fff;
     font-weight: 400;
     padding: 29px 7px;
     display: block;
@@ -1033,11 +1034,11 @@ hr {
     -ms-transition: all .4s ease-out 0s;
     -o-transition: all .4s ease-out 0s;
     transition: all .4s ease-out 0s;
-    background: #2D0000
+    background: #951c12
 }
 
 .header-area .main-header .main-menu ul>li:hover>a {
-    color: #2D0000
+    color: #ff6f00;
 }
 
 .header-area .main-header .main-menu ul>li:hover>a::after {
@@ -1080,7 +1081,7 @@ hr {
 .header-area .main-header .main-menu ul ul.submenu>li>a {
     padding: 6px 10px!important;
     font-size: 17px;
-    color: #2d0000;
+    color: #951c12;
     font-weight: 400;
     text-transform: capitalize
 }
@@ -1090,7 +1091,7 @@ hr {
 }
 
 .header-area .main-header .main-menu ul ul.submenu>li>a:hover {
-    color: #2D0000;
+    color: #951c12;
     background: none
 }
 
@@ -1233,7 +1234,8 @@ hr {
 
 .slider-bg1 {
     background-image: url(../img/hero/naom_5d53f2b5011b3.jpg);
-    height: 700px;
+    height: 400px;
+    width: 100%;
 }
 
 .slider-bg6 {
@@ -1254,7 +1256,7 @@ hr {
     font-size: 14px;
     line-height: 1.2;
     font-weight: 300;
-    color: #2d0000;
+    color: #951c12;
     margin-bottom: 20px;
     display: inline-block;
     background: #fff;
@@ -1467,7 +1469,7 @@ hr {
     margin-bottom: 12px;
     font-weight: 400;
     display: block;
-    color: #2d0000!important
+    color: #951c12!important
 }
 
 @media only screen and (min-width:576px) and (max-width:767px) {
@@ -1477,7 +1479,7 @@ hr {
 }
 
 .our-practice-area .single-services1 .services-cap h5 a:hover {
-    color: #2D0000
+    color: #951c12
 }
 
 .our-practice-area .single-services1 .services-cap p {
@@ -1493,11 +1495,11 @@ hr {
 }
 
 .our-practice-area .single-services1:hover .services-ion span {
-    color: #2D0000
+    color: #951c12
 }
 
 .form-wrapper {
-    background: #2d0000;
+    background: #951c12;
     padding: 44px 60px 46px 60px;
 }
 
@@ -1776,7 +1778,7 @@ hr {
     position: relative;
     background: #fff;
     width: 100%;
-    padding: 33px 30px 16px 32px;
+    padding: 20px 20px 10px 10px;
 }
 
 @media only screen and (min-width:992px) and (max-width:1199px) {
@@ -1813,21 +1815,21 @@ hr {
 .single-services .services-caption span {
     margin-bottom: 15px;
     line-height: 13px;
-    color: #2D0000;
+    color: #951c12;
     font-weight: 400;
     font-size: 16px;
     display: block
 }
 
 .single-services .services-caption h3 a {
-    color: #2d0000;
+    color: #951c12;
     font-weight: 400;
     font-size: 24px;
     display: block
 }
 
 .single-services .services-caption h3 a:hover {
-    color: #2D0000
+    color: #951c12
 }
 
 @media only screen and (min-width:768px) and (max-width:991px) {
@@ -1881,7 +1883,7 @@ hr {
     width: 194px;
     height: 171px;
     padding: 18px 10px;
-    background: #2D0000;
+    background: #951c12;
     text-align: center
 }
 
@@ -1912,7 +1914,7 @@ hr {
 }
 
 .about-low-area .experience span {
-    color: #2D0000;
+    color: #951c12;
     font-size: 60px;
     font-weight: 500
 }
@@ -1982,7 +1984,7 @@ hr {
 .about-low-area .about-bottom span {
     font-size: 20px;
     margin-bottom: 2px;
-    color: #2d0000;
+    color: #951c12;
     display: inline-block
 }
 
@@ -2021,7 +2023,7 @@ hr {
 
 .contact-wrappers .wantToWork-caption h2 {
     font-family: "Roboto", sans-serif;
-    color: #2D0000;
+    color: #951c12;
     font-size: 24px;
     line-height: 1.5;
     margin-bottom: 27px;
@@ -2031,7 +2033,7 @@ hr {
 .contact-wrappers .wantToWork-caption p {
     font-weight: 400;
     font-size: 24px;
-    color: #2d0000;
+    color: #951c12;
     margin-bottom: 15px
 }
 
@@ -2251,7 +2253,7 @@ hr {
     bottom: 0;
     left: 0;
     right: 0;
-    background: #2d0000;
+    background: #951c12;
     z-index: -1
 }
 
@@ -2292,7 +2294,7 @@ hr {
 .want-wrapper .wantToWork-area .wantToWork-caption p {
     font-size: 16px;
     margin-bottom: 0;
-    color: #2d0000;
+    color: #951c12;
     font-weight: 300
 }
 
@@ -2359,7 +2361,7 @@ hr {
 }
 
 .want-wrapper .btn2 {
-    background: #2D0000;
+    background: #951c12;
     color: #ffff;
     font-size: 18px;
     font-weight: 700;
@@ -2409,7 +2411,7 @@ hr {
 }
 
 .footer-wrappper {
-    background: #2d0000;
+    background: #951c12;
     padding: 30px 88px 0 88px;
 }
 
@@ -2418,6 +2420,12 @@ hr {
     font-size: 14px;
     margin-bottom: 19px;
     line-height: 1.8
+}
+.footer-wrappper .footer-area .footer-menu p {
+    color: #fff;
+    font-size: 15px;
+    margin-top: 10px;
+    font-weight: 400
 }
 .footer-wrappper .footer-area .footer-menu h4 {
     color: #fff;
@@ -2623,7 +2631,7 @@ hr {
 }
 
 .blog_details a:hover {
-    color: #2D0000
+    color: #951c12
 }
 
 .blog_details h2 {
@@ -2645,7 +2653,7 @@ hr {
 }
 
 .blog-info-link li a {
-    color: #999
+    color: #000
 }
 
 .blog-info-link li i,
@@ -2681,7 +2689,7 @@ hr {
     left: 10px;
     display: block;
     color: #fff;
-    background-color: #2D0000;
+    background-color: #951c12;
     padding: 8px 15px;
     border-radius: 5px
 }
@@ -2746,14 +2754,14 @@ hr {
     height: 50px;
     border-color: #f0e9ff;
     font-size: 13px;
-    color: #999;
+    color: rgb(46, 43, 43);
     padding-left: 20px;
     border-radius: 0;
     border-right: 0
 }
 
 .blog_right_sidebar .search_widget .form-control::placeholder {
-    color: #999
+    color: #000
 }
 
 .blog_right_sidebar .search_widget .form-control:focus {
@@ -2763,7 +2771,7 @@ hr {
 }
 
 .blog_right_sidebar .search_widget .input-group button {
-    background: #2D0000;
+    background: #951c12;
     border-left: 0;
     border: 1px solid #f0e9ff;
     padding: 12px 15px;
@@ -2777,20 +2785,20 @@ hr {
 
 .blog_right_sidebar .search_widget .input-group button span {
     font-size: 14px;
-    color: #999
+    color: #000
 }
 
 .blog_right_sidebar .newsletter_widget .form-control {
     height: 50px;
     border-color: #f0e9ff;
     font-size: 13px;
-    color: #999;
+    color: #000;
     padding-left: 20px;
     border-radius: 0
 }
 
 .blog_right_sidebar .newsletter_widget .form-control::placeholder {
-    color: #999
+    color: #000
 }
 
 .blog_right_sidebar .newsletter_widget .form-control:focus {
@@ -2881,7 +2889,7 @@ hr {
 }
 
 .blog_right_sidebar .tag_cloud_widget ul li a:hover {
-    background: #2D0000;
+    background: #951c12;
     color: #fff!important;
     -webkit-text-fill-color: #fff;
     text-decoration: none;
@@ -2929,7 +2937,7 @@ hr {
     width: 45px;
     height: 45px;
     border-radius: 0!important;
-    color: #8a8a8a;
+    color: #000;
     border: 1px solid #f0e9ff;
     margin-right: 10px
 }
@@ -3031,7 +3039,7 @@ hr {
 .single-post-area .navigation-top .social-icons li i,
 .single-post-area .navigation-top .social-icons li span {
     font-size: 14px;
-    color: #999
+    color: #000
 }
 
 .single-post-area .blog-author {
@@ -3066,7 +3074,7 @@ hr {
 }
 
 .single-post-area .blog-author a:hover {
-    color: #2D0000
+    color: #951c12
 }
 
 .single-post-area .blog-author p {
@@ -3223,7 +3231,7 @@ hr {
 
 .comments-area .date {
     font-size: 14px;
-    color: #999;
+    color: #000;
     margin-bottom: 0;
     margin-left: 20px
 }
@@ -3297,7 +3305,7 @@ hr {
 
 .comment-form .form-control::placeholder {
     font-weight: 300;
-    color: #999
+    color: #000
 }
 
 .comment-form .form-control::placeholder {
@@ -3381,7 +3389,7 @@ hr {
 }
 
 .contact-info .media-body p {
-    color: #8a8a8a
+    color: #000
 }
 
 .contact-title {
@@ -3414,7 +3422,7 @@ hr {
 
 .form-contact .form-control::placeholder {
     font-weight: 300;
-    color: #999
+    color: #000
 }
 
 .form-contact textarea {
@@ -3484,7 +3492,7 @@ sup,
 sub,
 u,
 del {
-    color: #ff6f00
+    color: #9a4504
 }
 
 .typography h1,
@@ -4596,7 +4604,7 @@ del {
 
 .left-side-alarm, .right-side-alarm{
 
-    background: #2d0000;
+    background: #951c12;
    
 }
 
