@@ -1077,7 +1077,7 @@ hr {
     position: absolute;
     width: 280px;
     background: #fff;
-    left: 0;
+    left: -120px;
     top: 120%;
     visibility: hidden;
     opacity: 0;
