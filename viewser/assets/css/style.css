@@ -21,7 +21,10 @@
     text-transform: uppercase;
     cursor: pointer
 }
+
+
 /*end my*/
+
 body {
     font-family: "Roboto", sans-serif;
     font-weight: normal;
@@ -65,8 +68,6 @@ p {
     clear: both
 }
 
-
-
 .mb-5 {
     margin-bottom: 5px
 }
@@ -95,9 +96,10 @@ p {
     margin-bottom: 40px
 }
 
-.mb-2{
+.mb-2 {
     margin-bottom: 22px;
 }
+
 .mb-50 {
     margin-bottom: 50px
 }
@@ -1075,7 +1077,7 @@ hr {
     position: absolute;
     width: 280px;
     background: #fff;
-    left: 0;
+    left: -120px;
     top: 120%;
     visibility: hidden;
     opacity: 0;
@@ -1259,10 +1261,18 @@ hr {
 
 .slider-bg6 {
     background-image: url(../img/hero/banner.jpg);
+    height: 200px;
+    width: 100%;
+    margin-bottom: 40px;
+    box-shadow: inset 0 0 0 1000px rgb(138, 25, 15, 0.5);
+}
+
+.slider-home1 {
+    background-image: url(../img/hero/banner.jpg);
     height: 400px;
     width: 100%;
     margin-bottom: 40px;
-    box-shadow: inset 0 0 0 1000px  rgb(138, 25, 15, 0.5);
+    box-shadow: inset 0 0 0 1000px rgb(138, 25, 15, 0.5);
 }
 
 .slider-area {
@@ -1378,7 +1388,7 @@ hr {
 
 .slider-area .hero-caption.hero-caption2 h2 {
     color: #fff;
-    font-size: 50px;
+    font-size: 30px;
     display: block;
     font-weight: 400;
     line-height: 1.4;
@@ -2444,12 +2454,14 @@ hr {
     margin-bottom: 19px;
     line-height: 1.8
 }
+
 .footer-wrappper .footer-area .footer-menu p {
     color: #fff;
     font-size: 15px;
     margin-top: 10px;
     font-weight: 400
 }
+
 .footer-wrappper .footer-area .footer-menu h4 {
     color: #fff;
     font-size: 20px;
@@ -2628,7 +2640,6 @@ hr {
     text-decoration: none;
     transition: .4s
 }
-
 
 .blog_item {
     margin-bottom: 50px
@@ -3370,7 +3381,8 @@ hr {
 }
 
 .img-fluid {
-    width: 100%
+    width: 100%;
+    height: 250px;
 }
 
 .form-group {
@@ -4620,32 +4632,30 @@ del {
     margin-bottom: 10px
 }
 
-
 .space-ptb {
-    padding: 30px 0px;
+    padding: 10px 0px;
 }
 
-.left-side-alarm, .right-side-alarm{
-
+.left-side-alarm,
+.right-side-alarm {
     background: #951c12;
-   
 }
 
-.third-section-row{
-    width: 95%;
-   margin-left: 50px;
-}
-
-.fourth-section-row{
+.third-section-row {
     width: 95%;
     margin-left: 50px;
 }
 
-.mt-5{
+.fourth-section-row {
+    width: 95%;
+    margin-left: 50px;
+}
+
+.mt-5 {
     margin-top: 20px;
 }
 
-.mt-10{
+.mt-10 {
     margin: 50px;
 }
 
@@ -4653,12 +4663,10 @@ del {
     padding: 30px 0px;
 }
 
-
-
-.float-right{
+.float-right {
     float: right;
 }
 
-.ml-150{
+.ml-150 {
     margin-left: 150px;
 }
