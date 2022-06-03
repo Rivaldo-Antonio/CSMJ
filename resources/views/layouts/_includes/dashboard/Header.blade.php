@@ -51,10 +51,6 @@
     <script src="/ckeditor/ckeditor.js"></script>
 
 
-    @include('extra.3rtparty.google.index')
-    @include('extra.3rtparty.facebook.index')
-
-
 </head>
 
 <body class="vertical light">

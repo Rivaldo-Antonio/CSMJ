@@ -18,9 +18,9 @@ class HomeController extends Controller
     public function index()
     {
 
-    
+
         $response['slideshows'] = SlideShow::orderBy('id', 'desc')->get();
-        $response['news'] = News::where([['state', 'Autorizada']])->orderBy('id', 'desc')->limit(4)->get();
+        $response['news'] = News::where([['state', 'Autorizada']])->orderBy('id', 'desc')->limit(6)->get();
 
         return view('site.home.index', $response);
     }
