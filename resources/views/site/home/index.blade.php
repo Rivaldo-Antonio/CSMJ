@@ -21,78 +21,34 @@
 
                     <section id="slideshow1" class="row">
                         <div class="slick col-md-6 mt-0 mt-sm-4">
-                            <a href="#"
-                                style='background-image:url("/site/img/hero/deliberation.png ");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
+                            @foreach ($slideshows as $item)
+                            <a href="{{ $item->link }}"
+                                style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
 
                                 <h3 class="text-white "
                                     style="padding-top: 350px;padding-left: 15px; font-weight: bold; ">
 
-                                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
-
-                                </h3>
-
-                            </a>
-                            <a href="#"
-                                style='background-image:url("/site/img/hero/deliberation.png ");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
-
-                                <h3 class="text-white "
-                                    style="padding-top: 350px;padding-left: 15px; font-weight: bold; ">
-
-                                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
+                                    {{ $item->title }}
 
                                 </h3>
 
                             </a>
+
+                            @endforeach
                         </div>
                         <div class="col-md-6 ">
                             <div class="row align-items-center ">
-
-                                <a href=" " class="col-12 col-md-6"
-                                    style='background-image:url("/site/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg ");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7); border: 1px solid #FFF;'>
-
-                                    <h6 class="text-white "
-                                        style="padding-top: 150px;padding-left: 15px; font-weight: bold; ">
-
-                                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
-
-                                    </h6>
-                                </a>
-                                <a href=" " class="col-12 col-md-6 "
-                                    style='background-image:url("/site/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg ");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
+                                @foreach ($slideshows as $item)
+                                <a href="{{ $item->link }}" class="col-12 col-md-6"
+                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7); border: 1px solid #FFF;'>
 
                                     <h6 class="text-white "
                                         style="padding-top: 150px;padding-left: 15px; font-weight: bold; ">
-
-                                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
-
+                                        {{ $item->title }}
                                     </h6>
                                 </a>
-                                <a href=" " class="col-12 col-md-6 "
-                                    style='background-image:url("/site/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg ");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
 
-                                    <h6 class="text-white "
-                                        style="padding-top: 150px;padding-left: 15px; font-weight: bold; ">
-
-                                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
-
-                                    </h6>
-                                </a>
-                                <a href=" " class="col-12 col-md-6 "
-                                    style='background-image:url("/site/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg ");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.7);border: 1px solid #FFF;'>
-
-                                    <h6 class="text-white "
-                                        style="padding-top: 150px;padding-left: 15px; font-weight: bold; ">
-
-                                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, aut!
-
-
-                                    </h6>
-                                </a>
+                                @endforeach
 
                             </div>
                         </div>
