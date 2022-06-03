@@ -29,7 +29,7 @@
                                         <div class="blog_item_img">
                                             <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
                                                 <div class="card-img rounded-0 img-fluid"
-                                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:200px;'>
+                                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:240px;'>
                                                 </div>
                                             </a>
                                             <a href="#" class="blog_item_date">
