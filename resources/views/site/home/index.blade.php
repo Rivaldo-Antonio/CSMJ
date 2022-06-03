@@ -22,7 +22,7 @@
                     <section id="slideshow1" class="row">
                         <div class="slick col-md-6 mt-0 mt-sm-4">
                             @foreach ($slideshows as $item)
-                            <a href="#"
+                            <a href="{{ $item->link }}"
                                 style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
 
                                 <h3 class="text-white "
@@ -39,7 +39,7 @@
                         <div class="col-md-6 ">
                             <div class="row align-items-center ">
                                 @foreach ($slideshows as $item)
-                                <a href=" " class="col-12 col-md-6"
+                                <a href="{{ $item->link }}" class="col-12 col-md-6"
                                     style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7); border: 1px solid #FFF;'>
 
                                     <h6 class="text-white "
