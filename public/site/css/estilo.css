@@ -1,0 +1,30 @@
+<<<<<<< HEAD:assets/css/estilo.css
+.rodape {
+    width: 100%;
+    height: 50px;
+    border-top: 1px solid white;
+    padding: 10px;
+}
+
+.indent {
+    text-indent: 5%;
+}
+
+.pb {
+    padding-bottom: 30px;
+=======
+.rodape {
+    width: 100%;
+    height: 50px;
+    border-top: 1px solid white;
+    padding: 10px;
+}
+
+.indent {
+    text-indent: 5%;
+}
+
+.pb {
+    padding-bottom: 30px;
+>>>>>>> 791d39bfdf6e687493e9e128f6086786730aa3e4:public/site/css/estilo.css
+}
