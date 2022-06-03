@@ -1,6 +1,8 @@
 <footer class="py-1 mt-4 bg-primary">
 
-    <p class="text-center mt-3 text-white">Comissão Nacional Eleitoral, CSMJ © {{date('Y')}} </p>
+    <p class="text-center mt-3 text-white"> Conselho Superior de Magistratura Judicial © Todos Direitos Reservados | By
+        <a href="https://www.infosi.gov.ao/ " class="text-white">INFOSI</a>
+    </p>
 </footer>
 @if (session('create'))
     <script>
@@ -10,7 +12,6 @@
             showConfirmButton: true
         })
     </script>
-
 @elseif(session('destroy'))
     <script>
         Swal.fire({
@@ -19,7 +20,6 @@
             showConfirmButton: true
         })
     </script>
-
 @elseif(session('update'))
     <script>
         Swal.fire({
