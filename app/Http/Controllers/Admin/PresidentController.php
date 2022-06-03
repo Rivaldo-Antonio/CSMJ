@@ -22,7 +22,7 @@ class PresidentController extends Controller
         $response['presidents'] = President::first();
            //Logger
            $this->Logger->log('info', 'Visualizou o Presidente');
-        return view('admin.cne.president.details.index', $response);
+        return view('admin.president.details.index', $response);
     }
 
     public function edit($id)
@@ -30,7 +30,7 @@ class PresidentController extends Controller
         $response['presidents'] = President::find($id);
           //Logger
           $this->Logger->log('info', 'Entrou em editar o Presidente');
-        return view('admin.cne.president.edit.index', $response);
+        return view('admin.president.edit.index', $response);
     }
 
     public function update(Request $request, $id)

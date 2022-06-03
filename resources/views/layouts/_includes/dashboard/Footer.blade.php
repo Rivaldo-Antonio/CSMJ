@@ -1,6 +1,6 @@
 <footer class="py-1 mt-4 bg-primary">
 
-    <p class="text-center mt-3 text-white">Comissão Nacional Eleitoral, CNE © {{date('Y')}} </p>
+    <p class="text-center mt-3 text-white">Comissão Nacional Eleitoral, CSMJ © {{date('Y')}} </p>
 </footer>
 @if (session('create'))
     <script>

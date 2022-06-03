@@ -6,7 +6,7 @@
         <div class="card-body">
             <h2 class="h5 page-title">
                 <a href="{{ route('admin.definition.show') }}"><u>Ver Definições</u></a>
-                > CNE Editar Definição
+                > CSMJ Editar Definição
 
             </h2>
         </div>

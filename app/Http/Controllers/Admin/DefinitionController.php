@@ -27,7 +27,7 @@ class DefinitionController extends Controller
         $response['definitions'] = Defini::first();
         //Logger
         $this->Logger->log('info', 'Visualizou as definições');
-        return view('admin.cne.definition.details.index', $response);
+        return view('admin.definition.details.index', $response);
     }
 
     public function edit($id)
@@ -35,7 +35,7 @@ class DefinitionController extends Controller
         $response['definitions'] = Defini::find($id);
         //Logger
         $this->Logger->log('info', 'Entrou em editar as definições');
-        return view('admin.cne.definition.edit.index', $response);
+        return view('admin.definition.edit.index', $response);
     }
 
     public function update(Request $request, $id)
@@ -45,11 +45,7 @@ class DefinitionController extends Controller
             'definicon' => 'required|min:20|',
 
         ]);
-        $definition = Defini::find($id)->update([
-            'title' => $request->title,
-            'definicon' => $request->definicon,
-
-        ]);
+        $definition = Defini::find($id)->update($request->all());
         //Logger
         $this->Logger->log('info', 'Editou as definições');
         return redirect()->back()->with('edit', '1');

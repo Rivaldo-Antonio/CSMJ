@@ -117,7 +117,7 @@
                             </a>
                             <br>
                             <a href="{{ route('site.composition') }}"><span class="badge bg-dark">Composição da
-                                    CNE</span></a>
+                                    CSMJ</span></a>
                         </div>
                     @endisset
 
@@ -131,7 +131,7 @@
                                 </a>
                                 <br>
                                 <a href="{{ route('site.composition') }}"><span class="badge bg-dark">Membro da
-                                        CNE</span></a>
+                                        CSMJ</span></a>
                             </div>
                         @endforeach
                     @endisset
@@ -145,7 +145,7 @@
                             </a>
                             <br>
                             <a href="{{ route('site.definition') }}">
-                                <span class="badge bg-dark">Definição da CNE</span>
+                                <span class="badge bg-dark">Definição do CSMJ</span>
                             </a>
                         </div>
                     @endisset

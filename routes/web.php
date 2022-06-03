@@ -24,6 +24,8 @@ Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentCo
 Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchController@create']);
 Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\SearchController@find']);
 
+/* Galeria de Videos */
+Route::get('/videos/', ['as' => 'site.videos', 'uses' => 'Site\VideoController@index']);
 
 /* policyPrivacy */
 Route::get('/politicas-de-privacidade', ['as' => 'site.policyPrivacy', 'uses' => 'Site\PolicyPrivacyController@index']);

@@ -1,165 +1,80 @@
    <!-- ====== Header Start ====== -->
-   <header class="ud-header bg-white">
-       <div class="container">
-           <div class="row">
-               <div class="col-lg-12">
-                   <nav class="navbar navbar-expand-lg">
-                       <a class="navbar-brand" href="{{ route('site.home') }}">
-                           <img src="/images/logotipo/logo.png" alt="Logo" />
-                       </a>
-                       <button class="navbar-toggler">
-                           <span class="toggler-icon bg-dark"> </span>
-                           <span class="toggler-icon bg-dark"> </span>
-                           <span class="toggler-icon bg-dark"> </span>
-                       </button>
+   <header>
+       <div class="header-area">
+           <div class="main-header">
 
-                       <div class="navbar-collapse">
-                           <ul id="nav" class="navbar-nav mx-auto">
-                               <li class="nav-item nav-item-has-children">
-                                   <a href="javascript:void(0)" class="text-dark">CNE</a>
-                                   <ul class="ud-submenu">
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.definition') }}" class="ud-submenu-link text-dark">
-                                               Definição
-                                           </a>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ url('/estrutura-organica') }}"
-                                               class="ud-submenu-link text-dark">
-                                               Estrutura Orgânica
-                                           </a>
-                                       </li>
-                                       <li class="nav-item nav-item-has-children">
-                                           <a href="javascript:void(0)" class="text-dark">Comissão Actual</a>
-                                           <ul class="ud-submenu">
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.president') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Presidente
-                                                   </a>
+               <div class="header-bottom header-sticky" style="background-color: #951c12;">
+                   <div class="container-fluid">
+
+                       <div class="d-flex align-items-center justify-content-between flex-wrap position-relative">
+                           <div class="left-side d-flex align-items-center">
+                               <div class="logo my-2">
+                                   <a href="{{ route('site.home') }}">
+                                       <img src="/site/img/logo/icon-cmj.png" alt="" width="250" /></a>
+                               </div>
+                           </div>
+                           <div class="right-side main-menu d-none d-lg-block">
+                               <nav>
+                                   <ul id="navigation">
+                                       <li><a href="{{ route('site.home') }}">Home</a></li>
+                                       <li><a href="#">CSMJ</a>
+                                           <ul class="submenu">
+                                               <li><a href="#">Membros</a>
+                                                   <ul class="submenu">
+                                                       <li><a href="#">Presidente</a></li>
+                                                       <li><a href="#">Vogais</a></li>
+                                                       <li><a href="#">Secretariado Exectivo</a></li>
+                                                       <li><a href="#">Documentação</a>
+                                                           <ul class="submenu">
+                                                               <li><a href="deliberacoes.html">Plenário /
+                                                                       Deliberações</a></li>
+                                                               <li><a href="#">Comissão Permante / Deliberações</a></li>
+                                                           </ul>
+                                                       </li>
+                                                   </ul>
                                                </li>
-
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.mandate') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Mandato
-                                                   </a>
-                                               </li>
-
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.composition') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Composição
-                                                   </a>
-                                               </li>
-
-                                           </ul>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.regulation') }}" class="ud-submenu-link text-dark">
-                                               Regulamentos
-                                           </a>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.diretive') }}" class="ud-submenu-link text-dark">
-                                               Directivas
-                                           </a>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.instructive') }}"
-                                               class="ud-submenu-link text-dark">
-                                               Instrutivos
-                                           </a>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.deliberation') }}"
-                                               class="ud-submenu-link text-dark">Deliberações</a>
-                                       </li>
-                                   </ul>
-                               </li>
-                               <li class="nav-item">
-                                   <a class="ud-menu-link text-dark"
-                                       href="{{ route('site.legislation') }}">Legislação</a>
-                               </li>
-                               <li class="nav-item nav-item-has-children">
-                                   <a href="javascript:void(0)" class="text-dark">Eleições</a>
-                                   <ul class="ud-submenu">
-                                       @if ($elections)
-                                           @foreach ($elections as $item)
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ url("/eleições/{$item->date}") }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       {{ $item->date }}
-                                                   </a>
-                                               </li>
-                                           @endforeach
-                                       @endif
-                                   </ul>
-
-
-
-                               </li>
-                               <li class="nav-item">
-                                   <a class="ud-menu-link text-dark" href="{{ route('site.parties') }}">Partidos</a>
-                               </li>
-                               <li class="nav-item nav-item-has-children">
-                                   <a href="javascript:void(0)" class="text-dark">Publicações</a>
-                                   <ul class="ud-submenu">
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ route('site.announcent') }}"
-                                               class="ud-submenu-link text-dark">
-                                               Anúncios
-                                           </a>
-                                       </li>
-                                       <li class="ud-submenu-item">
-                                           <a href="{{ url('/Publicações') }}" class="ud-submenu-link text-dark">
-                                               Publicações
-                                           </a>
-                                       </li>
-                                       <li class="nav-item nav-item-has-children">
-                                           <a href="javascript:void(0)" class="text-dark"><i
-                                                   class="lni lni-arrow-right"></i>Media</a>
-                                           <ul class="ud-submenu">
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.audio') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Áudios
-                                                   </a>
-                                               </li>
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.gallery') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Galeria de Imagens
-                                                   </a>
-                                               </li>
-                                               <li class="ud-submenu-item">
-                                                   <a href="{{ route('site.videos') }}"
-                                                       class="ud-submenu-link text-dark">
-                                                       Vídeos
-                                                   </a>
-                                               </li>
-
                                            </ul>
                                        </li>
 
+                                       <li><a href="blog.html">Notícias</a></li>
+                                       <li><a href="#">Tribunais</a>
+                                           <ul class="submenu">
+                                               <li><a href="#">Tribunal Supremo</a></li>
+                                               <li><a href="#">Tibunal da Relação</a></li>
+                                               <li><a href="#">Tribunal da 1ª Instância</a></li>
+                                           </ul>
+                                       </li>
+
+                                       <li><a href="#">Jurisprudência</a></li>
+
+                                       <li><a href="">Actividades</a>
+                                           <ul class="submenu">
+                                               <li><a href="#">Comunicação</a>
+                                                   <ul class="submenu">
+                                                       <li><a href="#">Comunicados </a></li>
+                                                       <li><a href="#">Circulares</a></li>
+                                                       <li><a href="#">Intervenções e Mensagens</a></li>
+                                                       <li><a href="#">Actividade Inspectiva</a></li>
+                                                       <li><a href="#">Calendário de Actividades</a></li>
+                                                   </ul>
+                                               </li>
+                                           </ul>
+                                       </li>
+
+                                       <li><a href="{{ route('site.contact') }}">Espaço Utente</a>
+
+
+                                       </li>
                                    </ul>
-                               </li>
-                               <li class="nav-item">
-                                   <a class="ud-menu-link text-dark" href="{{ route('site.news') }}">Notícias</a>
-                               </li>
-                               <li class="nav-item">
-                                   <a class="ud-menu-link text-dark" href="{{ url('/contactos') }}">Contactos</a>
-                               </li>
-                               <li class="nav-item">
-                                   <a class=" text-dark" href="{{ route('site.search') }}">
-                                       <i class="lni lni-search"></i>
-                                   </a>
-                               </li>
-                           </ul>
+                               </nav>
+                           </div>
+
+
+                           <div class="col-12">
+                               <div class="mobile_menu d-block d-lg-none"></div>
+                           </div>
                        </div>
-
-
-                   </nav>
+                   </div>
                </div>
            </div>
        </div>

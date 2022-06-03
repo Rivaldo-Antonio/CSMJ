@@ -72,30 +72,7 @@
 
                 </div>
 
-                <div class="col-md-5 mt-4 mx-5">
-                    <div class="col-md-12 mb-5 text-dark">
-                        <h4>Endereço das CPFs</h4>
-                        <p>Para votar no Estrangeiro</p>
-
-                    </div>
-
-                    @foreach ($alphabet as $letter)
-                        @foreach ($cpfs as $item)
-                            @isset($item->country)
-                                @if ($item->country[0] == $letter)
-                                    @include('extra.cpf.div.index')
-                                @endif
-                            @else
-                                @if (strtoupper($item->name[0]) == $letter)
-                                    @include('extra.cpf.div.index')
-                                @endif
-                            @endisset
-                        @endforeach
-                    @endforeach
-                    <div class="col-md-12 mb-5 text-center">
-                        <h5 class="text-dark"> <a href="{{ route('site.cpf') }}">Ver Todas...</a></h5>
-                    </div>
-                </div>
+                
             </div>
 
             <div class="col-md-12 mt-4">
