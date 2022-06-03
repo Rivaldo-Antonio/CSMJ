@@ -2,108 +2,156 @@
 @section('titulo', ' Notícia')
 @section('content')
 
-    <!-- ====== Banner Start ====== -->
-    <section class="ud-page-banner">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="ud-banner-content">
-                        <a href="{{ route('site.news') }}">
-                            <h1 class="text-white">Notícias</h1>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ====== Banner End ====== -->
-
-    <!-- ====== news Details Start ====== -->
-    <section class="ud-blog-details">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="col-lg-12" style="margin-top: -50px; margin-bottom: 20px;">
-                        <h3 class="text-dark">{{ $news->title }}</h3>
-                    </div>
-                    <div class="ud-blog-details-image">
-                        <img src="/storage/{{ $news->path }}" alt="{{ $news->title }}" />
-                        <div class="ud-blog-overlay">
-                            <div class="ud-blog-overlay-content">
-                                <div class="ud-blog-author">
-                                    <img src="/site/images/blog/author-01.png" alt="author" />
-                                    <span>{{ $news->typewriter }}</span>
-                                </div>
-
-                                <div class="ud-blog-meta">
-                                    <p class="date">
-                                        <i class="lni lni-calendar"></i>
-                                        <span>{{ date('d M Y', strtotime($news->date)) }}</span>
-                                    </p>
-
-                                </div>
+    <main>
+        <div class="slider-area">
+            <div class="slider-height2 slider-bg6 hero-overly02 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12 col-lg-12 col-md-12">
+                            <div class="hero-caption hero-caption2">
+                                <a href="{{ route('site.news') }}">
+                                    <h2>Notícias</h2>
+                                </a>
+                                <p>{{ $news->title }}</p>
                             </div>
                         </div>
                     </div>
                 </div>
-
-                <div class="col-lg-12">
-                    <div class="ud-blog-details-content">
-
-
-                        <div style="text-align:justify;" class="text-justify ud-blog-details-para">
-                            {!! html_entity_decode($news->body) !!}
-                        </div>
-
-                    </div>
-                </div>
             </div>
         </div>
-    </section>
-    <!-- ====== news Details End ====== -->
 
-    <!-- ====== news Start ====== -->
-    <section class="ud-blog-grids ud-related-articles">
-        <div class="container">
-            <div class="row col-lg-12">
-                <div class="ud-related-title">
-                    <h2 class="ud-related-articles-title">Outras Notícias</h2>
-                </div>
-            </div>
-            <div class="row">
+        <section class="blog_area single-post-area section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 posts-list">
+                        <div class="single-post">
+                            <div class="feature-img">
+                                <img class="img-fluid" src="/storage/{{ $news->path }}" alt="{{ $news->title }}"
+                                    style="height:500px; width:1000px;" />
+                            </div>
+                            <div class=" blog_details ">
+                                <h2>
+                                    {{ $news->title }} </h2>
+                                <ul class="blog-info-link mt-3 mb-4 ">
+                                    <li>
+                                        Por: {{ $news->typewriter }}
+                                    </li>
+                                    <li>
+                                        Data: {{ date('d-m-Y', strtotime($news->date)) }}
+                                    </li>
+                                </ul>
+                                <p>
+                                    {!! html_entity_decode($news->body) !!}
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Area de Notícias-->
+                        <div class="services-area ">
+                            <div class="container ">
 
-                @foreach ($lasted as $item)
-                    <div class="col-lg-3 col-md-6">
-                        <div class="ud-single-blog">
-                            <div class="ud-blog-image">
-                                <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                    <div class="card-img-top img-fluid rounded"
-                                        style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:200px;'>
+                                <div class="row ">
+
+                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
+                                        <div class="single-services ">
+                                            <div class="services-img ">
+                                                <a class="fancybox "
+                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                    data-fancybox="gallery1 ">
+                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                        alt=" " />
+                                                </a>
+                                            </div>
+                                            <div class="services-caption ">
+                                                <a href="# ">
+                                                    <b>Titulo da imagem</b>
+                                                </a>
+                                            </div>
+                                        </div>
                                     </div>
-                                </a>
-                            </div>
 
-                            <div class="ud-blog-content" style="margin-top:-20px;">
-                                <span class="ud-blog-date bg-primary">{{ date('M d, Y', strtotime($item->date)) }}</span>
+                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
+                                        <div class="single-services ">
+                                            <div class="services-img ">
+                                                <a class="fancybox "
+                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                    data-fancybox="gallery1 ">
+                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                        alt=" " />
+                                                </a>
+                                            </div>
+                                            <div class="services-caption ">
+                                                <a href="# ">
+                                                    <b>Titulo da imagem</b>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
 
-                                <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                    <h5 class="text-dark">
-                                        {{ $item->title }}
+                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
+                                        <div class="single-services ">
+                                            <div class="services-img ">
+                                                <a class="fancybox "
+                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                    data-fancybox="gallery1 ">
+                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                        alt=" " />
+                                                </a>
+                                            </div>
+                                            <div class="services-caption ">
+                                                <a href="# ">
+                                                    <b>Titulo da imagem</b>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
 
-                                    </h5>
-                                </a>
-                              
+                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
+                                        <div class="single-services ">
+                                            <div class="services-img ">
+                                                <a class="fancybox "
+                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                    data-fancybox="gallery1 ">
+                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                        alt=" " />
+                                                </a>
+                                            </div>
+                                            <div class="services-caption ">
+                                                <a href="# ">
+                                                    <b>Titulo da imagem</b>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!--Limit de 6-->
+                                </div>
+
                             </div>
                         </div>
                     </div>
+                    <div class="col-lg-4 ">
+                        <div class="blog_right_sidebar ">
+                            <aside class="single_sidebar_widget popular_post_widget ">
+                                <h3 class="widget_title ">Outras Notícias</h3>
+                                @foreach ($lasted as $item)
+                                    <div class="media post_item ">
+                                        <img src="/storage/{{ $item->path }}" width="80" />
+                                        <div class="media-body ">
+                                            <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
+                                                <h3>{{ $item->title }}</h3>
+                                            </a>
+                                            <p>{{ date('d-m-Y', strtotime($item->date)) }}</p>
+                                        </div>
+                                    </div>
 
-                @endforeach
-
+                                @endforeach
+                            </aside>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
-    <!-- ====== news End ====== -->
+        </section>
 
+    </main>
 
 
 @endsection

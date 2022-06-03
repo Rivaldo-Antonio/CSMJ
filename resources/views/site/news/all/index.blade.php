@@ -1,60 +1,66 @@
 @extends('layouts.merge.site')
 @section('titulo', ' Notícias')
 @section('content')
-    <!-- ====== Banner Start ====== -->
-    <section class="ud-page-banner">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="ud-banner-content">
-                        <h1>Notícias</h1>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ====== Banner End ====== -->
+    <main>
+        <div class="slider-area">
+            <div class="slider-height2 slider-bg6 hero-overly02 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-5 col-lg-6 col-md-8">
+                            <div class="hero-caption hero-caption2">
+                                <h2>Notícias</h2>
 
-    <!-- ====== news Start ====== -->
-    <section class="ud-blog-grids" style="margin-top:-70px;">
-        <div class="container">
-            <div class="row">
-
-                @foreach ($news as $item)
-                    <div class="col-lg-4 col-md-6">
-                        <div class="ud-single-blog">
-                            <div class="ud-blog-image">
-                                <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                    <div class="card-img-top img-fluid rounded"
-                                        style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:200px;'>
-                                    </div>
-                                </a>
-                            </div>
-
-                            <div class="ud-blog-content" style="margin-top:-20px;">
-                                <span class="ud-blog-date bg-primary">{{ date('M d, Y', strtotime($item->date)) }}</span>
-                                <br>
-                                <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                    <h5 class="text-dark">
-                                        {{ $item->title }}
-
-                                    </h5>
-                                </a>
                             </div>
                         </div>
                     </div>
-                @endforeach
-
-
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-md-4">
-                    <h6>{{ $news->links() }}</h6>
                 </div>
             </div>
         </div>
-    </section>
-    <!-- ====== news End ====== -->
 
+        <section class="blog_area section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 mb-5 mb-lg-0">
+                        <div class="blog_left_sidebar">
+                            <div class="row">
+
+                                @foreach ($news as $item)
+                                    <article class="blog_item col-md-6 col-lg-4">
+                                        <div class="blog_item_img">
+                                            <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
+                                                <div class="card-img rounded-0 img-fluid"
+                                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:200px;'>
+                                                </div>
+                                            </a>
+                                            <a href="#" class="blog_item_date">
+                                                <h3>{{ date('d', strtotime($item->date)) }}</h3>
+                                                <p>{{ date('M', strtotime($item->date)) }}</p>
+                                            </a>
+                                        </div>
+                                        <div class="blog_details">
+                                            <a class="d-inline-block" href="{!! url('/noticia/' . urlencode($item->title)) !!}">
+                                                <h2 class="blog-head">
+                                                    {{ $item->title }}
+                                                </h2>
+                                            </a>
+
+
+                                        </div>
+                                    </article>
+                                @endforeach
+
+                            </div>
+
+
+                            <nav class="blog-pagination justify-content-center d-flex mt-0">
+                              <b>  {{ $news->links() }}</b>
+                            </nav>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
 
 @endsection

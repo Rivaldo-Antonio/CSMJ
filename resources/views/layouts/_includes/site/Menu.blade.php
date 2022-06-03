@@ -36,7 +36,7 @@
                                            </ul>
                                        </li>
 
-                                       <li><a href="blog.html">Notícias</a></li>
+                                       <li><a href="{{ route('site.news') }}">Notícias</a></li>
                                        <li><a href="#">Tribunais</a>
                                            <ul class="submenu">
                                                <li><a href="#">Tribunal Supremo</a></li>
