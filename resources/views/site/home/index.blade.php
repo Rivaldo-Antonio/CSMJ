@@ -9,7 +9,7 @@
             <div class="slick">
                 <div class="slider-home1"></div>
                 <div class="slider-bg1"></div>
-                <div class="slider-home1"></div>
+                
             </div>
         </section>
 
@@ -114,21 +114,29 @@
                 </div>
                 <div class="row ">
                     @foreach ($news as $item)
-                        <div class="col-6 col-md-4 col-lg-4 mb-4 ">
-                            <div class="single-services ">
-                                <div class="services-img ">
-                                    <img src="/storage/{{ $item->path }}"
-                                        alt=" " />
-                                </div>
-                                <div class="services-caption ">
-                                    <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                        <h5>{{ $item->title }}</h5>
-                                        <b>{{ date('d \d\e m \d\e Y', strtotime($item->date)) }}</b>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    @endforeach
+                                    <article class="blog_item col-md-6 col-lg-4">
+                                        <div class="blog_item_img">
+                                            <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
+                                                <div class="card-img rounded-0 img-fluid"
+                                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:240px;'>
+                                                </div>
+                                            </a>
+                                            <a href="#" class="blog_item_date">
+                                                <h3>{{ date('d', strtotime($item->date)) }}</h3>
+                                                <p>{{ date('M', strtotime($item->date)) }}</p>
+                                            </a>
+                                        </div>
+                                        <div class="blog_details">
+                                            <a class="d-inline-block" href="{!! url('/noticia/' . urlencode($item->title)) !!}">
+                                                <h2 class="blog-head">
+                                                    {{ $item->title }}
+                                                </h2>
+                                            </a>
+
+
+                                        </div>
+                                    </article>
+                                @endforeach
 
                 </div>
             </div>

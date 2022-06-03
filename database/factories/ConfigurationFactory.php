@@ -28,7 +28,8 @@ class ConfigurationFactory extends Factory
             'instagram' => "Aqui vai o link do instagram",
             'email' => "Aqui vai o email",
             'twitter' => "Aqui vai o link do instagram twitter",
-            'telefone' => "Aqui vai os telefones separados por uma barra(/)"
+            'telefone' => "Aqui vai os telefones separados por uma barra(/)",
+            'adress' => "Aqui vai o endereço"
         ];
     }
 }

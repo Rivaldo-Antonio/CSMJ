@@ -68,13 +68,14 @@
                         <div class="col-md-12 mb-2">
                             <p class="mb-1 text-dark">
                                 <b>Telefone:</b><br>
-                                {{ $configuration->telefone }}
+
+                                <a href="{{ $configuration->telefone }}" target="_blank"> {{ $configuration->telefone }}</a>
                             </p>
                         </div>
                         <div class="col-md-12 mb-2">
                             <p class="mb-1 text-dark">
                                 <b>Email:</b><br>
-                                {{ $configuration->email }}
+                                <a href="{{ $configuration->email }}" target="_blank"> {{ $configuration->email }}</a>
                             </p>
                         </div>
                     </div> <!-- .row -->

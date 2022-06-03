@@ -93,7 +93,10 @@
                         <div class="media contact-info">
                             <span class="contact-info__icon"><i class="ti-tablet"></i></span>
                             <div class="media-body">
-                                <h3>Telf: {{ $configuration->telefone }}</h3>
+                                <h3>Telf: </h3>
+                                <p>
+                                    {{ $configuration->telefone }}
+                                </p>
                             </div>
                         </div>
                         <div class="media contact-info">
