@@ -9,7 +9,7 @@
             <div class="slick">
                 <div class="slider-home1"></div>
                 <div class="slider-bg1"></div>
-                <div class="slider-home1"></div>
+           
             </div>
         </section>
 
