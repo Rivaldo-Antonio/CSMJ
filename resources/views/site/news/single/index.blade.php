@@ -50,78 +50,27 @@
                             <div class="container ">
 
                                 <div class="row ">
+                                    @foreach ($imagenews as $item)
+
 
                                     <div class="col-6 col-md-6 col-lg-6 mb-5 ">
                                         <div class="single-services ">
                                             <div class="services-img ">
                                                 <a class="fancybox "
-                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
+                                                    href="/storage/{{ $item->path }} "
                                                     data-fancybox="gallery1 ">
-                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                        alt=" " />
-                                                </a>
-                                            </div>
-                                            <div class="services-caption ">
-                                                <a href="# ">
-                                                    <b>Titulo da imagem</b>
+                                                    <img src="/storage/{{ $item->path }}"
+                                                        alt=" " style='background-position:center;background-size:cover;height:300px;'/>
                                                 </a>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
-                                        <div class="single-services ">
-                                            <div class="services-img ">
-                                                <a class="fancybox "
-                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                    data-fancybox="gallery1 ">
-                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                        alt=" " />
-                                                </a>
-                                            </div>
-                                            <div class="services-caption ">
-                                                <a href="# ">
-                                                    <b>Titulo da imagem</b>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
+                                    @endforeach
 
-                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
-                                        <div class="single-services ">
-                                            <div class="services-img ">
-                                                <a class="fancybox "
-                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                    data-fancybox="gallery1 ">
-                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                        alt=" " />
-                                                </a>
-                                            </div>
-                                            <div class="services-caption ">
-                                                <a href="# ">
-                                                    <b>Titulo da imagem</b>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
 
-                                    <div class="col-6 col-md-6 col-lg-6 mb-5 ">
-                                        <div class="single-services ">
-                                            <div class="services-img ">
-                                                <a class="fancybox "
-                                                    href="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                    data-fancybox="gallery1 ">
-                                                    <img src="assets/img/gallery/Melhores-escritórios-de-advocacia-do-Ceará-scaled.jpeg "
-                                                        alt=" " />
-                                                </a>
-                                            </div>
-                                            <div class="services-caption ">
-                                                <a href="# ">
-                                                    <b>Titulo da imagem</b>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
+
+
                                     <!--Limit de 6-->
                                 </div>
 
@@ -137,7 +86,7 @@
                                         <img src="/storage/{{ $item->path }}" width="80" />
                                         <div class="media-body ">
                                             <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                                <h3>{{ $item->title }}</h3>
+                                                <h3><?php echo mb_substr( "$item->title", 2, 35, 'UTF-8' ); ?></h3>
                                             </a>
                                             <p>{{ date('d-m-Y', strtotime($item->date)) }}</p>
                                         </div>
@@ -153,5 +102,6 @@
 
     </main>
 
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
 @endsection
