@@ -20,7 +20,7 @@ class GalleryController extends Controller
     {
         //
         $response['galleries'] = Gallery::orderBy('id', 'desc')->paginate(6);
-        return view('site.gallery.image.all.index', $response);
+        return view('site.gallery.all.index', $response);
     }
 
 
@@ -36,7 +36,7 @@ class GalleryController extends Controller
         //
         try {
             $response['gallery'] = Gallery::with('images')->where([['name', urldecode($name)]])->first();
-            return view('site.gallery.image.single.index', $response);
+            return view('site.gallery.single.index', $response);
         } catch (\Throwable $th) {
             return redirect()->route('site.gallery');
         }

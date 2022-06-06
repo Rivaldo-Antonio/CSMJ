@@ -33,6 +33,7 @@
                                                        </li>
                                                    </ul>
                                                </li>
+                                               <li><a href="{{ route('site.gallery') }}">Galería</a></li>
                                            </ul>
                                        </li>
 
