@@ -40,7 +40,7 @@
                                         <div class="blog_details">
                                             <a class="d-inline-block" href="{!! url('/noticia/' . urlencode($item->title)) !!}">
                                                 <h2 class="blog-head">
-                                                    {{ $item->title }}
+                                                    <?php echo mb_substr( "$item->title", 2, 35, 'UTF-8' ); ?>
                                                 </h2>
                                             </a>
 
