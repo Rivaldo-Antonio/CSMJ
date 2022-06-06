@@ -18,4 +18,8 @@ class News extends Model
      * @var array
      */
     protected $dates = ['deleted_at'];
+    public function images(){
+
+        return $this->hasMany(ImageNews::class, 'fk_idnews');
+    }
 }

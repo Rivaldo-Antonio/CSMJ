@@ -111,6 +111,13 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/news/delete/{id}', ['as' => 'admin.news.delete', 'uses' => 'Admin\NewsController@destroy']);
         /* end news */
 
+        /* imageNews */
+        Route::get('admin/imageNews/create/{id}', ['as' => 'admin.imageNews.create', 'uses' => 'Admin\ImageNewsController@create']);
+        Route::post('admin/imageNews/store/{id}', ['as' => 'admin.imageNews.store', 'uses' => 'Admin\ImageNewsController@store']);
+
+        Route::get('admin/imageNews/delete/{id}', ['as' => 'admin.imageNews.delete', 'uses' => 'Admin\ImageNewsController@destroy']);
+        /* End imageNews */
+
         /* configuration */
         Route::get('admin/configuration/show', ['as' => 'admin.configuration.show', 'uses' => 'Admin\ConfigurationController@show']);
 

@@ -2,9 +2,10 @@
 
 namespace App\Http\Controllers\Site;
 
-use App\Http\Controllers\Controller;
 use App\Models\News;
+use App\Models\ImageNews;
 use Illuminate\Http\Request;
+use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\Auth;
 
 class NewsController extends Controller
@@ -36,6 +37,9 @@ class NewsController extends Controller
         try {
             $response['news'] = News::where([['state', 'Autorizada'], ['title', urldecode($title)]])->first();
             $response['lasted'] = News::where([['state', 'Autorizada'], ['title', '!=', urldecode($title)]])->orderBy('id', 'desc')->limit(4)->get();
+            $response['imagenews'] = ImageNews::where('fk_idnews',$response['news']->id)->limit(6)->get();
+
+
             return view('site.news.single.index', $response);
         } catch (\Throwable $th) {
             return redirect()->route('site.news');

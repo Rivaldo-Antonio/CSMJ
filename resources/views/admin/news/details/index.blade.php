@@ -19,7 +19,7 @@
 
                             <div class="col">
                                 <div class="row align-items-center">
-                                  
+
                                     <div class="col-md-12 mb-2">
                                         <h5 class="mb-1">
                                             <b>Autor da matéria:</b><br>
@@ -94,6 +94,64 @@
         </div>
     </div>
 
+    <div class="card shadow mt-2">
+        <div class="card-body">
+            <div class="container-fluid">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-10">
+                        <div class="row align-items-center my-4">
+                            <div class="col">
+                                <h2 class="page-title">Imagens</h2>
+                            </div>
+                            <div class="col-auto">
+                                <a type="button" class="btn btn-lg btn-primary text-white"
+                                    href="{{ url("admin/imageNews/create/{$news->id}") }}">
+                                    <span class="fe fe-plus fe-16 mr-3"></span>Nova Imagem
+                                </a>
+                            </div>
+                        </div>
 
+                        <div class="col-md-12">
+
+                            <div class="row">
+
+                                @foreach ($news->images as $item)
+                                    <div class="col-md-4">
+
+
+                                        <div class="card-deck mb-4">
+                                            <div class="card border-0 bg-transparent">
+                                                <div class="card-img-top img-fluid rounded"
+                                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:200px;'>
+                                                </div>
+
+                                            </div> <!-- .card -->
+                                            <div class="col-auto pr-0">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-sm dropdown-toggle more-vertical text-dark"
+                                                        type="button" id="dr1" data-toggle="dropdown" aria-haspopup="true"
+                                                        aria-expanded="false">
+                                                        <span class="text-dark sr-only">Action</span>
+                                                    </button>
+
+                                                    <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dr1"
+                                                        style="">
+                                                        <a class="dropdown-item"
+                                                            href='{{ url("admin/imageNews/delete/$item->id") }}'>{{ $item->id }}
+                                                            - Eliminar</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div> <!-- .card-deck -->
+                                    </div>
+                                @endforeach
+
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- .row -->
+            </div> <!-- .container-fluid -->
+        </div>
+    </div>
 
 @endsection
