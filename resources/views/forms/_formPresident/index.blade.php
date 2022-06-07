@@ -14,11 +14,34 @@
 
 
 <div class="col-md-12">
-    <div class="form-group">
+    <div class="row">
+    <div class="form-group col-md-6">
         <label for="title">Titulo</label>
         <input type="text" name="title" id="title" value="{{ isset($presidents->title) ? $presidents->title : '' }}"
             class="form-control border-secondary" placeholder="Titulo" required>
     </div>
+    <div class="form-group col-md-6">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" value="{{ isset($presidents->email) ? $presidents->email : '' }}"
+            class="form-control border-secondary" placeholder="Email">
+    </div>
+</div>
+</div> <!-- /.col -->
+
+
+<div class="col-md-12">
+    <div class="row">
+    <div class="form-group col-md-6">
+        <label for="address">Endereço</label>
+        <input type="text" name="address" id="address" value="{{ isset($presidents->address) ? $presidents->address : '' }}"
+            class="form-control border-secondary" placeholder="Endereço">
+    </div>
+    <div class="form-group col-md-6">
+        <label for="contact">Contacto</label>
+        <input type="text" name="contact" id="contact" value="{{ isset($presidents->contact) ? $presidents->contact : '' }}"
+            class="form-control border-secondary" placeholder="Contacto">
+    </div>
+</div>
 </div> <!-- /.col -->
 
 
