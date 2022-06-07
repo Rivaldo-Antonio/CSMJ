@@ -3,31 +3,34 @@
 @section('content')
 
     <!-- ====== Banner Start ====== -->
-    <section class="ud-page-banner">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="ud-banner-content">
-                        <h1>Presidente</h1>
+    <div class="slider-area">
+        <div class="slider-height2 slider-bg6 hero-overly02 d-flex align-items-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-5 col-lg-6 col-md-8">
+                        <div class="hero-caption hero-caption2">
+                            <h2>Presidente</h2>
+
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
     <!-- ====== Banner End ====== -->
 
     <!-- ====== estruture Start ====== -->
 
     @foreach ($presidents as $item)
-        <section class="ud-blog-details">
+        <section class="ud-blog-details mb-5">
             <div class="container">
-                <div class="row d-flex">
+                <div class="row d-flex mt-5">
 
-                  <h3 class="text-center">{{ $item->title }}</h3>
 
-                  <div style="margin-top:55px;" class="offset-lg-1 col-lg-5 col-md-5 col-12">
+
+                  <div  class=" col-lg-5 col-md-5 col-12">
                     <div class="text-center">
-                        <img style="" class="text-center" src="/storage/{{ $item->file }}"
+                        <img style="height:300px; width:400px;" class="text-center" src="/storage/{{ $item->file }}"
                             class="img-fluid d-block" />
                     </div>
 
@@ -35,10 +38,14 @@
 
                   <div class="col-lg-5 col-md-5 col-12">
                       <div class="mb-5 mb-lg-0">
+                        <h3 class="">{{ $item->title }}</h3>
 
+                          <b>Email: {{$item->email}}</b> <br>
+                          <b>Contacto: {{$item->contact}}</b><br>
+                          <b>Endereço: {{$item->address}}</b>
                           <div style="text-align:justify;" class="col-md-12 text-dark my-5">
-                              {!! html_entity_decode($item->information) !!}
-                          </div>
+                            {!! html_entity_decode($item->information) !!}
+                        </div>
 
                       </div>
                   </div>

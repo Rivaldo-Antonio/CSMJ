@@ -42,16 +42,24 @@
                                     <div class="col-md-4"
                                         style='background-image:url("/storage/{{ $presidents->file }}");background-position:center;background-size:cover;height:400px;'>
                                     </div>
+                                    <div class="mb-2 ml-5">
+
+                                        <b>Titulo:</b>
+                                        <p class="mb-1 text-dark col-md-4">
+                                        <h4> {{ $presidents->title }}</h4>
+                                        </p>
+                                        <b>Email:</b>
+                                        <p class="mb-1 text-dark "> {{$presidents->email}}</p>
+                                        <b>Contacto:</b>
+                                        <p class="mb-1 text-dark"> {{$presidents->contact}}</p>
+                                        <b>Endereço:</b>
+                                        <p class="mb-1 text-dark"> {{$presidents->address}}</p>
+
+                                    </div>
                                 </div>
                             </div>
                         @endif
-                        <div class="col-md-12 mb-2">
 
-                            <b>Titulo:</b>
-                            <p class="mb-1 text-dark">
-                            <h4> {{ $presidents->title }}</h4>
-                            </p>
-                        </div>
                         <div class="col-md-12 mb-2">
 
                             <b>Corpo:</b><br>

@@ -21,7 +21,7 @@
                                            <ul class="submenu">
                                                <li><a href="#">Membros</a>
                                                    <ul class="submenu">
-                                                       <li><a href="#">Presidente</a></li>
+                                                       <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
                                                        <li><a href="#">Secretariado Exectivo</a></li>
                                                        <li><a href="#">Documentação</a>
