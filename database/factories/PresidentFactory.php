@@ -23,7 +23,8 @@ class PresidentFactory extends Factory
     {
         return [
             'title' => "A que vai o titulo",
-            'information' => " a que vai as informações do presidente"
+            'information' => " a que vai as informações do presidente",
+            ''
         ];
     }
 }

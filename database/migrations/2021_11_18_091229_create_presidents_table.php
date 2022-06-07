@@ -18,7 +18,6 @@ class CreatePresidentsTable extends Migration
             $table->string('title', 255);
             $table->longText('information');
             $table->string('file', 255)->nullable();
-            
             $table->softDeletes();
             $table->timestamps();
         });
