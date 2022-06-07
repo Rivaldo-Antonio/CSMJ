@@ -38,7 +38,7 @@
                         </div>
                         <div class="col-md-6 ">
                             <div class="row align-items-center ">
-                                @foreach ($slideshows as $item)
+                                @foreach ($lastedslideshows as $item)
                                 <a href="{{ $item->link }}" class="col-12 col-md-6"
                                     style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7); border: 1px solid #FFF;'>
 

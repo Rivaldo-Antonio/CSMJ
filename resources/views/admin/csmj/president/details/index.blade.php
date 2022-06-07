@@ -48,12 +48,7 @@
                                         <p class="mb-1 text-dark col-md-4">
                                         <h4> {{ $presidents->title }}</h4>
                                         </p>
-                                        <b>Email:</b>
-                                        <p class="mb-1 text-dark "> {{$presidents->email}}</p>
-                                        <b>Contacto:</b>
-                                        <p class="mb-1 text-dark"> {{$presidents->contact}}</p>
-                                        <b>Endereço:</b>
-                                        <p class="mb-1 text-dark"> {{$presidents->address}}</p>
+                                        
 
                                     </div>
                                 </div>
