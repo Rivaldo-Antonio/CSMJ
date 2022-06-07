@@ -39,10 +39,6 @@
                   <div class="col-lg-5 col-md-5 col-12">
                       <div class="mb-5 mb-lg-0">
                         <h3 class="">{{ $item->title }}</h3>
-
-                          <b>Email: {{$item->email}}</b> <br>
-                          <b>Contacto: {{$item->contact}}</b><br>
-                          <b>Endereço: {{$item->address}}</b>
                           <div style="text-align:justify;" class="col-md-12 text-dark my-5">
                             {!! html_entity_decode($item->information) !!}
                         </div>
