@@ -39,28 +39,29 @@
                                     <div class="col-md-12 text-left mt-2">
                                         <h4>Foto do presidente</h4>
                                     </div>
-                                    <div class="col-md-4"
-                                        style='background-image:url("/storage/{{ $presidents->file }}");background-position:center;background-size:cover;height:400px;'>
+                                    <div class="col-md-12"
+                                        style='background-image:url("/storage/{{ $presidents->file }}");background-position:center;background-size:cover; height:500px;'>
                                     </div>
-                                    <div class="mb-2 ml-5">
 
-                                        <b>Titulo:</b>
-                                        <p class="mb-1 text-dark col-md-4">
-                                        <h4> {{ $presidents->title }}</h4>
-                                        </p>
-                                        
-
-                                    </div>
                                 </div>
                             </div>
                         @endif
+                        <div class="mb-2 ">
 
+                            <b>Titulo:</b>
+                            <p class="mb-1 text-dark col-md-4">
+                            <h4> {{ $presidents->title }}</h4>
+                            </p>
+
+
+                        </div>
                         <div class="col-md-12 mb-2">
 
                             <b>Corpo:</b><br>
                             <p class="mb-1 text-dark">
                                 {!! html_entity_decode($presidents->information) !!}
                             </p>
+
                         </div>
 
                     </div> <!-- .row -->
