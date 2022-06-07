@@ -22,7 +22,7 @@ class PresidentController extends Controller
         $response['presidents'] = President::first();
            //Logger
            $this->Logger->log('info', 'Visualizou o Presidente');
-        return view('admin.president.details.index', $response);
+        return view('admin.csmj.president.details.index', $response);
     }
 
     public function edit($id)
@@ -30,7 +30,7 @@ class PresidentController extends Controller
         $response['presidents'] = President::find($id);
           //Logger
           $this->Logger->log('info', 'Entrou em editar o Presidente');
-        return view('admin.president.edit.index', $response);
+        return view('admin.csmj.president.edit.index', $response);
     }
 
     public function update(Request $request, $id)
@@ -39,6 +39,9 @@ class PresidentController extends Controller
             'title' => 'required|min:5|max:255',
             'information' => 'required|min:20',
             'file' =>  'mimes:jpg,png,jpeg',
+            'email' => 'nullable|min:5|email',
+            'contact' =>'nullable|min:5|numeric',
+            'address' => 'nullable|min:3|string'
 
         ]);
 
@@ -51,7 +54,10 @@ class PresidentController extends Controller
         President::find($id)->update([
             'title' => $request->title,
             'information' => $request->information,
-            'file' => $file
+            'file' => $file,
+            'email' => $request->email,
+            'contact' => $request->contact,
+            'address' => $request->address
 
         ]);
          //Logger
