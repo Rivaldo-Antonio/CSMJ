@@ -6,9 +6,9 @@
     <section class="ud-page-banner">
         <div class="container">
             <div class="row">
-                <div class="col-lg-12">
+                <div class="col-lg-12 mt-3">
                     <div class="ud-banner-content">
-                        <h1>Termos de Uso & <br> Políticas de Privacidade</h1>
+                        <h1><br> Políticas de Privacidade</h1>
                     </div>
                 </div>
             </div>
@@ -17,10 +17,10 @@
     <!-- ====== Banner End ====== -->
 
 
-    <section class="ud-blog-details">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 mb-5">
+    <section class="ud-blog-details pt-10">
+        <div class="container ">
+            <div class="row  ">
+                <div class="col-md-12 mb-5 mt-5">
                     <h2 class="ud-blog-details-title">
                         O acesso ou a utilização do site implica a aceitação pelo utilizador das
                         condições
@@ -29,8 +29,8 @@
 
                     <div style="text-align:justify;" class="col-md-12 text-justify my-5">
 
-                        <div class="row">
-                            <p class="mt-3">
+                        <div class="row mt-5">
+                            <p class=" mt-3">
                                 A Política de Privacidade e Proteção de Dados Pessoais, complementares aos Termos e
                                 Condições de
                                 Utilização,
