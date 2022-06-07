@@ -10,7 +10,7 @@
                         <div class="col-xl-12 col-lg-12 col-md-12">
                             <div class="hero-caption hero-caption2">
                                 <a href="{{ route('site.gallery') }}">
-                                    <h2>Galería</h2>
+                                    <h2>Galeria</h2>
                                 </a>
                                 <p>{{ $gallery->name }}</p>
                             </div>
