@@ -69,10 +69,10 @@
                                     <ul class="footer-social ">
 
                                         <li>
-                                            <a href="javascript:trocarIdioma( 'pt') " data-toggle="tooltip " title="Português "><img src="/site/img/flag/pt.png " alt=" " width="20 "></a>
+                                            <a href="javascript:trocarIdioma('pt')" data-toggle="tooltip" title="Português "><img src="/site/img/flag/pt.png " alt=" " width="20 "></a>
                                         </li>
                                         <li>
-                                            <a href="javascript:trocarIdioma( 'en') " data-toggle="tooltip " title="Inglês "><img src="/site/img/flag/uk.png " alt=" " width="20 "></a>
+                                            <a href="javascript:trocarIdioma('en')" data-toggle="tooltip" title="Inglês "><img src="/site/img/flag/uk.png " alt=" " width="20 "></a>
                                         </li>
 
                                     </ul>

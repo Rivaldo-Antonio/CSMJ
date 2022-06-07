@@ -45,6 +45,9 @@
     <link rel="stylesheet" href="/site/css/style.css" />
     <link rel="stylesheet" href="/site/css/estilo.css" />
 
+
+    @include('extra._translate.index')
+
     {!! RecaptchaV3::initJs() !!}
 
     @yield('CSSJS')
