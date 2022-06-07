@@ -86,7 +86,7 @@
                                         <img src="/storage/{{ $item->path }}" width="80" />
                                         <div class="media-body ">
                                             <a href="{!! url('/noticia/' . urlencode($item->title)) !!}">
-                                                <h3><?php echo mb_substr( "$item->title", 2, 35, 'UTF-8' ); ?></h3>
+                                                <h3><?php echo mb_substr( "$item->title", 0, 30, 'UTF-8' ); ?></h3>
                                             </a>
                                             <p>{{ date('d-m-Y', strtotime($item->date)) }}</p>
                                         </div>
