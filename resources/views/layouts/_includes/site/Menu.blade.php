@@ -18,8 +18,6 @@
                                    <ul id="navigation">
                                        <li><a href="{{ route('site.home') }}">Home</a></li>
                                        <li><a href="#">CSMJ</a>
-                                           <ul class="submenu">
-                                               <li><a href="#">Membros</a>
                                                    <ul class="submenu">
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
@@ -32,16 +30,13 @@
                                                            </ul>
                                                        </li>
                                                    </ul>
-                                               </li>
-
-                                           </ul>
                                        </li>
 
                                        <li><a href="{{ route('site.news') }}">Notícias</a></li>
 
-                                       <li><a href="#">Galería</a>
+                                       <li><a href="#">Galeria</a>
                                         <ul class="submenu">
-                                            <li><a href="{{ route('site.gallery') }}">Galería de Imagens</a></li>
+                                            <li><a href="{{ route('site.gallery') }}">Imagens</a></li>
                                         </ul>
                                     </li>
                                        <li><a href="#">Tribunais</a>
@@ -55,8 +50,6 @@
                                        <li><a href="#">Jurisprudência</a></li>
 
                                        <li><a href="">Actividades</a>
-                                           <ul class="submenu">
-                                               <li><a href="#">Comunicação</a>
                                                    <ul class="submenu">
                                                        <li><a href="#">Comunicados </a></li>
                                                        <li><a href="#">Circulares</a></li>
@@ -64,8 +57,6 @@
                                                        <li><a href="#">Actividade Inspectiva</a></li>
                                                        <li><a href="#">Calendário de Actividades</a></li>
                                                    </ul>
-                                               </li>
-                                           </ul>
                                        </li>
 
                                        <li><a href="{{ route('site.contact') }}">Espaço Utente</a></li>
@@ -73,7 +64,7 @@
                                         <ul class="submenu" style="margin-left: -100px;">
                                             <li>
                                                 <a href="javascript:trocarIdioma( 'pt') " data-toggle="tooltip " title="Português "><img src="/site/img/flag/pt.png " alt=" " width="20 "></a>
-                                                
+
                                             </li>
                                         </ul>
                                     </li>

@@ -1006,7 +1006,7 @@ hr {
     display: inline-block;
     position: relative;
     z-index: 1;
-    margin: 0 14px
+    margin: 0 14px;
 }
 
 .header-area .main-header .main-menu ul>li:last-child {
