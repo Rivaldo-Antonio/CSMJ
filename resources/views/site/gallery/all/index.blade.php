@@ -1,5 +1,5 @@
 @extends('layouts.merge.site')
-@section('titulo', ' Galería')
+@section('titulo', ' Galeria')
 @section('content')
     <main>
         <div class="slider-area">
@@ -8,7 +8,7 @@
                     <div class="row">
                         <div class="col-xl-5 col-lg-6 col-md-8">
                             <div class="hero-caption hero-caption2">
-                                <h2>Galería</h2>
+                                <h2>Galeria</h2>
 
                             </div>
                         </div>
@@ -29,12 +29,12 @@
                                         <div class="blog_item_img">
                                             <a href="{{route('site.gallery.show',$item->name)}}">
                                                 <div class="card-img rounded-0 img-fluid"
-                                                    style='background-image:url("/storage/{{ $item->cover }}");background-position:center;background-size:cover;height:300px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);'>
+                                                    style='background-image:url("/storage/{{ $item->cover }}");background-position:center;background-size:cover;height:300px;'>
                                                 </div>
                                             </a>
 
                                         </div>
-                                        <div class="blog_details">
+                                        <div class="blog_details" style="margin-top: -40px;">
                                             <a class="d-inline-block" href="{{route('site.gallery.show',$item->name)}}">
                                                 <h2 class="blog-head">
                                                     <?php echo mb_substr( "$item->name", 0, 30, 'UTF-8' ); ?>
