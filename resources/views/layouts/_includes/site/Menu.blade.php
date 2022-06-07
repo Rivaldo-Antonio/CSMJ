@@ -33,11 +33,17 @@
                                                        </li>
                                                    </ul>
                                                </li>
-                                               <li><a href="{{ route('site.gallery') }}">Galería</a></li>
+
                                            </ul>
                                        </li>
 
                                        <li><a href="{{ route('site.news') }}">Notícias</a></li>
+
+                                       <li><a href="#">Galería</a>
+                                        <ul class="submenu">
+                                            <li><a href="{{ route('site.gallery') }}">Galería de Imagens</a></li>
+                                        </ul>
+                                    </li>
                                        <li><a href="#">Tribunais</a>
                                            <ul class="submenu">
                                                <li><a href="#">Tribunal Supremo</a></li>
@@ -62,10 +68,15 @@
                                            </ul>
                                        </li>
 
-                                       <li><a href="{{ route('site.contact') }}">Espaço Utente</a>
-
-
-                                       </li>
+                                       <li><a href="{{ route('site.contact') }}">Espaço Utente</a></li>
+                                       <li><a href="javascript:trocarIdioma( 'en') " data-toggle="tooltip " title="Inglês "><img src="/site/img/flag/uk.png " alt=" " width="20 "></a>
+                                        <ul class="submenu" style="margin-left: -100px;">
+                                            <li>
+                                                <a href="javascript:trocarIdioma( 'pt') " data-toggle="tooltip " title="Português "><img src="/site/img/flag/pt.png " alt=" " width="20 "></a>
+                                                
+                                            </li>
+                                        </ul>
+                                    </li>
                                    </ul>
                                </nav>
                            </div>
