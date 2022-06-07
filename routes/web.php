@@ -9,8 +9,8 @@ Route::get('/noticias', ['as' => 'site.news', 'uses' => 'Site\NewsController@ind
 Route::get('/noticia/{title}', ['as' => 'site.news.show', 'uses' => 'Site\NewsController@show']);
 
 /* Galeria fotos */
-Route::get('/galerias/', ['as' => 'site.gallery', 'uses' => 'Site\GalleryController@index']);
-Route::get('/galeria/{name}', ['as' => 'site.gallery.show', 'uses' => 'Site\GalleryController@show']);
+Route::get('/galerias/imagens', ['as' => 'site.gallery', 'uses' => 'Site\GalleryController@index']);
+Route::get('/galeria/imagens/{name}', ['as' => 'site.gallery.show', 'uses' => 'Site\GalleryController@show']);
 
 /**Contact */
 Route::get('/contactos', ['as' => 'site.contact', 'uses' => 'Site\ContactController@index']);
