@@ -9,9 +9,9 @@ use Illuminate\Database\Eloquent\SoftDeletes;
 class Member extends Model
 {
     use HasFactory, SoftDeletes;
-    
+
     protected $table = 'members';
-    public $fillable = [ 'name', 'function', 'photo'];
+    protected $guarded = ['id'];
 
      /**
      * The attributes that should be mutated to dates.
