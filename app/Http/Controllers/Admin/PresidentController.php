@@ -62,6 +62,6 @@ class PresidentController extends Controller
         ]);
          //Logger
          $this->Logger->log('info', 'Editou o Presidente');
-        return redirect()->back()->with('edit', '1');
+        return redirect()->route('admin.president.show')->with('edit', '1');
     }
 }
