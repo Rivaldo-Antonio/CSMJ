@@ -21,26 +21,26 @@
 
     <!-- ====== estruture Start ====== -->
 
-    @foreach ($presidents as $item)
+
         <section class="ud-blog-details mb-5">
             <div class="container">
                 <div class="row d-flex mt-5">
 
 
 
-                  <div  class=" col-lg-5 col-md-5 col-12">
+                  <div  class=" col-lg-5 col-md-5 ">
                     <div class="text-center">
-                        <img style="height:300px; width:400px;" class="text-center" src="/storage/{{ $item->file }}"
+                        <img style="height:300px; width:400px;" class="text-center" src="/storage/{{ $president->file }}"
                             class="img-fluid d-block" />
                     </div>
 
                   </div>
 
-                  <div class="col-lg-5 col-md-5 col-12">
+                  <div class="col-lg-7 col-md-7">
                       <div class="mb-5 mb-lg-0">
-                        <h3 class="">{{ $item->title }}</h3>
+                        <h3 class="">{{ $president->title }}</h3>
                           <div style="text-align:justify;" class="col-md-12 text-dark my-5">
-                            {!! html_entity_decode($item->information) !!}
+                            {!! html_entity_decode($president->information) !!}
                         </div>
 
                       </div>
@@ -49,7 +49,7 @@
                 </div>
             </div>
         </section>
-    @endforeach
+
     <!-- ====== estruture End ====== -->
 
 

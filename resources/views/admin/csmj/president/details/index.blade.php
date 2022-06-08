@@ -48,7 +48,7 @@
                         @endif
                         <div class="mb-2 ">
 
-                            <b>Titulo:</b>
+                            <b>Nome:</b>
                             <p class="mb-1 text-dark col-md-4">
                             <h4> {{ $presidents->title }}</h4>
                             </p>
@@ -57,7 +57,7 @@
                         </div>
                         <div class="col-md-12 mb-2">
 
-                            <b>Corpo:</b><br>
+                            <b>Mensagem:</b><br>
                             <p class="mb-1 text-dark">
                                 {!! html_entity_decode($presidents->information) !!}
                             </p>

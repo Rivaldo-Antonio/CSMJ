@@ -82,17 +82,16 @@
                 <div class="row ">
 
                     <div class="col-12 col-md-3 col-lg-3 text-left ">
-                        <img src="/site/img/gallery/dr-joel-leonardo.jpg " class="img-fluid "
+                        <img src="/storage/{{ $president->file }}" class="img-fluid "
                             style="height: 300px;width:600px; max-width:100%; ">
                     </div>
 
                     <div class="col-12 col-md-9 col-lg-9 ">
-                        <p class="text-left text-justify ">
+                        <p class="text-left text-justify-content ">
                         <h3>Mensagem do Presidente</h3>
-                        Um dos pilares da democracia é a transparência. Nos dias de hoje, quando as novas tecnologias da
-                        comunicação rompem as barreiras da burocracia e ampliam o diálogo entre os cidadãos e os
-                        representantes das <a href="# ">Ler mais</a>
+                        <?php echo mb_substr( html_entity_decode($president->information), 0, 800, 'UTF-8' ); ?>  <a href="# " class="btn" style="margin-left: 5px; margin-top:5px;">Ler mais</a>
                         </p>
+
                     </div>
                 </div>
 
@@ -189,7 +188,7 @@
                                 </div>
                                 @endforeach
 
-                    
+
 
 
                 </div>

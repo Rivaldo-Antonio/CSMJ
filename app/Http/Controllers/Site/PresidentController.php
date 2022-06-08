@@ -16,7 +16,7 @@ class PresidentController extends Controller
     public function index()
 
     {
-        $response['presidents'] = President::get();
+        $response['president'] = President::find(1)->first();
         return view('site.president.index', $response);
     }
 }
