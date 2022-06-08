@@ -5,18 +5,16 @@
             <div class="container ">
                 <div class="footer-menu ">
                     <div class="row ">
-                        <div class="col-md-6 col-lg-3 text-center ">
-                            <img src="/site/img/logo/icon-cmj.png " width="300 " alt=" ">
-                            <p class="mt-4 ">Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            </p>
+                        <div class="col-md-6 col-lg-3">
+                            <img src="/site/img/logo/icon-cmj.png " width="300 " alt="Logo" style="margin-left: -20px;">
                         </div>
                         <div class="col-md-6 col-lg-3 ">
                             <h4 class="text-white ">CSMJ</h4>
 
                             <ul>
-                                <li><a href="{{ route( 'site.news') }} ">Notícias</a></li>
-                                <li><a href="{{ route( 'site.gallery') }} ">Galerias</a></li>
-                                <li><a href="{{ route( 'site.gallery') }} ">Galerias</a></li>
+                                <li><a href="{{ route('site.president') }} ">Presidente</a></li>
+                                <li><a href="{{ route( 'site.home') }} ">Plenário/Deliberações</a></li>
+                                <li><a href="{{ route( 'site.home') }} ">Secretariado Executivo</a></li>
                                 <li><a href="{{ route( 'site.gallery') }} ">Galerias</a></li>
 
                             </ul>
@@ -28,8 +26,8 @@
                                 <ul>
                                     <li><a href="{{ route( 'site.news') }} ">Notícias</a></li>
 
-                                    <li><a href="{{ route( 'site.videos') }} ">Galeria de Videos</a></li>
-                                    <li><a href="{{ route( 'site.gallery') }} ">Galerias</a></li>
+                                    <li><a href="{{ route( 'site.home') }} ">Comunicados</a></li>
+                                    <li><a href="{{ route( 'site.home') }} ">Calendário de Actividades</a></li>
                                 </ul>
                             </p>
                         </div>
