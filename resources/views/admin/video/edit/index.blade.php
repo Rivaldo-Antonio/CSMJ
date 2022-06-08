@@ -1,12 +1,12 @@
 @extends('layouts.merge.dashboard')
-@section('titulo', 'Editar Galeria')
+@section('titulo', 'Editar Vídeo')
 
 @section('content')
     <div class="card mb-2">
         <div class="card-body">
             <h2 class="h5 page-title">
-                <a href="{{ route('admin.gallery.index') }}"><u>Listar Galerias</u></a> > Editar Galeria >
-                {{ $gallery->name }}
+                <a href="{{ route('admin.video.index') }}"><u>Listar Vídeos</u></a> > Editar Vídeo >
+                {{ $video->title }}
             </h2>
         </div>
     </div>
@@ -21,11 +21,11 @@
                     </ul>
                 </div>
             @endif
-            <form action='{{ url("admin/gallery/update/{$gallery->id}") }}' method="POST" enctype="multipart/form-data"
+            <form action='{{ url("admin/video/update/{$video->id}") }}' method="POST" enctype="multipart/form-data"
                 class="row">
                 @csrf
                 @method('PUT')
-                @include('forms._formGallery.index')
+                @include('forms._formVideo.index')
                 <div class="col-md-12">
 
                     <div class="form-group text-center">

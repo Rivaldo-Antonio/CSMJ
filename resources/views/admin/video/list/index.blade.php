@@ -25,7 +25,7 @@
                     @foreach ($videos as $item)
                         <tr class="text-center text-dark">
                             <td>{{ $item->id }}</td>
-                            <td>{{ $item->name }} </td>
+                            <td>{{ $item->title }} </td>
 
                             @csrf
                             <td>
@@ -39,7 +39,7 @@
                                         <a href='{{ url("admin/video/show/{$item->id}") }}'
                                             class="dropdown-item">Detalhes</a>
 
-                                        <a href='{{ url("admin/gallery/edit/{$item->id}") }}'
+                                        <a href='{{ url("admin/video/edit/{$item->id}") }}'
                                             class="dropdown-item">Editar</a>
                                         <a href='{{ url("admin/video/delete/{$item->id}") }}'
                                             class="dropdown-item">Eliminar</a>

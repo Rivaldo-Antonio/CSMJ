@@ -110,6 +110,7 @@ class VideoController extends Controller
             'title' => 'required|min:5|max:255',
             'link' => 'required|min:2',
             'date' => 'required',
+            'description' => 'nullable|min:5'
         ]);
 
 
@@ -117,6 +118,8 @@ class VideoController extends Controller
             'link' => $request->link,
             'title' => $request->title,
             'date' => $request->date,
+            'description' =>$request->description,
+
         ]);
         //Logger
         $this->Logger->log('info', 'Editou um Video com o identificador ' . $id);
@@ -135,6 +138,6 @@ class VideoController extends Controller
         //Logger
         $this->Logger->log('info', 'Eliminou um Video com o identificador ' . $id);
         Video::find($id)->delete();
-        return redirect()->back()->with('destroy', '1');
+        return redirect()->route('admin.video.index')->with('destroy', '1');
     }
 }
