@@ -9,7 +9,7 @@ Route::get('/noticias', ['as' => 'site.news', 'uses' => 'Site\NewsController@ind
 Route::get('/noticia/{title}', ['as' => 'site.news.show', 'uses' => 'Site\NewsController@show']);
 
 /* Galeria fotos */
-Route::get('/galerias/imagens', ['as' => 'site.gallery', 'uses' => 'Site\GalleryController@index']);
+Route::get('/galeria/imagens', ['as' => 'site.gallery', 'uses' => 'Site\GalleryController@index']);
 Route::get('/galeria/imagens/{name}', ['as' => 'site.gallery.show', 'uses' => 'Site\GalleryController@show']);
 
 /**Contact */
@@ -25,7 +25,7 @@ Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchControlle
 Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\SearchController@find']);
 
 /* Galeria de Videos */
-Route::get('/videos/', ['as' => 'site.videos', 'uses' => 'Site\VideoController@index']);
+Route::get('galeria/videos/', ['as' => 'site.videos', 'uses' => 'Site\VideoController@index']);
 
 /* policyPrivacy */
 Route::get('/politicas-de-privacidade', ['as' => 'site.policyPrivacy', 'uses' => 'Site\PolicyPrivacyController@index']);

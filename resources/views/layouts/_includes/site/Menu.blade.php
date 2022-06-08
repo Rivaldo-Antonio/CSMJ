@@ -37,6 +37,7 @@
                                        <li><a href="#">Galeria</a>
                                         <ul class="submenu">
                                             <li><a href="{{ route('site.gallery') }}">Imagens</a></li>
+                                            <li><a href="{{ route('site.videos') }}">Vídeos</a></li>
                                         </ul>
                                     </li>
                                        <li><a href="#">Tribunais</a>

@@ -9,7 +9,7 @@
             <div class="slick">
                 <div class="slider-home1"></div>
                 <div class="slider-bg1"></div>
-              
+
 
             </div>
         </section>
@@ -175,43 +175,21 @@
             <div class="container ">
                 <div class="row p-10 py-10 ">
 
-                    {{-- @foreach ($videos as $item)
+                    @foreach ($videos as $item)
+                                <div class="col-lg-4 col-md-6 ">
+                                    <div class="ud-single-blog ">
+                                        <iframe class="img-fluid img-center " width="400 " height="250 "
+                                            src="{{$item->link}}" frameborder="0 "
+                                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture "
+                                            allowfullscreen></iframe>
+                                        <div class="ud-blog-content ">
+                                            <h5 class="ud-blog-title p-4 ">{{$item->title}}</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                                @endforeach
 
-                    <div class="col-lg-4 col-md-6 ">
-                        <div class="ud-single-blog ">
-                            <iframe class="img-fluid img-center " width="400 " height="350 "
-                                src="https://www.youtube.com/embed/mWlxb79Nmms " frameborder="0 "
-                                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture "
-                                allowfullscreen></iframe>
-                            <div class="ud-blog-content ">
-                                <h5 class="ud-blog-title p-4 ">Titulo do video</h5>
-                            </div>
-                        </div>
-                    </div>
-
-    @endforeach --}}
-                    <div class="col-lg-4 col-md-6 ">
-                        <div class="ud-single-blog ">
-                            <iframe class="img-fluid img-center " width="400 " height="250 "
-                                src="https://www.youtube.com/embed/mWlxb79Nmms " frameborder="0 "
-                                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture "
-                                allowfullscreen></iframe>
-                            <div class="ud-blog-content ">
-                                <h5 class="ud-blog-title p-4 ">Titulo do video</h5>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 ">
-                        <div class="ud-single-blog ">
-                            <iframe class="img-fluid img-center " width="400 " height="250 "
-                                src="https://www.youtube.com/embed/mWlxb79Nmms " frameborder="0 "
-                                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture "
-                                allowfullscreen></iframe>
-                            <div class="ud-blog-content ">
-                                <h5 class="ud-blog-title p-4 ">Titulo do video</h5>
-                            </div>
-                        </div>
-                    </div>
+                    
 
 
                 </div>
