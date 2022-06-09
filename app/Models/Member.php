@@ -11,7 +11,11 @@ class Member extends Model
     use HasFactory, SoftDeletes;
 
     protected $table = 'members';
-    protected $guarded = ['id'];
+    public $fillable = [
+        'name',
+        'function',
+        'photo'
+    ];
 
      /**
      * The attributes that should be mutated to dates.

@@ -24,7 +24,7 @@
                                                        <li><a href="#">Secretariado Exectivo</a></li>
                                                        <li><a href="#">Documentação</a>
                                                            <ul class="submenu">
-                                                               <li><a href="deliberacoes.html">Plenário /
+                                                               <li><a href="#">Plenário /
                                                                        Deliberações</a></li>
                                                                <li><a href="#">Comissão Permante / Deliberações</a></li>
                                                            </ul>

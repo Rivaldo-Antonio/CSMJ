@@ -89,7 +89,7 @@
                     <div class="col-12 col-md-9 col-lg-9 ">
                         <p class="text-left text-justify-content ">
                         <h3>Mensagem do Presidente</h3>
-                        <?php echo mb_substr( html_entity_decode($president->information), 0, 800, 'UTF-8' ); ?>  <a href="# " class="btn" style="margin-left: 5px; margin-top:5px;">Ler mais</a>
+                        <?php echo mb_substr( html_entity_decode($president->information), 0, 800, 'UTF-8' ); ?>  <a href="{{route('site.president')}}" class="btn" style="margin-left: 5px; margin-top:5px;">Ler mais</a>
                         </p>
 
                     </div>
