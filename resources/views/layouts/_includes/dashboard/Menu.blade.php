@@ -85,6 +85,13 @@
                                 <span class="ml-3 item-text">Presidente</span>
                             </a>
                         </li>
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.president.message.show') }}">
+
+                                <i class="fe fe-award fe-16"></i>
+                                <span class="ml-3 item-text">Mensagem do Presidente</span>
+                            </a>
+                        </li>
                     </ul>
 
                     <li class="nav-item dropdown">
@@ -150,7 +157,7 @@
                             </li>
                         </ul>
                     </li>
-                   
+
 
                     {{-- Menu de Multimédia --}}
                     <p class="text-muted nav-heading mt-2 mb-1">

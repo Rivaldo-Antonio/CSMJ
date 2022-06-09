@@ -37,7 +37,6 @@ class PresidentController extends Controller
     {
         $validation = $request->validate([
             'title' => 'required|min:5|max:255',
-            'information' => 'required|min:20',
             'file' =>  'mimes:jpg,png,jpeg',
             'email' => 'nullable|min:5|email',
             'contact' =>'nullable|min:5|numeric',

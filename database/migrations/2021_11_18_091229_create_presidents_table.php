@@ -16,7 +16,7 @@ class CreatePresidentsTable extends Migration
         Schema::create('presidents', function (Blueprint $table) {
             $table->id();
             $table->string('title', 255);
-            $table->longText('information');
+            $table->longText('information')->nullable();
             $table->string('file', 255)->nullable();
             $table->softDeletes();
             $table->timestamps();

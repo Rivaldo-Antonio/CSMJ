@@ -30,7 +30,7 @@
 
                   <div  class=" col-lg-5 col-md-5 ">
                     <div class="text-center">
-                        <img style="height:300px; width:400px;" class="text-center" src="/storage/{{ $president->file }}"
+                        <img style="height:400px; width:400px;" class="text-center" src="/storage/{{ $president->file }}"
                             class="img-fluid d-block" />
                     </div>
 

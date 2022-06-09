@@ -2,9 +2,10 @@
 
 namespace App\Http\Controllers\Site;
 
-use App\Http\Controllers\Controller;
 use App\Models\President;
 use Illuminate\Http\Request;
+use App\Models\MessagePresident;
+use App\Http\Controllers\Controller;
 
 class PresidentController extends Controller
 {
@@ -23,6 +24,7 @@ class PresidentController extends Controller
 
     {
         $response['president'] = President::find(1)->first();
+        $response['messagepresident'] = MessagePresident::find(1)->first();
         return view('site.president.message', $response);
     }
 }

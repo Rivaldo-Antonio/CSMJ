@@ -24,7 +24,7 @@
                         <div class="slick col-md-6 mt-0 mt-sm-4">
                             @foreach ($slideshows as $item)
                             <a href="{{ $item->link }}"
-                                style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7);border: 1px solid #FFF;'>
+                                style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.45);border: 1px solid #FFF;'>
 
                                 <h3 class="text-white "
                                     style="padding-top: 350px;padding-left: 15px; font-weight: bold; ">
@@ -41,7 +41,7 @@
                             <div class="row align-items-center ">
                                 @foreach ($lastedslideshows as $item)
                                 <a href="{{ $item->link }}" class="col-12 col-md-6"
-                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.7); border: 1px solid #FFF;'>
+                                    style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:250px;width: 50%; box-shadow: inset 0 0 0 1000px rgba(0,0,0, 0.45); border: 1px solid #FFF;'>
 
                                     <h6 class="text-white "
                                         style="padding-top: 150px;padding-left: 15px; font-weight: bold; ">
@@ -86,10 +86,10 @@
                             style="height: 300px;width:600px; max-width:100%; ">
                     </div>
 
-                    <div class="col-12 col-md-9 col-lg-9 ">
+                    <div class="col-12 col-md-9 col-lg-9 " style="text-align:justify;">
                         <p class="text-left text-justify-content ">
                         <h3>Mensagem do Presidente</h3>
-                        <?php echo mb_substr( html_entity_decode($president->information), 0, 900, 'UTF-8' ); ?>  <a href="{{route('site.president.message')}}" class="btn" style="margin-left: 5px; margin-top:5px; ">Ler mais</a>
+                        <?php echo mb_substr( html_entity_decode($messagepresident->information), 0, 595, 'UTF-8' ); ?>  <a href="{{route('site.president.message')}}" class="btnplus" style="margin-left: 5px; margin-top:5px; ">Ler mais</a>
                         </p>
 
                     </div>
