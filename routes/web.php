@@ -20,7 +20,7 @@ route::post('site/help/email', ['as' => 'site.help.email', 'uses' => 'Site\Email
 Route::get('/definição', ['as' => 'site.definition', 'uses' => 'Site\DefinitionController@index']);
 
 Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentController@index']);
-
+Route::get('/presidente/mensagem', ['as' => 'site.president.message', 'uses' => 'Site\PresidentController@message']);
 Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchController@create']);
 Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\SearchController@find']);
 

@@ -22,7 +22,7 @@
 <div class="col-md-12">
     <div class="form-group">
         <label for="link">Link do Video <small>link do canal do Youtube</small></label>
-        <input type="text" name="link" id="link" value="{{ isset($video->link) ? $video->link : 'https://www.youtube.com/embed/' }}"
+        <input type="text" name="link" id="link" value="{{ isset($video->link) ? $video->link : "https://www.youtube.com/embed/" }}"
             class="form-control border-secondary" placeholder="Ex: https://www.youtube.com/watch?v=RQGlYwMDq_0" required>
     </div>
 </div> <!-- /.col -->

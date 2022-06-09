@@ -41,7 +41,8 @@ class PresidentController extends Controller
             'file' =>  'mimes:jpg,png,jpeg',
             'email' => 'nullable|min:5|email',
             'contact' =>'nullable|min:5|numeric',
-            'address' => 'nullable|min:3|string'
+            'address' => 'nullable|min:3|string',
+            'about' => 'nullable|min:3'
 
         ]);
 
@@ -54,6 +55,7 @@ class PresidentController extends Controller
         President::find($id)->update([
             'title' => $request->title,
             'information' => $request->information,
+            'about' => $request->about,
             'file' => $file,
             'email' => $request->email,
             'contact' => $request->contact,

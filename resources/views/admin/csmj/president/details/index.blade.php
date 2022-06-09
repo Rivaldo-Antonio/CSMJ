@@ -55,6 +55,15 @@
 
 
                         </div>
+                        <div class="col-md-12 mb-2 ">
+
+                            <b>Sobre o Presidente:</b>
+                            <p class="mb-1 text-dark col-md-4">
+                             {{ $presidents->about }}
+                            </p>
+
+
+                        </div>
                         <div class="col-md-12 mb-2">
 
                             <b>Mensagem:</b><br>
