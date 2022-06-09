@@ -19,4 +19,10 @@ class PresidentController extends Controller
         $response['president'] = President::find(1)->first();
         return view('site.president.index', $response);
     }
+    public function message()
+
+    {
+        $response['president'] = President::find(1)->first();
+        return view('site.president.message', $response);
+    }
 }
