@@ -48,16 +48,16 @@ class VideoController extends Controller
         $validation = $request->validate([
             'title' => 'required|min:5|max:255',
             'link' => 'required|min:2',
-            'date' => 'required',
-            'description' => 'nullable|min:5'
+            'date' => 'required'
+
         ]);
 
 
         $video = Video::create([
             'link' => $request->link,
             'title' => $request->title,
-            'date' => $request->date,
-            'description' =>$request->description,
+            'date' => $request->date
+
 
         ]);
         //Logger
@@ -110,7 +110,7 @@ class VideoController extends Controller
             'title' => 'required|min:5|max:255',
             'link' => 'required|min:2',
             'date' => 'required',
-            'description' => 'nullable|min:5'
+
         ]);
 
 
@@ -118,7 +118,7 @@ class VideoController extends Controller
             'link' => $request->link,
             'title' => $request->title,
             'date' => $request->date,
-            'description' =>$request->description,
+
 
         ]);
         //Logger
