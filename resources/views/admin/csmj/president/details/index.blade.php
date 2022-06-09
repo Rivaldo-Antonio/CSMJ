@@ -58,20 +58,14 @@
                         <div class="col-md-12 mb-2 ">
 
                             <b>Sobre o Presidente:</b>
-                            <p class="mb-1 text-dark col-md-4">
-                             {{ $presidents->about }}
-                            </p>
-
-
-                        </div>
-                        <div class="col-md-12 mb-2">
-
-                            <b>Mensagem:</b><br>
                             <p class="mb-1 text-dark">
-                                {!! html_entity_decode($presidents->information) !!}
+                                {!! html_entity_decode($presidents->about) !!}
                             </p>
 
+
+
                         </div>
+
 
                     </div> <!-- .row -->
                     <div class="row align-items-center">

@@ -71,6 +71,11 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/president/edit/{id}', ['as' => 'admin.president.edit', 'uses' => 'Admin\PresidentController@edit']);
         Route::put('admin/president/update/{id}', ['as' => 'admin.president.update', 'uses' => 'Admin\PresidentController@update']);
 
+        /**President Message */
+        Route::get('admin/president_message/show', ['as' => 'admin.president.message.show', 'uses' => 'Admin\PresidentMessageController@show']);
+
+        Route::get('admin/president_message/edit/{id}', ['as' => 'admin.president.message.edit', 'uses' => 'Admin\PresidentMessageController@edit']);
+        Route::put('admin/president_message/update/{id}', ['as' => 'admin.president.message.update', 'uses' => 'Admin\PresidentMessageController@update']);
         /* member */
         Route::get('admin/member/index', ['as' => 'admin.member.index', 'uses' => 'Admin\MemberController@list']);
         Route::get('admin/member/show/{id}', ['as' => 'admin.member.show', 'uses' => 'Admin\MemberController@show']);
