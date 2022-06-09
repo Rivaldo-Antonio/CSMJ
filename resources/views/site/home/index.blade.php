@@ -161,7 +161,7 @@
                 <div class="row justify-content-center ">
                     <div class="col-12 ">
                         <div class="section-tittle text-center ">
-                            <h2><a href="{{ route('site.news') }} ">Galeria de Vídeos</a></h2>
+                            <h2><a href="{{ route('site.videos') }} ">Galeria de Vídeos</a></h2>
 
                         </div>
                     </div>
