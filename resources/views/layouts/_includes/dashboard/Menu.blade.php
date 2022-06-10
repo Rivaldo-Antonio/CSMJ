@@ -88,7 +88,7 @@
                         <li class="nav-item w-100">
                             <a class="nav-link" href="{{ route('admin.president.message.show') }}">
 
-                                <i class="fe fe-award fe-16"></i>
+                                <i class="fe fe-file-text fe-16"></i>
                                 <span class="ml-3 item-text">Mensagem do Presidente</span>
                             </a>
                         </li>
