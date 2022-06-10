@@ -8,7 +8,7 @@
                     <div class="row">
                         <div class="col-xl-5 col-lg-6 col-md-8">
                             <div class="hero-caption hero-caption2">
-                                <h2>Galeria</h2>
+                                <h2>Galeria de Imagens</h2>
 
                             </div>
                         </div>

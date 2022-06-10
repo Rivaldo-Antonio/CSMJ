@@ -22,13 +22,7 @@
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
                                                        <li><a href="#">Secretariado Exectivo</a></li>
-                                                       <li><a href="#">Documentação</a>
-                                                           <ul class="submenu">
-                                                               <li><a href="#">Plenário /
-                                                                       Deliberações</a></li>
-                                                               <li><a href="#">Comissão Permante / Deliberações</a></li>
-                                                           </ul>
-                                                       </li>
+                                                       <li><a href="#">Conselho/Deliberações</a></li>
                                                    </ul>
                                        </li>
 
