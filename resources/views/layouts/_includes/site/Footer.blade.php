@@ -133,11 +133,14 @@
     $(document).ready(() => {
         $('#slideshow .slick').slick({
             autoplay: true,
-            autoplaySpeed: 1000,
-            speed: 1000,
+            autoplaySpeed: 2000,
+            speed: 3000,
             fade: true,
-            arrows: false,
-            infinite: true
+            arrows: true,
+            infinite: true,
+            dots:true,
+
+
 
 
         });

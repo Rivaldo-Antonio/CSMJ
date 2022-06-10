@@ -82,8 +82,13 @@
                 <div class="row ">
 
                     <div class="col-12 col-md-3 col-lg-3 text-left ">
-                        <img src="/storage/{{ $president->file }}" class="img-fluid "
+                        @if (empty($president->file))
+                            @else
+                            <img src="/storage/{{ $president->file }}" class="img-fluid "
                             style="height: 300px;width:600px; max-width:100%; ">
+
+                        @endif
+
                     </div>
 
                     <div class="col-12 col-md-9 col-lg-9 " style="text-align:justify;">
@@ -107,7 +112,7 @@
                 <div class="row justify-content-center ">
                     <div class="col-12">
                         <div class="section-tittle text-center ">
-                            <h2><a href="blog.html">Notícias</a></h2>
+                            <h2><a href="{{route('site.news')}}">Notícias</a></h2>
 
                         </div>
                     </div>
