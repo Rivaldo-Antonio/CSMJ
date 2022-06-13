@@ -133,12 +133,12 @@
     $(document).ready(() => {
         $('#slideshow .slick').slick({
             autoplay: true,
-            autoplaySpeed: 2000,
-            speed: 3000,
+            autoplaySpeed: 6000,
+            speed: 6000,
             fade: true,
-            arrows: true,
+            arrows: false,
             infinite: true,
-            dots:true,
+            dots:false,
 
 
 

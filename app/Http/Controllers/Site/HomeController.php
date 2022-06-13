@@ -8,6 +8,7 @@ use App\Models\President;
 use App\Models\SlideShow;
 use App\Models\MessagePresident;
 use App\Http\Controllers\Controller;
+use App\Models\InformationNote;
 
 class HomeController extends Controller
 {
@@ -28,6 +29,7 @@ class HomeController extends Controller
         $response['videos'] = Video::orderBy('id', 'desc')->limit(3)->get();
         $response['president'] = President::find(1)->first();
         $response['messagepresident'] = MessagePresident::find(1)->first();
+        $response['note'] = InformationNote::find(1)->first();
 
         return view('site.home.index', $response);
     }

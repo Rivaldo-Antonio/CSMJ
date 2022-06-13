@@ -64,8 +64,8 @@
             <div class="container ">
 
                 <div style="padding: 25px; " class="col-lg-12 right-side-alarm ">
-                    <p class="text-white p-50 ">Divulga-se nota à imprensa sobre os processos referentes a <br> João
-                        Rendeiro.
+                    <p class="text-white p-50 ">
+                        {!! html_entity_decode($note->text) !!} <a href="/storage/{{$note->link}}" style="text-decoration:underline ;" target="_blank">Ler</a>
                         <br>
                         <small class="text-white float-right ">Lisboa, 30 de setembro de 2021</small>
                     </p>

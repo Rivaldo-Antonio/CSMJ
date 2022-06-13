@@ -15,6 +15,7 @@ class DatabaseSeeder extends Seeder
     {
         \App\Models\President::factory(1)->create();
         \App\Models\MessagePresident::factory(1)->create();
+        \App\Models\InformationNote::factory(1)->create();
         \App\Models\Defini::factory(1)->create();
         \App\Models\User::factory(1)->create();
         \App\Models\Configuration::factory(1)->create();
