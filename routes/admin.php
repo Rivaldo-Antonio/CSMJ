@@ -111,7 +111,25 @@ Route::middleware(['auth'])->group(function () {
 
 
          /* end Information note */
+         /* Plenary */
+        Route::get('admin/plenary/index', ['as' => 'admin.plenary.index', 'uses' => 'Admin\PlenaryController@list']);
+        Route::get('admin/plenary/show/{id}', ['as' => 'admin.plenary.show', 'uses' => 'Admin\PlenaryController@show']);
+        Route::get('admin/plenary/create', ['as' => 'admin.plenary.create', 'uses' => 'Admin\PlenaryController@create']);
+        Route::post('admin/plenary/store', ['as' => 'admin.plenary.store', 'uses' => 'Admin\PlenaryController@store']);
+        Route::get('admin/plenary/edit/{id}', ['as' => 'admin.plenary.edit', 'uses' => 'Admin\PlenaryController@edit']);
+        Route::put('admin/plenary/update/{id}', ['as' => 'admin.plenary.update', 'uses' => 'Admin\PlenaryController@update']);
+        Route::get('admin/plenary/delete/{id}', ['as' => 'admin.plenary.delete', 'uses' => 'Admin\PlenaryController@destroy']);
+        /* end Plenary */
 
+         /* commission */
+         Route::get('admin/comissao_permanente/index', ['as' => 'admin.commission.index', 'uses' => 'Admin\StandingCommissionController@list']);
+         Route::get('admin/comissao_permanente/show/{id}', ['as' => 'admin.commission.show', 'uses' => 'Admin\StandingCommissionController@show']);
+         Route::get('admin/comissao_permanente/create', ['as' => 'admin.commission.create', 'uses' => 'Admin\StandingCommissionController@create']);
+         Route::post('admin/comissao_permanente/store', ['as' => 'admin.commission.store', 'uses' => 'Admin\StandingCommissionController@store']);
+         Route::get('admin/comissao_permanente/edit/{id}', ['as' => 'admin.commission.edit', 'uses' => 'Admin\StandingCommissionController@edit']);
+         Route::put('admin/comissao_permanente/update/{id}', ['as' => 'admin.commission.update', 'uses' => 'Admin\StandingCommissionController@update']);
+         Route::get('admin/comissao_permanente/delete/{id}', ['as' => 'admin.commission.delete', 'uses' => 'Admin\StandingCommissionController@destroy']);
+         /* end commission */
 
         /* news */
         Route::get('admin/news/index', ['as' => 'admin.news.index', 'uses' => 'Admin\NewsController@list']);
