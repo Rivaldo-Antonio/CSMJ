@@ -38,15 +38,9 @@
 </div> <!-- /.col -->
 <div class="col-md-6">
     <div class="form-group">
-        <label for="button">Texto do Botão</label>
-        <input type="text" name="button" id="button" value="{{ isset($slideshow->button) ? $slideshow->button : '' }}"
-            class="form-control border-secondary" placeholder="Texto do Botão">
-    </div>
-</div> <!-- /.col -->
-
-<div class="col-md-12">
-    <div class="form-group">
         <label for="image">Selecione a Imagem</label>
         <input type="file" class="form-control" name="image" id="image">
     </div>
 </div> <!-- /.col -->
+
+
