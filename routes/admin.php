@@ -102,6 +102,16 @@ Route::middleware(['auth'])->group(function () {
 
         Route::get('admin/slideshow/delete/{id}', ['as' => 'admin.slideshow.delete', 'uses' => 'Admin\SlideShowController@destroy']);
         /* end slideshow */
+         /* Information note */
+
+         Route::get('admin/nota_informativa/show', ['as' => 'admin.note.show', 'uses' => 'Admin\InformationNoteController@show']);
+         Route::post('admin/nota_informativa/store', ['as' => 'admin.note.store', 'uses' => 'Admin\InformationNoteController@store']);
+         Route::get('admin/nota_informativa/edit', ['as' => 'admin.note.edit', 'uses' => 'Admin\InformationNoteController@edit']);
+         Route::put('admin/nota_informativa/update', ['as' => 'admin.note.update', 'uses' => 'Admin\InformationNoteController@update']);
+
+
+         /* end Information note */
+
 
         /* news */
         Route::get('admin/news/index', ['as' => 'admin.news.index', 'uses' => 'Admin\NewsController@list']);
