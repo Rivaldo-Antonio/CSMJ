@@ -11,7 +11,12 @@
         <div class="card-deck mb-4">
 
             <div class="card border-0 bg-transparent">
+                @if (isset($note->link))
                 <iframe src="/storage/{{$note->link}}" width="600" height="300" style="border: none;"></iframe>
+                @else
+<p class="text-center">Não existe arquivo disponível.</p>
+                @endif
+
 
             </div> <!-- .card -->
 
