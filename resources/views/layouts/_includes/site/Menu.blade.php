@@ -22,7 +22,7 @@
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
                                                        <li><a href="#">Secretariado Exectivo</a></li>
-                                                       <li><a href="#">Conselho/Deliberações</a></li>
+                                                       <li><a href="{{route('site.advice')}}">Conselho/Deliberações</a></li>
                                                    </ul>
                                        </li>
 

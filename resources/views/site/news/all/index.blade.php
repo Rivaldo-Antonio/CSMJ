@@ -20,7 +20,7 @@
         <section class="blog_area section-padding">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12 mb-5 mb-lg-0">
+                    <div class="col-lg-12  mb-lg-0">
                         <div class="blog_left_sidebar">
                             <div class="row">
 
