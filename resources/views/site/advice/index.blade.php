@@ -25,12 +25,12 @@
                         <div class="row justify-content-center ">
                             <div class="col-12 ">
                                 <div class="section-tittle text-center ">
-                                    <h2 style="border-bottom: 1px solid red; margin-bottom:50px;"><a href="{{route('site.advice')}}">Plenário</a></h2>
+                                    <h2 style="border-bottom: 1px solid red;  "><a href="{{route('site.advice')}}">Plenário</a></h2>
 
                                 </div>
                             </div>
                         </div>
-                        <div class="text-center block">
+                        <div class="text-center">
                             @foreach ($plenary as $item )
                                 <a href="/storage/{{$item->file}}" target="_blank"><b>{{$item->name}}</b></a><br>
                             @endforeach
