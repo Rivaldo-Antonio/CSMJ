@@ -26,6 +26,8 @@ Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\Searc
 
 /* Galeria de Videos */
 Route::get('galeria/videos/', ['as' => 'site.videos', 'uses' => 'Site\VideoController@index']);
+/* Galeria de Videos */
+Route::get('conselho', ['as' => 'site.advice', 'uses' => 'Site\AdviceController@index']);
 
 /* policyPrivacy */
 Route::get('/politicas-de-privacidade', ['as' => 'site.policyPrivacy', 'uses' => 'Site\PolicyPrivacyController@index']);
