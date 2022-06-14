@@ -47,10 +47,10 @@ class StandingCommissionController extends Controller
     {
         $validation = $request->validate([
             'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc'
+            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
-        $middle = $request->file('file');
-        $file = $middle->storeAs('commission', 'Commission-' . uniqid(rand(1, 5)) . "." . $middle->extension());
+
+        $file = $request->file('file')->store('commission');
         $Commission = StandingCommission::create([
             'file' => $file,
             'name' => $request->name
@@ -104,14 +104,13 @@ class StandingCommissionController extends Controller
     {
         $validation = $request->validate([
             'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc'
+            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
 
-
-        if ($middle = $request->file('file')) {
-            $file = $middle->storeAs('commission', 'Commission-' . uniqid(rand(1, 5)) . "." . $middle->extension());
+        if ($file = $request->file('file')) {
+            $file = $file->store('commission');
         } else {
-            $file =  StandingCommission::find($id)->file;
+            $file = StandingCommission::find($id)->file;
         }
         StandingCommission::find($id)->update([
             'file' => $file,
