@@ -37,7 +37,7 @@
                         <div class="col-md-12 mb-2">
                             <b>Link:</b>
                             <p class="mb-1 text-dark">
-                              <a href="/storage/{{$note->link}}" target="_blank" style="text-decoration: underline;">Ler</a>
+                              <a href="/storage/{{$note->link}}" target="_blank" style="text-decoration: underline;">{{$note->botao}}</a>
                             </p>
                             <b>Texto:</b><br>
                             <p class="mb-1 text-dark">

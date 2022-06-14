@@ -65,9 +65,11 @@
 
                 <div style="padding: 25px; " class="col-lg-12 right-side-alarm ">
                     <p class="text-white p-50 ">
-                        {!! html_entity_decode($note->text) !!} <a href="/storage/{{$note->link}}" style="text-decoration:underline ;" target="_blank">Ler</a>
+                        {!! html_entity_decode($note->text) !!} <a href="/storage/{{$note->link}}" style="text-decoration:underline ;" target="_blank" class="btn1">{{$note->botao}}</a>
+
                         <br>
-                        <small class="text-white float-right ">Lisboa, 30 de setembro de 2021</small>
+
+                        <small class="text-white float-right ">Luanda, {{ date('d-m-Y', strtotime($note->date)) }}</small>
                     </p>
 
                 </div>
@@ -75,6 +77,7 @@
 
             </div>
         </div>
+
         <!-- Second Slide Area End-->
 
         <div class="fourth-section ">
