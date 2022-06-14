@@ -45,12 +45,13 @@ class PlenaryController extends Controller
      */
     public function store(Request $request)
     {
+
         $validation = $request->validate([
             'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc'
+            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
-        $middle = $request->file('file');
-        $file = $middle->storeAs('plenary', 'Plenary-' . uniqid(rand(1, 5)) . "." . $middle->extension());
+
+        $file = $request->file('file')->store('plenary');
         $Plenary = Plenary::create([
             'file' => $file,
             'name' => $request->name
@@ -104,14 +105,13 @@ class PlenaryController extends Controller
     {
         $validation = $request->validate([
             'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc'
+            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
 
-
-        if ($middle = $request->file('file')) {
-            $file = $middle->storeAs('plenary', 'Plenary-' . uniqid(rand(1, 5)) . "." . $middle->extension());
+        if ($file = $request->file('file')) {
+            $file = $file->store('plenary');
         } else {
-            $file =  Plenary::find($id)->file;
+            $file = Plenary::find($id)->file;
         }
         Plenary::find($id)->update([
             'file' => $file,
