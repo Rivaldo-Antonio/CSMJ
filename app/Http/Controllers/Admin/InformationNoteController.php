@@ -21,7 +21,7 @@ class InformationNoteController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-   
+
 
     /**
      * Store a newly created resource in storage.
@@ -33,7 +33,7 @@ class InformationNoteController extends Controller
     {
         $validation = $request->validate([
             'text' => 'string|min:5|max:255',
-            'link' => 'mimes:pdf,docx,doc',
+            'link' => 'mimes:pdf,docx,doc,jpg,png,jpeg',
 
         ]);
         $middle = $request->file('link');
@@ -92,7 +92,7 @@ class InformationNoteController extends Controller
     {
         $validation = $request->validate([
             'text' => 'string|min:5|max:255',
-            'link' => 'mimes:pdf,docx,doc',
+            'link' => 'mimes:pdf,docx,doc,jpg,png,jpeg',
         ]);
 
         if ($middle = $request->file('link')) {
