@@ -10,8 +10,8 @@ use Illuminate\Http\Request;
 class AdviceController extends Controller
 {
    public function index(){
-    $response['plenary'] = Plenary::orderBy('id', 'desc')->paginate(6);
-    $response['commission'] = StandingCommission::orderBy('id', 'desc')->paginate(6);
+    $response['plenary'] = Plenary::orderBy('id', 'desc')->paginate(12);
+    $response['commission'] = StandingCommission::orderBy('id', 'desc')->paginate(12);
     return view('site.advice.index',$response);
    }
 }
