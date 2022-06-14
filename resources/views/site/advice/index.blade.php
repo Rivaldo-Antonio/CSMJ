@@ -35,7 +35,7 @@
                                 <a href="/storage/{{$item->file}}" target="_blank"><b>{{$item->name}}</b></a><br>
                             @endforeach
                         </div>
-                        <nav class="blog-pagination justify-content-center d-flex mt-0">
+                        <nav class="blog-pagination justify-content-center d-flex mt-0 mb-4">
                             <b>  {{ $plenary->links() }}</b>
                           </nav>
                     </div>
