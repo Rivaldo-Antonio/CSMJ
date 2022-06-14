@@ -47,8 +47,8 @@ class PlenaryController extends Controller
     {
 
         $validation = $request->validate([
-            'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
+            'name' => 'required|string|min:5|max:255',
+            'file' => 'required|mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
 
         $file = $request->file('file')->store('plenary');
@@ -104,8 +104,8 @@ class PlenaryController extends Controller
     public function update(Request $request, $id)
     {
         $validation = $request->validate([
-            'name' => 'string|min:5|max:255',
-            'file' => 'mimes:pdf,docx,doc,jpg,png,jpeg'
+            'name' => 'required|string|min:5|max:255',
+            'file' => 'required|mimes:pdf,docx,doc,jpg,png,jpeg'
         ]);
 
         if ($file = $request->file('file')) {
