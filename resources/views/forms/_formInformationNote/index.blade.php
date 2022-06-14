@@ -29,11 +29,16 @@
 
 <div class="col-md-12">
 <div class="row">
-        <div class="form-group col-md-12">
+    <div class="form-group col-md-6">
+        <label for="botao">Texto do botão</label>
+        <input type="text" name="botao" id="botao" value="{{ isset($note->botao) ? $note->botao : old('botao') }}"
+            class="form-control border-secondary" placeholder="Texto do botão">
+    </div>
+        <div class="form-group col-md-6">
             <label for="link">Carregar Arquivo</label>
             <div class="custom-file">
                 <input  class="form-control border-secondary"
-                    type="file" name="link" id="link">
+                    type="file" name="link" id="link" value="{{old("$note->link")}}">
 
             </div>
         </div>
@@ -43,6 +48,13 @@
 
 
 
+<div class="col-md-4">
+    <div class="form-group">
+        <label for="date">Date de Inserção</label>
+        <input type="date" name="date" id="date" value="{{ isset($note->date) ? $note->date : old('date') }}"
+            class="form-control border-secondary">
+    </div>
+</div> <!-- /.col -->
 
 
 

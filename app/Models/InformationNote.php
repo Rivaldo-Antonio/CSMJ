@@ -14,6 +14,8 @@ class InformationNote extends Model
     public $fillable = [
         'text',
         'link',
+        'botao',
+        'date'
     ];
 
      /**

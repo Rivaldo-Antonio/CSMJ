@@ -105,7 +105,6 @@ Route::middleware(['auth'])->group(function () {
          /* Information note */
 
          Route::get('admin/nota_informativa/show', ['as' => 'admin.note.show', 'uses' => 'Admin\InformationNoteController@show']);
-         Route::post('admin/nota_informativa/store', ['as' => 'admin.note.store', 'uses' => 'Admin\InformationNoteController@store']);
          Route::get('admin/nota_informativa/edit', ['as' => 'admin.note.edit', 'uses' => 'Admin\InformationNoteController@edit']);
          Route::put('admin/nota_informativa/update', ['as' => 'admin.note.update', 'uses' => 'Admin\InformationNoteController@update']);
 

@@ -24,8 +24,9 @@ class InformationNoteFactory extends Factory
         return [
 
             'text' => "Divulga-se nota à imprensa sobre os processos referentes a
-            João Rendeiro."
-            
+            João Rendeiro.",
+            'botao' => "Ler",
+
 
         ];
     }
