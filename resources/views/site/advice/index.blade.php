@@ -44,7 +44,7 @@
                         <div class="row justify-content-center ">
                             <div class="col-12 ">
                                 <div class="section-tittle text-center ">
-                                    <h2 style="border-bottom: 1px solid red;  "><a href="{{route('site.advice')}} ">Comissão permanente</a></h2>
+                                    <h2 style="border-bottom: 1px solid red;  "><a href="{{route('site.advice')}} ">Comissão Permanente</a></h2>
 
                                 </div>
                             </div>
