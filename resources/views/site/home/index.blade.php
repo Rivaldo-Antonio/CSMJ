@@ -23,7 +23,7 @@
                     <section id="slideshow1" class="row">
                         <div class="slick col-md-6 mt-0 mt-sm-4">
                             @foreach ($slideshows as $item)
-                            <a href="{{ $item->link }}"
+                            <a target="_blank" href="{{ $item->link }}"
                                 style='background-image:url("/storage/{{ $item->path }}");background-position:center;background-size:cover;height:500px;box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.45);border: 1px solid #FFF;'>
 
                                 <h3 class="text-white "
