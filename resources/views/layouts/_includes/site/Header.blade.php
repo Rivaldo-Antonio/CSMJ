@@ -21,9 +21,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Fav and touch icons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/logotipo/icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/logotipo/icon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/logotipo/icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/site/img/logo/INSIGNIA-DAREPÚBLICA.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/site/img/logo/INSIGNIA-DAREPÚBLICA.jpg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/site/img/logo/INSIGNIA-DAREPÚBLICA.jpg">
 
 
 

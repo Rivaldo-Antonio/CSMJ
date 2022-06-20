@@ -42,7 +42,7 @@
             <!-- nav bar -->
             <div class="w-100  d-flex">
                 <a class="navbar-brand mx-auto  flex-fill text-center" href="{{ route('admin.home') }}">
-                    <img rel="icon" src="/images/logotipo/logo.png" style="width:120px; margin:auto" />
+                    <img rel="icon" src="/site/img/logo/logo.png" style="width:220px; margin:auto" />
 
                 </a>
             </div>
