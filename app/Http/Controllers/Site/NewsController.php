@@ -45,4 +45,28 @@ class NewsController extends Controller
             return redirect()->route('site.news');
         }
     }
+
+
+    public function search(Request $request){
+        return redirect("/noticia/pesquisa/$request->search");
+
+
+    }
+
+    public function find($title){
+
+
+
+
+            $response['news'] = News::where([['state', 'Autorizada'], ['title', '=', urldecode($title)]])->orderBy('id', 'desc')->paginate(6);
+
+        if(isset( $response['news'])){
+
+            return view('site.news.all.index', $response);
+        }
+        else{      return redirect()->route('site.news');}
+
+
+
+    }
 }

@@ -21,7 +21,7 @@
                                                    <ul class="submenu">
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
-                                                       <li><a href="#">Secretariado Exectivo</a></li>
+                                                       <li><a href="{{ route('site.executiveSecretary.message') }}">Secretário Executivo  </a></li>
                                                        <li><a href="{{route('site.advice')}}">Conselho/Deliberações</a></li>
                                                    </ul>
                                        </li>
@@ -42,7 +42,7 @@
                                            </ul>
                                        </li>
 
-                                       <li><a href="#">Jurisprudência</a></li>
+
 
                                        <li><a href="">Actividades</a>
                                                    <ul class="submenu">

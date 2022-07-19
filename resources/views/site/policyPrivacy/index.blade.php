@@ -34,7 +34,7 @@
                                 A Política de Privacidade e Proteção de Dados Pessoais, complementares aos Termos e
                                 Condições de
                                 Utilização,
-                                destina-se a regular o processo de tratamento de dados pessoais a realizar pela CSMJ por
+                                destina-se a regular o processo de tratamento de dados pessoais a realizar pelo CSMJ por
                                 conta da
                                 utilização
                                 deste website. <br>
@@ -69,7 +69,7 @@
 
 
                             <br><br>
-                            A CSMJ não efetuará o tratamento de dados pessoais que revelem a origem racial ou étnica, as
+                            O CSMJ não efetuará o tratamento de dados pessoais que revelem a origem racial ou étnica, as
                             opiniões
                             políticas, as convicções religiosas ou filosóficas, ou a filiação sindical, bem como o
                             tratamento de
@@ -83,7 +83,7 @@
                                 <li>O utilizador efectueum registo no website;</li>
                                 <li>O titular dos dados solicite um serviço, responda a um inquérito, ou mais informações
                                     sobre um
-                                    programa através de formulário e/ou chatbot ou troque correspondência eletrónica com a
+                                    programa através de formulário e/ou chatbot ou troque correspondência eletrónica com o
                                     CSMJ.
                                 </li>
                                 <li>A recolha de informação pessoal está limitada aos visitantes que se registam
@@ -95,12 +95,12 @@
                             </p>
                             <p class="mt-3">
                                 <b> Consentimento para a receção de informações</b> <br>
-                                A CSMJ dará o seu consentimento prévio relativamente à recepção de comunicações comerciais
+                                O CSMJ dará o seu consentimento prévio relativamente à recepção de comunicações comerciais
                                 para fins
                                 de
                                 marketing, sendo-lhe conferida a
-                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida a CSMJ. <br>
-                                As referidas informações comerciais, poderão ser enviadas pela CSMJ, através de correio
+                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida o CSMJ. <br>
+                                As referidas informações comerciais, poderão ser enviadas pelo CSMJ, através de correio
                                 eletrónico,
                                 telefone, SMS
                                 ou qualquer outro meio de comunicação eletrónica, websites de redes sociais, Web 2.0,
@@ -111,7 +111,7 @@
                             <p class="mt-3">
                                 <b> Transmissão</b><br>
                                 Para além das obrigações referidas na Lei aplicável à proteção de dados ou à salvaguarda e
-                                protecção dos seus próprios interesses, A CSMJ não partilhará quaisquer dados pessoais com
+                                protecção dos seus próprios interesses, o CSMJ não partilhará quaisquer dados pessoais com
                                 entidades
                                 terceiras.
                             </p>
@@ -126,7 +126,7 @@
                             </p>
                             <p class="mt-3">
                                 <b>Cookies</b><br>
-                                A CSMJ poderá utilizar cookies no seu website com o objectivo de melhorar a qualidade do
+                                O CSMJ poderá utilizar cookies no seu website com o objectivo de melhorar a qualidade do
                                 serviço, as funcionalidades disponibilizadas e a experiência do utilizador, não sendo
                                 utilizados
                                 para

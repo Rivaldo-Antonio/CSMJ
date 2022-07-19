@@ -31,19 +31,7 @@
                                 </ul>
                             </p>
                         </div>
-                        <div class="col-md-6 col-lg-3 ">
-                            <h4 class="text-white ">Links Úteis</h4>
-                            <p>
-
-                                <ul>
-
-                                    <li><a target="_blank " href="https://governo.gov.ao/">Governo de Angola</a></li>
-                                    <li><a target="_blank " href="https://minjusdh.gov.ao/ao/">Ministério da Justiça e Direitos Humanos</a></li>
-                                    <li><a target="_blank " href="https://www.pgr.ao/ ">PGR</a></li>
-
-                                </ul>
-                            </p>
-                        </div>
+                   
                     </div>
                 </div>
             </div>

@@ -16,9 +16,33 @@
                 </div>
             </div>
         </div>
+<style>
+    .test-page {
+        position: absolute;
+        right: 100px;
 
+    }
+</style>
         <section class="blog_area section-padding">
-            <div class="container">
+        <center >
+            <form action="{{ route ('site.news.search') }}" method="post">
+                @csrf
+                <div class='page test-page' >
+                <div class="col-12 col-lg-12">
+
+
+                  <input placeholder="Digite o titulo da notícia" name="search"  type="search" />
+<button type="submit">
+    <i class="fa fa-search" aria-hidden="true"></i>
+</button>
+
+                </svg>
+                </div>
+            </div>
+              </form>
+            </center><br><br>
+
+            <div class="container my-6 my-3">
                 <div class="row">
                     <div class="col-lg-12  mb-lg-0">
                         <div class="blog_left_sidebar">

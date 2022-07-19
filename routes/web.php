@@ -7,6 +7,9 @@ route::get('/', ['as' => 'site.home', 'uses' => 'Site\HomeController@index']);
 /* noticias */
 Route::get('/noticias', ['as' => 'site.news', 'uses' => 'Site\NewsController@index']);
 Route::get('/noticia/{title}', ['as' => 'site.news.show', 'uses' => 'Site\NewsController@show']);
+Route::post('/noticia/pesquisa', ['as' => 'site.news.search', 'uses' => 'Site\NewsController@search']);
+Route::get('/noticia/pesquisa/{title}', ['as' => 'site.news.find', 'uses' => 'Site\NewsController@find']);
+
 
 /* Galeria fotos */
 Route::get('/galeria/imagens', ['as' => 'site.gallery', 'uses' => 'Site\GalleryController@index']);
@@ -23,6 +26,15 @@ Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentCo
 Route::get('/presidente/mensagem', ['as' => 'site.president.message', 'uses' => 'Site\PresidentController@message']);
 Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchController@create']);
 Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\SearchController@find']);
+
+
+
+
+Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary', 'uses' => 'Site\ExecutiveSecretaryController@index']);
+Route::get('/secretario-executivo/mensagem', ['as' => 'site.executiveSecretary.message', 'uses' => 'Site\ExecutiveSecretaryController@message']);
+Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary.search', 'uses' => 'Site\ExecutiveSecretaryController@create']);
+Route::get('/secretario-executivo/find', ['as' => 'site.executiveSecretary.search.find', 'uses' => 'Site\ExecutiveSecretaryController@find']);
+
 
 /* Galeria de Videos */
 Route::get('galeria/videos/', ['as' => 'site.videos', 'uses' => 'Site\VideoController@index']);
