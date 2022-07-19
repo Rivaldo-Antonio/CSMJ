@@ -23,20 +23,31 @@
 
     }
 </style>
+
         <section class="blog_area section-padding">
         <center >
+            @if ($errors->any())
+<div class="alert alert-danger" role="alert">
+    <ul>
+        @foreach ($errors->all() as $error)
+            <li>{{ $error }}</li>
+        @endforeach
+    </ul>
+</div>
+@endif
             <form action="{{ route ('site.news.search') }}" method="post">
                 @csrf
                 <div class='page test-page' >
+
+
+
+
                 <div class="col-12 col-lg-12">
 
-
-                  <input required placeholder="Digite o titulo da notícia" name="search"  type="search" />
-<button type="submit">
-    <i class="fa fa-search" aria-hidden="true"></i>
-</button>
-
-                </svg>
+                    <div class="input-group">
+                        <input type="search" name="search"  class="form-control rounded" required placeholder="Digite o titulo da notícia" aria-label="Search" aria-describedby="search-addon" />
+                        <button type="button" class="btn btn-outline-primary">Pesquisar</button>
+                      </div>
                 </div>
             </div>
               </form>
