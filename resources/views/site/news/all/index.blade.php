@@ -51,9 +51,9 @@
                 </div>
             </div>
               </form>
-            </center><br><br>
+            </center><br><br><br><br><br>
 
-            <div class="container my-6 my-3">
+            <div class="container ">
                 <div class="row">
                     <div class="col-lg-12  mb-lg-0">
                         <div class="blog_left_sidebar">
