@@ -75,7 +75,7 @@
                             tratamento de
                             dados genéticos, dados biométricos para identificar uma pessoa de forma inequívoca, dados
                             relativos à
-                            saúde ougénero.
+                            saúde ou gênero.
 
                             <br><br>
                             Os dados pessoais apenas poderão ser recolhidos caso: <br>
@@ -99,7 +99,7 @@
                                 para fins
                                 de
                                 marketing, sendo-lhe conferida a
-                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida o CSMJ. <br>
+                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida ao CSMJ. <br>
                                 As referidas informações comerciais, poderão ser enviadas pelo CSMJ, através de correio
                                 eletrónico,
                                 telefone, SMS
