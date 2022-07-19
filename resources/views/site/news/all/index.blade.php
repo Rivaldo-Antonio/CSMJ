@@ -31,7 +31,7 @@
                 <div class="col-12 col-lg-12">
 
 
-                  <input placeholder="Digite o titulo da notícia" name="search"  type="search" />
+                  <input required placeholder="Digite o titulo da notícia" name="search"  type="search" />
 <button type="submit">
     <i class="fa fa-search" aria-hidden="true"></i>
 </button>
