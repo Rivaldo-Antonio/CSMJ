@@ -41,13 +41,10 @@ Route::middleware(['auth'])->group(function () {
         /* gallery */
         Route::get('admin/gallery/index', ['as' => 'admin.gallery.index', 'uses' => 'Admin\GalleryController@list']);
         Route::get('admin/gallery/show/{id}', ['as' => 'admin.gallery.show', 'uses' => 'Admin\GalleryController@show']);
-
         Route::get('admin/gallery/create', ['as' => 'admin.gallery.create', 'uses' => 'Admin\GalleryController@create']);
         Route::post('admin/gallery/store', ['as' => 'admin.gallery.store', 'uses' => 'Admin\GalleryController@store']);
-
         Route::get('admin/gallery/edit/{id}', ['as' => 'admin.gallery.edit', 'uses' => 'Admin\GalleryController@edit']);
         Route::put('admin/gallery/update/{id}', ['as' => 'admin.gallery.update', 'uses' => 'Admin\GalleryController@update']);
-
         Route::get('admin/gallery/delete/{id}', ['as' => 'admin.gallery.delete', 'uses' => 'Admin\GalleryController@destroy']);
         /* end gallery */
 
@@ -93,10 +90,8 @@ Route::middleware(['auth'])->group(function () {
         /* slideshow */
         Route::get('admin/slideshow/index', ['as' => 'admin.slideshow.index', 'uses' => 'Admin\SlideShowController@list']);
         Route::get('admin/slideshow/show/{id}', ['as' => 'admin.slideshow.show', 'uses' => 'Admin\SlideShowController@show']);
-
         Route::get('admin/slideshow/create', ['as' => 'admin.slideshow.create', 'uses' => 'Admin\SlideShowController@create']);
         Route::post('admin/slideshow/store', ['as' => 'admin.slideshow.store', 'uses' => 'Admin\SlideShowController@store']);
-
         Route::get('admin/slideshow/edit/{id}', ['as' => 'admin.slideshow.edit', 'uses' => 'Admin\SlideShowController@edit']);
         Route::put('admin/slideshow/update/{id}', ['as' => 'admin.slideshow.update', 'uses' => 'Admin\SlideShowController@update']);
 
@@ -169,5 +164,38 @@ Route::middleware(['auth'])->group(function () {
 
         Route::get('admin/video/delete/{id}', ['as' => 'admin.video.delete', 'uses' => 'Admin\VideoController@destroy']);
         /* end video */
+
+
+        Route::get('admin/sobre-csmj/show', ['as' => 'admin.abouteCsmj.show', 'uses' => 'Admin\AbouteCsmjController@show']);
+        Route::get('admin/sobre-csmj/edit/{id}', ['as' => 'admin.abouteCsmj.message.edit', 'uses' => 'Admin\AbouteCsmjController@edit']);
+        Route::put('admin/sobre-csmj/update/{id}', ['as' => 'admin.abouteCsmj.message.update', 'uses' => 'Admin\AbouteCsmjController@update']);
+        /* member */
+
+
+  /* imageNews */
+  Route::get('admin/imageNews-csmj/create/{id}', ['as' => 'admin.imageNewscsmj.create', 'uses' => 'Admin\ImageGalleryCsmjController@create']);
+  Route::post('admin/imageNews-csmj/store/{id}', ['as' => 'admin.imageNewscsmj.store', 'uses' => 'Admin\ImageGalleryCsmjController@store']);
+
+  Route::get('admin/imageNews-csmj/delete/{id}', ['as' => 'admin.imageNewscsmj.delete', 'uses' => 'Admin\ImageGalleryCsmjController@destroy']);
+  /* End imageNews */
+
+/* gallery */
+Route::get('admin/gallery-csmj/index', ['as' => 'admin.galleryCsmj.index', 'uses' => 'Admin\GalleryCsmjController@list']);
+Route::get('admin/gallery-csmj/show/{id}', ['as' => 'admin.galleryCsmj.show', 'uses' => 'Admin\GalleryCsmjController@show']);
+Route::get('admin/gallery-csmj/create', ['as' => 'admin.galleryCsmj.create', 'uses' => 'Admin\GalleryCsmjController@create']);
+Route::post('admin/gallery-csmj/store', ['as' => 'admin.galleryCsmj.store', 'uses' => 'Admin\GalleryCsmjController@store']);
+Route::get('admin/gallery-csmj/edit/{id}', ['as' => 'admin.galleryCsmj.edit', 'uses' => 'Admin\GalleryCsmjController@edit']);
+Route::put('admin/gallery-csmj/update/{id}', ['as' => 'admin.galleryCsmj.update', 'uses' => 'Admin\GalleryCsmjController@update']);
+Route::get('admin/gallery-csmj/delete/{id}', ['as' => 'admin.galleryCsmj.delete', 'uses' => 'Admin\GalleryCsmjController@destroy']);
+/* end gallery */
+         /* video csmj */
+         Route::get('admin/video-csmj/index', ['as' => 'admin.videoCsmcj.index', 'uses' => 'Admin\VideoCsmcjController@list']);
+         Route::get('admin/video-csmj/show/{id}', ['as' => 'admin.videoCsmcj.show', 'uses' => 'Admin\VideoCsmcjController@show']);
+         Route::get('admin/video-csmj/create', ['as' => 'admin.videoCsmcj.create', 'uses' => 'Admin\VideoCsmcjController@create']);
+         Route::post('admin/video-csmj/store', ['as' => 'admin.videoCsmcj.store', 'uses' => 'Admin\VideoCsmcjController@store']);
+         Route::get('admin/video-csmj/edit/{id}', ['as' => 'admin.videoCsmcj.edit', 'uses' => 'Admin\VideoCsmcjController@edit']);
+         Route::put('admin/video-csmj/update/{id}', ['as' => 'admin.videoCsmcj.update', 'uses' => 'Admin\VideoCsmcjController@update']);
+         Route::get('admin/video-csmj/delete/{id}', ['as' => 'admin.videoCsmcj.delete', 'uses' => 'Admin\VideoCsmcjController@destroy']);
+         /* end csmj */
     });
 });

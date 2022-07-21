@@ -19,9 +19,10 @@
                                        <li><a href="{{ route('site.home') }}">Home</a></li>
                                        <li><a href="#">CSMJ</a>
                                                    <ul class="submenu">
+                                                    <li><a href="{{route('site.aboute')}}">Sobre o CSMJ</a></li>
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
-                                                       <li><a href="{{ route('site.executiveSecretary.message') }}">Secretário Executivo  </a></li>
+                                                       <li><a href="">Secretário Executivo  </a></li>
                                                        <li><a href="{{route('site.advice')}}">Conselho/Deliberações</a></li>
                                                    </ul>
                                        </li>

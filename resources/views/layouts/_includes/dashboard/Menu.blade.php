@@ -94,30 +94,11 @@
                         </li>
                     </ul>
 
-                    <li class="nav-item dropdown">
-                        <a href="#members" data-toggle="collapse" aria-expanded="false"
-                            class="dropdown-toggle nav-link">
-                            <i class="fe fe-users fe-16"></i>
 
 
-                            <span class="ml-3 item-text">Membros Auxiliares</span>
-                        </a>
-                        <ul class="collapse list-unstyled pl-4 w-100" id="members">
 
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.member.create') }}">
-                                    <span class="ml-1 item-text">Cadastrar Membro</span>
-                                </a>
-                            </li>
 
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.member.index') }}">
-                                    <span class="ml-1 item-text">Listar Membros</span>
-                                </a>
-                            </li>
 
-                        </ul>
-                    </li>
 
                     <ul class="navbar-nav flex-fill w-100 mb-2">
                         <li class="nav-item w-100">
@@ -178,6 +159,66 @@
                     </li>
 
 
+
+                    {{-- Menu de Slideshows --}}
+                    <p class="text-muted nav-heading mt-2 mb-1">
+                        <span> Sobre O CSMJ</span>
+                    </p>
+
+
+                    <ul class="navbar-nav flex-fill w-100 mb-2">
+
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.abouteCsmj.show') }}">
+
+                                <i class="fe fe-file-text fe-16"></i>
+                                <span class="ml-3 item-text">Sobre O CSMJ </span>
+                            </a>
+                        </li>
+
+
+                    <li class="nav-item dropdown">
+                        <a href="#galleryCsmj" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Galerias</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="galleryCsmj">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Galeria</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.index') }}">
+                                    <span class="ml-1 item-text">Listar Galerias</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                    <li class="nav-item dropdown">
+                        <a href="#videoCsmcj" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                            <i class="fe fe-video fe-16"></i>
+                            <span class="ml-3 item-text"> Vídeos </span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="videoCsmcj">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Video</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.index') }}">
+                                    <span class="ml-1 item-text">Listar Vídeos </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    </ul>
 
 
                     {{-- Menu de Notícias --}}

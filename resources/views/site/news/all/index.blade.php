@@ -42,11 +42,11 @@
 
 
 
-                <div class="col-12 col-lg-12">
+                <div class="col-9 col-lg-9">
 
                     <div class="input-group">
-                        <input type="search" name="search"  class="form-control rounded" required placeholder="Digite o titulo da notícia" aria-label="Search" aria-describedby="search-addon" />
-                        <button type="button" class="btn btn-outline-primary">Pesquisar</button>
+                        <input type="search" name="search"  class="form-control form-control-lg" required placeholder="Pesquisar" aria-label="Search" aria-describedby="search-addon" />
+                        <button style="border-radius:5px;" type="button" class="btn btn-outline-primary">Pesquisar</button>
                       </div>
                 </div>
             </div>

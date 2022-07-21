@@ -31,7 +31,7 @@
                                 </ul>
                             </p>
                         </div>
-                   
+
                     </div>
                 </div>
             </div>
@@ -42,8 +42,8 @@
                 <div class="bottom-top ">
                     <div class="row ">
                         <div class="col-xl-12 ">
-                            <div class="d-flex justify-content-between flex-wrap align-items-center ">
-                                <div class="footer-info-left d-none d-lg-block ">
+                            <div class="d-flex justify-content-between flex-wrap align-items-rigth ">
+                                <div class="footer-info-rigth d-none d-lg-block ">
                                     <ul>
                                         <li>Telefone: {{ $configuration->telefone }}</li>
                                         <li>Email: {{ $configuration->email }}</li>

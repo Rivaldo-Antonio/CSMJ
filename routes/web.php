@@ -4,11 +4,21 @@ use Illuminate\Support\Facades\Route;
 
 /* SITE */
 route::get('/', ['as' => 'site.home', 'uses' => 'Site\HomeController@index']);
+
+
+/* aboute */
+route::get('/sobre', ['as' => 'site.aboute', 'uses' => 'Site\AboutController@index']);
 /* noticias */
 Route::get('/noticias', ['as' => 'site.news', 'uses' => 'Site\NewsController@index']);
 Route::get('/noticia/{title}', ['as' => 'site.news.show', 'uses' => 'Site\NewsController@show']);
 Route::post('/noticia/pesquisa', ['as' => 'site.news.search', 'uses' => 'Site\NewsController@search']);
 Route::get('/noticia/pesquisa/{title}', ['as' => 'site.news.find', 'uses' => 'Site\NewsController@find']);
+
+
+
+/* Galeria fotos */
+Route::get('/galeria-csmj/imagens', ['as' => 'site.galleryCsmj', 'uses' => 'Site\GalleryCsmjController@index']);
+Route::get('/galeria-csmj/imagens/{name}', ['as' => 'site.galleryCsmj.show', 'uses' => 'Site\GalleryCsmjController@show']);
 
 
 /* Galeria fotos */
@@ -30,7 +40,7 @@ Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\Searc
 
 
 
-Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary', 'uses' => 'Site\ExecutiveSecretaryController@index']);
+Route::get('/secretario-executivo', ['as' => 'site.executiveSecretar', 'uses' => 'Site\ExecutiveSecretaryController@index']);
 Route::get('/secretario-executivo/mensagem', ['as' => 'site.executiveSecretary.message', 'uses' => 'Site\ExecutiveSecretaryController@message']);
 Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary.search', 'uses' => 'Site\ExecutiveSecretaryController@create']);
 Route::get('/secretario-executivo/find', ['as' => 'site.executiveSecretary.search.find', 'uses' => 'Site\ExecutiveSecretaryController@find']);

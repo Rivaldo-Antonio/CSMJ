@@ -25,9 +25,6 @@ class InformationNoteFactory extends Factory
 
             'text' => "Divulga-se nota à imprensa sobre os processos referentes a
             João Rendeiro.",
-            'botao' => "Ler",
-
-
-        ];
+            'botao' => "Ler",  ];
     }
 }
