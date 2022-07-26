@@ -14,8 +14,8 @@
                             <ul>
                                 <li><a href="{{ route('site.president') }} ">Presidente</a></li>
                                 <li><a href="{{ route( 'site.home') }} ">Plenário/Deliberações</a></li>
-                                <li><a href="{{ route( 'site.home') }} ">Secretariado Executivo</a></li>
-                                <li><a href="{{ route( 'site.gallery') }} ">Galerias</a></li>
+                                <li><a href="{{ route( 'site.home') }} ">Secretário Executivo</a></li>
+                                <li><a href="{{ route( 'site.gallery') }} ">Vogais</a></li>
 
                             </ul>
 
@@ -25,9 +25,9 @@
                             <p>
                                 <ul>
                                     <li><a href="{{ route( 'site.news') }} ">Notícias</a></li>
-
-                                    <li><a href="{{ route( 'site.home') }} ">Comunicados</a></li>
-                                    <li><a href="{{ route( 'site.home') }} ">Calendário de Actividades</a></li>
+                                    <li><a href="{{ route( 'site.home') }} ">Galeria</a></li>
+                                    <li><a href="{{ route( 'site.home') }} ">Intervenções e Mensagens</a></li>
+                                    <li><a href="{{ route( 'site.home') }} ">Documentos</a></li>
                                 </ul>
                             </p>
                         </div>
@@ -44,10 +44,8 @@
                         <div class="col-xl-12 ">
                             <div class="d-flex justify-content-between flex-wrap align-items-rigth ">
                                 <div class="footer-info-rigth d-none d-lg-block ">
-                                    <ul>
-                                        <li>Telefone: {{ $configuration->telefone }}</li>
-                                        <li>Email: {{ $configuration->email }}</li>
-                                        <li><a href="{{ route('site.policyPrivacy') }}">Termos de Uso &
+                                    <ul class="text-white">
+                                        <li>Telefone: {{ $configuration->telefone }} &nbsp;&nbsp;  | &nbsp;&nbsp; Email: {{ $configuration->email }} &nbsp;&nbsp; | &nbsp;&nbsp; <a href="{{ route('site.policyPrivacy') }}">Termos de Uso &
                                             Políticas de Privacidade</a></li>
                                     </ul>
                                 </div>
