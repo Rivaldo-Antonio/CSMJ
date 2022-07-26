@@ -47,11 +47,8 @@
 
                                        <li><a href="">Actividades</a>
                                                    <ul class="submenu">
-                                                       <li><a href="#">Comunicados </a></li>
-                                                       <li><a href="#">Circulares</a></li>
-                                                       <li><a href="#">Intervenções e Mensagens</a></li>
-                                                       <li><a href="#">Actividade Inspectiva</a></li>
-                                                       <li><a href="#">Calendário de Actividades</a></li>
+                                                    <li><a href="#">Documentos</a></li>
+                                                    <li><a href="{{ route('site.videos') }}">Intervenções e Mensagens</a></li>
                                                    </ul>
                                        </li>
 
