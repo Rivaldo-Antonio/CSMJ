@@ -22,7 +22,7 @@
                                                     <li><a href="{{route('site.aboute')}}">Sobre o CSMJ</a></li>
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
                                                        <li><a href="#">Vogais</a></li>
-                                                       <li><a href="">Secretário Executivo  </a></li>
+                                                       <li><a href="{{ route('site.executiveSecretary.index') }}">Secretário Executivo </a></li>
                                                        <li><a href="{{route('site.advice')}}">Conselho/Deliberações</a></li>
                                                    </ul>
                                        </li>
@@ -47,7 +47,7 @@
 
                                        <li><a href="">Actividades</a>
                                                    <ul class="submenu">
-                                                    <li><a href="#">Documentos</a></li>
+                                                    <li><a href="{{ route('site.documents') }}">Documentos</a></li>
                                                     <li><a href="{{ route('site.videos') }}">Intervenções e Mensagens</a></li>
                                                    </ul>
                                        </li>

@@ -15,7 +15,10 @@ class CreateExecutiveSecretaryTable extends Migration
     {
         Schema::create('executive_secretary', function (Blueprint $table) {
             $table->id();
-            $table->string('about')->nullable();
+            $table->string('title', 255);
+            $table->longText('information')->nullable();
+            $table->string('file', 255)->nullable();
+            $table->softDeletes();
             $table->timestamps();
         });
     }

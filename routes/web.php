@@ -33,17 +33,20 @@ route::post('site/help/email', ['as' => 'site.help.email', 'uses' => 'Site\Email
 Route::get('/definição', ['as' => 'site.definition', 'uses' => 'Site\DefinitionController@index']);
 
 Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentController@index']);
+
+
+
 Route::get('/presidente/mensagem', ['as' => 'site.president.message', 'uses' => 'Site\PresidentController@message']);
 Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchController@create']);
 Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\SearchController@find']);
 
 
+Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary.index', 'uses' => 'Site\ExecutiveSecretaryController@index']);
+Route::get('/documentos', ['as' => 'site.documents', 'uses' => 'Site\DocumentController@index']);
 
 
-Route::get('/secretario-executivo', ['as' => 'site.executiveSecretar', 'uses' => 'Site\ExecutiveSecretaryController@index']);
-Route::get('/secretario-executivo/mensagem', ['as' => 'site.executiveSecretary.message', 'uses' => 'Site\ExecutiveSecretaryController@message']);
-Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary.search', 'uses' => 'Site\ExecutiveSecretaryController@create']);
-Route::get('/secretario-executivo/find', ['as' => 'site.executiveSecretary.search.find', 'uses' => 'Site\ExecutiveSecretaryController@find']);
+
+
 
 
 /* Galeria de Videos */

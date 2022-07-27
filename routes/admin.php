@@ -68,6 +68,16 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/president/edit/{id}', ['as' => 'admin.president.edit', 'uses' => 'Admin\PresidentController@edit']);
         Route::put('admin/president/update/{id}', ['as' => 'admin.president.update', 'uses' => 'Admin\PresidentController@update']);
 
+
+          /**SecretaryExecutive */
+          Route::get('admin/secretario-executivo/show', ['as' => 'admin.executiveSecretary.show', 'uses' => 'Admin\ExecutiveSecretaryController@show']);
+
+          Route::get('admin/secretario-executivo/edit/{id}', ['as' => 'admin.executiveSecretary.edit', 'uses' => 'Admin\ExecutiveSecretaryController@edit']);
+          Route::put('admin/secretario-executivo/update/{id}', ['as' => 'admin.executiveSecretary.update', 'uses' => 'Admin\ExecutiveSecretaryController@update']);
+
+
+
+
         /**President Message */
         Route::get('admin/president_message/show', ['as' => 'admin.president.message.show', 'uses' => 'Admin\PresidentMessageController@show']);
 
@@ -94,9 +104,21 @@ Route::middleware(['auth'])->group(function () {
         Route::post('admin/slideshow/store', ['as' => 'admin.slideshow.store', 'uses' => 'Admin\SlideShowController@store']);
         Route::get('admin/slideshow/edit/{id}', ['as' => 'admin.slideshow.edit', 'uses' => 'Admin\SlideShowController@edit']);
         Route::put('admin/slideshow/update/{id}', ['as' => 'admin.slideshow.update', 'uses' => 'Admin\SlideShowController@update']);
-
         Route::get('admin/slideshow/delete/{id}', ['as' => 'admin.slideshow.delete', 'uses' => 'Admin\SlideShowController@destroy']);
         /* end slideshow */
+
+
+
+        /* slideshow */
+        Route::get('admin/documentos/index', ['as' => 'admin.documents.index', 'uses' => 'Admin\DocumentController@list']);
+        Route::get('admin/documentos/show/{id}', ['as' => 'admin.documents.show', 'uses' => 'Admin\DocumentController@show']);
+        Route::get('admin/documentos/create', ['as' => 'admin.documents.create', 'uses' => 'Admin\DocumentController@create']);
+        Route::post('admin/documentos/store', ['as' => 'admin.documents.store', 'uses' => 'Admin\DocumentController@store']);
+        Route::get('admin/documentos/edit/{id}', ['as' => 'admin.documents.edit', 'uses' => 'Admin\DocumentController@edit']);
+        Route::put('admin/documentos/update/{id}', ['as' => 'admin.documents.update', 'uses' => 'Admin\DocumentController@update']);
+        Route::get('admin/documentos/delete/{id}', ['as' => 'admin.documents.delete', 'uses' => 'Admin\DocumentController@destroy']);
+        /* end slideshow */
+
          /* Information note */
 
          Route::get('admin/nota_informativa/show', ['as' => 'admin.note.show', 'uses' => 'Admin\InformationNoteController@show']);
