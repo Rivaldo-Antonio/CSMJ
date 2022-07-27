@@ -17,7 +17,7 @@ class AboutCsmjFactory extends Factory
     {
         return [
 
-            'aboute' => " a que vai a mensagem acerca do csmj",
+            'aboute' => "a que vai a mensagem acerca do csmj",
             ];
     }
 }

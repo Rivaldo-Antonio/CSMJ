@@ -1,5 +1,5 @@
 @extends('layouts.merge.site')
-@section('titulo', 'Presidente')
+@section('titulo', 'Sobre o CSMJ')
 @section('content')
 
     <!-- ====== Banner Start ====== -->
