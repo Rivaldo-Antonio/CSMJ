@@ -5,10 +5,10 @@
             <div class="container ">
                 <div class="footer-menu ">
                     <div class="row ">
-                        <div class="col-md-6 col-lg-3">
+                        <div class="col-md-6 col-lg-4">
                             <img src="/site/img/logo/icon-cmj.png " width="300 " alt="Logo" style="margin-left: -20px;">
                         </div>
-                        <div class="col-md-6 col-lg-3 ">
+                        <div class="col-md-6 col-lg-4 ">
                             <h4 class="text-white ">CSMJ</h4>
 
                             <ul>
@@ -20,7 +20,7 @@
                             </ul>
 
                         </div>
-                        <div class="col-md-6 col-lg-3 ">
+                        <div class="col-md-6 col-lg-4 ">
                             <h4 class="text-white ">Informações</h4>
                             <p>
                                 <ul>

@@ -156,8 +156,8 @@
         <div class="container ">
             <div class="row align-items-center slider-home1 ">
                 <div class="col text-center ">
-                    <a class="button trans-btn ">
-                        Deliberações
+                    <a href="{{route('site.documents')}}" class="button trans-btn ">
+                        Documentos
                     </a>
                 </div>
 
