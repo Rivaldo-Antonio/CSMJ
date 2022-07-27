@@ -33,7 +33,7 @@
                                 {{ $item->title }}
                             </h5>
 
-                            <p style="color: #333 !important;"><a style="color: #333 !important;" target="_blank" href="/storage/{{ $item->file }}">Baixar
+                            <p style="color: #333 !important; font-weight:bold;"><a style="color: #333 !important;" target="_blank" href="/storage/{{ $item->file }}">Baixar
                                 documento</a></p>
 
                         </div>

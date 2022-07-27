@@ -19,13 +19,19 @@
     </div>
 
     <div id="about " class="about-area area-padding p-10 py-10 " style="margin: 0 auto !important; ">
-        <p>ddddddddddddddddddddddddddddddddddddd</p>
 
         <div class="container ">
             <div class="row justify-content-center ">
                 <div class="col-12 ">
+
+                    <div style="text-align:justify;" class="col-md-12 text-dark my-5">
+                        {!! html_entity_decode($information->aboute) !!}
+                    </div>
+
+
+
                     <div class="section-tittle text-center ">
-                        <h2><a >Galeria de Imagens</a></h2>
+                        <h2><a >Imagens</a></h2>
 
                     </div>
                 </div>
@@ -45,7 +51,7 @@
                                 <article class="blog_item col-md-6 col-lg-4">
                                     <div class="blog_item_img">
                                         <a href="{{route('site.galleryCsmj.show',$item->name)}}">
-                                            <div class="card-img rounded-0 img-fluid"
+                                            <div class="card-img rounded img-fluid"
                                                 style='background-image:url("/storage/{{ $item->cover }}");background-position:center;background-size:cover;height:300px;'>
                                             </div>
                                         </a>
@@ -53,8 +59,8 @@
                                     </div>
                                     <div class="blog_details" style="margin-top: -40px;">
                                         <a class="d-inline-block" href="{{route('site.galleryCsmj.show',$item->name)}}">
-                                            <h2 class="blog-head">
-                                                <?php echo mb_substr( "$item->name", 0, 30, 'UTF-8' ); ?>
+                                            <h2 style="color: #333 !important; font-weight:bold;" class="blog-head">
+                                                {{ mb_substr( "$item->name", 0, 30, 'UTF-8' )}}
                                             </h2>
                                         </a>
 
@@ -81,7 +87,7 @@
             <div class="row justify-content-center ">
                 <div class="col-12 ">
                     <div class="section-tittle text-center ">
-                        <h2><a >Galeria de Vídeos</a></h2>
+                        <h2><a >Vídeos</a></h2>
 
                     </div>
                 </div>
@@ -95,14 +101,14 @@
             <div class="row p-10 py-10 ">
 
                 @foreach ($videocsmj as $item)
-                            <div class="col-lg-4 col-md-6 ">
+                            <div class="col-lg-4 col-md-6">
                                 <div class="ud-single-blog ">
                                     <iframe class="img-fluid img-center " width="400 " height="250 "
                                         src="{{$item->link}}" frameborder="0 "
                                         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture "
                                         allowfullscreen></iframe>
                                     <div class="ud-blog-content ">
-                                        <h5 class="ud-blog-title p-4 ">{{$item->title}}</h5>
+                                        <h5 style="color: #333 !important; font-weight:bold;" class="ud-blog-title p-4 ">{{$item->title}}</h5>
                                     </div>
                                 </div>
                             </div>

@@ -15,7 +15,7 @@ class DocumentController extends Controller
      */
     public function index()
     {
-        $response['document'] = Document::get();
+        $response['document'] = Document::orderBy('id', 'desc')->paginate(9);
         return view('site.document.index', $response);
     }
 

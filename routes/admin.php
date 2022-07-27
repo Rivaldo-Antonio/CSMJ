@@ -189,8 +189,8 @@ Route::middleware(['auth'])->group(function () {
 
 
         Route::get('admin/sobre-csmj/show', ['as' => 'admin.abouteCsmj.show', 'uses' => 'Admin\AbouteCsmjController@show']);
-        Route::get('admin/sobre-csmj/edit/{id}', ['as' => 'admin.abouteCsmj.message.edit', 'uses' => 'Admin\AbouteCsmjController@edit']);
-        Route::put('admin/sobre-csmj/update/{id}', ['as' => 'admin.abouteCsmj.message.update', 'uses' => 'Admin\AbouteCsmjController@update']);
+        Route::get('admin/sobre-csmj/edit/{id}', ['as' => 'admin.abouteCsmj.edit', 'uses' => 'Admin\AbouteCsmjController@edit']);
+        Route::put('admin/sobre-csmj/update/{id}', ['as' => 'admin.abouteCsmj.update', 'uses' => 'Admin\AbouteCsmjController@update']);
         /* member */
 
 
