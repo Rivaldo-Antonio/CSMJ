@@ -24,9 +24,12 @@
             <div class="row justify-content-center ">
                 <div class="col-12 ">
 
+                    @isset($information)
                     <div style="text-align:justify;" class="col-md-12 text-dark my-5">
                         {!! html_entity_decode($information->aboute) !!}
                     </div>
+                    @endisset
+
 
 
 
