@@ -6,7 +6,7 @@
         <div class="card-body">
             <h2 class="h5 page-title">
 
-                <a href="{{ route('admin.abouteCsmj.message.show') }}"><u>Ver Mensagem do Presidente</u></a>
+                <a href="{{ route('admin.abouteCsmj.show') }}"><u>Ver Mensagem do Presidente</u> </a>
                 CSMJ - Editar Mensagem do Presidente
 
             </h2>

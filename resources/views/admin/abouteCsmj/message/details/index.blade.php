@@ -15,7 +15,7 @@
                     <div class="col-auto">
                         @isset($aboutCsmj)
                             <a type="button" class="btn btn-sm btn-primary text-white"
-                                href="{{ route('admin.abouteCsmj.message.edit', $aboutCsmj->id) }}">
+                                href="{{ route('admin.abouteCsmj.edit', $aboutCsmj->id) }}">
                                 <span class="fe fe-edit fe-16 mr-2"></span>Editar o Texto
                             </a>
                         @endisset
