@@ -29,11 +29,11 @@
                     @foreach ($document as $item)
                     <div class="col-md-4">
                         <div style="text-align:justify;" class=" mt-2 text-justify">
-                            <h5 style="cursor: pointer;" class="text-dark">
+                            <h5 style="cursor: pointer;font-weight:bold !important;color: #333 !important;" class="text-dark">
                                 {{ $item->title }}
                             </h5>
 
-                            <p style="color: #333 !important; font-weight:bold;"><a style="color: #333 !important;" target="_blank" href="/storage/{{ $item->file }}">Baixar
+                            <p style=""><a style="color: #333 !important;" target="_blank" href="/storage/{{ $item->file }}">Baixar
                                 documento</a></p>
 
                         </div>
