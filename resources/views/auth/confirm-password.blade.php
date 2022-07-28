@@ -3,7 +3,7 @@
         <x-slot name="logo">
             <a href="{{ route('site.home') }}">
                    {{-- <x-application-logo class="w-20 h-20 fill-current text-gray-500" /> --}}
-                   <img src="/images/logotipo/logo.png" alt="Logo" width="150">
+                      <img src="/site/img/logo/logo.png" alt="Logo" width="350">
             </a>
         </x-slot>
 
