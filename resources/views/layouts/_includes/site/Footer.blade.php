@@ -13,9 +13,9 @@
 
                             <ul>
                                 <li><a href="{{ route('site.president') }} ">Presidente</a></li>
-                                <li><a href="{{ route( 'site.home') }} ">Plenário/Deliberações</a></li>
-                                <li><a href="{{ route( 'site.home') }} ">Secretário Executivo</a></li>
-                                <li><a href="{{ route( 'site.gallery') }} ">Vogais</a></li>
+                                <li><a href="{{ route( 'site.advice') }} ">Conselho/Deliberações</a></li>
+                                <li><a href="{{ route( 'site.executiveSecretary.index') }} ">Secretário Executivo</a></li>
+                                <li><a href="{{ route( 'site.vowel') }} ">Vogais</a></li>
 
                             </ul>
 
@@ -25,9 +25,9 @@
                             <p>
                                 <ul>
                                     <li><a href="{{ route( 'site.news') }} ">Notícias</a></li>
-                                    <li><a href="{{ route( 'site.home') }} ">Galeria</a></li>
-                                    <li><a href="{{ route( 'site.home') }} ">Intervenções e Mensagens</a></li>
-                                    <li><a href="{{ route( 'site.home') }} ">Documentos</a></li>
+                                    <li><a href="{{ route( 'site.gallery') }} ">Galeria</a></li>
+                                    <li><a href="{{ route( 'site.videos') }} ">Intervenções e Mensagens</a></li>
+                                    <li><a href="{{ route( 'site.documents') }} ">Documentos</a></li>
                                 </ul>
                             </p>
                         </div>
@@ -71,7 +71,7 @@
                             <div class="footer-copy-right text-center text-white">
                                 <small class="mb-0">
                                     Conselho Superior de Magistratura Judicial © Todos Direitos Reservados | By
-                                    <a href="https://www.infosi.gov.ao/ ">INFOSI</a>
+                                    <a target="_blank" href="https://www.infosi.gov.ao/ ">INFOSI</a>
                                 </small> <br>
                                 <small class="mb-0">
                                     Rua 1º Congresso - Ex-Edifício da Assembleia Nacional

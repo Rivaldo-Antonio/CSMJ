@@ -20,13 +20,13 @@ class AbouteCsmjController extends Controller
         $response['aboutCsmj'] = AboutCsmj::first();
            //Logger
            $this->Logger->log('info', 'Visualizou a mensagem do csmj');
-          
+
         return view('admin.abouteCsmj.message.details.index', $response);
     }
 
     public function edit($id)
     {
-        $response['presidents'] = AboutCsmj::find($id);
+        $response['aboutCsmj'] = AboutCsmj::find($id);
           //Logger
           $this->Logger->log('info', 'Entrou em editar a Mensagem do Presidente');
         return view('admin.abouteCsmj.message.edit.index', $response);
@@ -35,16 +35,14 @@ class AbouteCsmjController extends Controller
     public function update(Request $request, $id)
     {
         $validation = $request->validate([
-            'information' => 'required|min:20'
-
+            'aboute' => 'min:20'
         ]);
 
-
         AboutCsmj::find($id)->update([
-            'information' => $request->information,
+            'aboute' => $request->aboute
         ]);
          //Logger
          $this->Logger->log('info', 'Editou a Mensagem do Presidente');
-        return redirect()->route('admin.abouteCsmj.message.show')->with('edit', '1');
+        return redirect()->route('admin.abouteCsmj.show')->with('edit', '1');
     }
 }

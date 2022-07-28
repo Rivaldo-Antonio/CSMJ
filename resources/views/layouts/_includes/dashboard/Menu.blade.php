@@ -104,8 +104,25 @@
 
 
 
+                    <li class="nav-item dropdown">
+                        <a href="#vowel" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                            <i class="fe fe-award fe-16"></i>
+                            <span class="ml-3 item-text">Vogais</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="vowel">
 
-
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.vowel.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Vogal</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.vowel.index') }}">
+                                    <span class="ml-1 item-text">Listar Vogais</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
 
 
 
@@ -246,8 +263,6 @@
                         <span> Notícias </span>
                     </p>
                     {{-- categoria de Notícias --}}
-
-
 
                     <ul class="navbar-nav flex-fill w-100 mb-2">
                         <li class="nav-item w-100">

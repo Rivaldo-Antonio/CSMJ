@@ -12,3 +12,17 @@
 .pb {
     padding-bottom: 30px;
 }
+
+
+ .p-4 #vowel-function:after{
+    background-color: #fdc800;
+    content: "";
+    height: 5px;
+    margin-top: 26px;
+    position: absolute;
+    width: 60px;
+    margin-left: -118px;
+
+}
+
+

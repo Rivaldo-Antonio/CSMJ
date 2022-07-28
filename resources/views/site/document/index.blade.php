@@ -29,7 +29,7 @@
                     @foreach ($document as $item)
                     <div class="col-md-4">
                         <div style="text-align:justify;" class=" mt-2 text-justify">
-                            <h5 style="cursor: pointer;font-weight:bold !important;color: #333 !important;" class="text-dark">
+                            <h5 style="cursor: pointer;font-weight:bold !important;" class="text-dark">
                                 {{ $item->title }}
                             </h5>
 
@@ -39,6 +39,10 @@
                         </div>
                     </div>
                     @endforeach
+
+                    <nav class="blog-pagination justify-content-center d-flex mt-0">
+                        <b>  {{ $document->links() }}</b>
+                      </nav>
 
 
 
