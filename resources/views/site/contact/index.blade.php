@@ -23,43 +23,38 @@
                     <div class="col-12">
                         <h2 class="contact-title">Entre em Contacto</h2>
                     </div>
-                    <div class="col-lg-7"
-                        @if ($errors->any()) <div class="alert alert-danger">
-                        <ul>
-                            @foreach ($errors->all() as $error)
-                                <li>{{ $error }}</li>
-                            @endforeach
-                        </ul>
-                    </div> @endif>
-                        <form class="form-contact contact_form" method="post" action="{{ route('site.help.email') }}" id="contactForm"
-                            >
+                    <div class="col-lg-7">
+                        @if ($errors->any())
+                            <div class="alert alert-danger">
+                                <ul>
+                                    @foreach ($errors->all() as $error)
+                                        <li>{{ $error }}</li>
+                                    @endforeach
+                                </ul>
+                            </div>
+                        @endif
+                        <form class="form-contact contact_form" method="post" action="{{ route('site.help.email') }}"
+                            id="contactForm">
                             @csrf
                             <div class="row">
-                                <div class="col-sm-6">
+                                <div class="col-lg-6">
                                     <div class="form-group">
-                                        <input class="form-control valid" name="name" id="name" type="text"
-                                            onfocus="this.placeholder = ''" onblur="this.placeholder = 'Nome'"
-                                            placeholder="Nome" />
+                                        <input class="form-control border-secondary" name="name" id="name" type="text" placeholder="Nome" required/>
                                     </div>
                                 </div>
-                                <div class="col-sm-6">
+                                <div class="col-lg-6">
                                     <div class="form-group">
-                                        <input class="form-control valid" name="email" id="email" type="email"
-                                            onfocus="this.placeholder = ''" onblur="this.placeholder = 'Email'"
-                                            placeholder="Email" />
+                                        <input class="form-control border-secondary" name="email"  type="email" placeholder="Email" re />
                                     </div>
                                 </div>
-                                <div class="col-sm-6">
+                                <div class="col-lg-12">
                                     <div class="form-group">
-                                        <input class="form-control valid" name="subject" id="subject" type="subject"
-                                            onfocus="this.placeholder = ''" onblur="this.placeholder = 'Assunto'"
-                                            placeholder="Assunto" />
+                                        <input class="form-control border-secondary" name="subject"  type="text" placeholder="Assunto" />
                                     </div>
                                 </div>
                                 <div class="col-12">
                                     <div class="form-group">
-                                        <textarea class="form-control w-100" name="msg" id="msg" cols="30" rows="9" onfocus="this.placeholder = ''"
-                                            onblur="this.placeholder = 'Mensagem'" placeholder="Mensagem"></textarea>
+                                        <textarea class="form-control border-secondary w-100" name="msg" cols="30" rows="9" placeholder="Mensagem"></textarea>
                                     </div>
                                 </div>
                                 <div class="form-group{{ $errors->has('g-recaptcha-response') ? ' has-error' : '' }}">
@@ -84,7 +79,7 @@
                         <div class="media contact-info">
                             <span class="contact-info__icon"><i class="ti-home"></i></span>
                             <div class="media-body">
-                                <h3>Luanda, Angola</h3>
+                                <h3>Endereço:</h3>
                                 <p>
                                     {{ $configuration->adress }}
                                 </p>
@@ -93,7 +88,7 @@
                         <div class="media contact-info">
                             <span class="contact-info__icon"><i class="ti-tablet"></i></span>
                             <div class="media-body">
-                                <h3>Telf: </h3>
+                                <h3>Telefone: </h3>
                                 <p>
                                     {{ $configuration->telefone }}
                                 </p>
@@ -120,7 +115,10 @@
                             <noscript>
 
 
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d63074.55657926437!2d13.1587247031494!3d-8.864712712329446!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f357edb3dacb%3A0xd589a96e2b97a306!2sConselho%20Superior%20da%20Magistratura!5e0!3m2!1spt-PT!2sao!4v1658410579259!5m2!1spt-PT!2sao" width="730" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d63074.55657926437!2d13.1587247031494!3d-8.864712712329446!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f357edb3dacb%3A0xd589a96e2b97a306!2sConselho%20Superior%20da%20Magistratura!5e0!3m2!1spt-PT!2sao!4v1658410579259!5m2!1spt-PT!2sao"
+                                    width="730" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
             </div>

@@ -159,12 +159,10 @@
         <tbody>
             <tr style="vertical-align: top">
                 <td style="word-break: break-word;border-collapse: collapse !important;vertical-align: top">
-                    <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" style="background-color: #eeeeee;"><![endif]-->
-
 
                     <div class="u-row-container" style="padding: 0px;background-color: transparent">
                         <div class="u-row"
-                            style="Margin: 0 auto;min-width: 320px;max-width: 600px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;background-color: #ffffff;">
+                            style="Margin: 0 auto;min-width: 320px;max-width: 600px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;background-color: #951C12;">
                             <div
                                 style="border-collapse: collapse;display: table;width: 100%;background-color: transparent;">
                                 <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding: 0px;background-color: transparent;" align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:600px;"><tr style="background-color: #fff;"><![endif]-->
@@ -193,8 +191,8 @@
                                                                         align="center">
 
                                                                         <img align="center" border="0"
-                                                                            src="https://www.cne.ao/images/logotipo/logo.png"
-                                                                            alt="Image" title="Image" 
+                                                                            src="http://154.116.255.53:8080/site/img/logo/icon-cmj.png"
+                                                                            alt="Image" title="Image"
                                                                             width="200" />
 
                                                                     </td>
@@ -877,7 +875,7 @@
 
                     <div class="u-row-container" style="padding: 0px;background-color: transparent">
                         <div class="u-row"
-                            style="Margin: 0 auto;min-width: 320px;max-width: 600px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;background-color: #3C9EE0;">
+                            style="Margin: 0 auto;min-width: 320px;max-width: 600px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;background-color: #951C12;">
                             <div
                                 style="border-collapse: collapse;display: table;width: 100%;background-color: transparent;">
                                 <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding: 0px;background-color: transparent;" align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:600px;"><tr style="background-color: #3C9EE0;"><![endif]-->
@@ -900,9 +898,10 @@
 
                                                             <div class="v-text-align"
                                                                 style="color: #ecf7ff; line-height: 140%; text-align: center; word-wrap: break-word;">
-                                                                <p style="font-size: 14px; line-height: 140%;">&copy;
-                                                                    {{ date('Y') }} Todos os Direitos Reservados -
-                                                                    CSMJ</p>
+                                                                <p style="font-size: 14px; line-height: 140%;">
+                                                                    Conselho Superior de Magistratura Judicial <br>  Todos Direitos Reservados &copy; By
+                                                                    <a target="_blank" href="https://www.infosi.gov.ao/" style="color: #ecf7ff;">INFOSI</a>
+                                                                </p>
                                                             </div>
 
                                                         </td>
