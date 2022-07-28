@@ -108,23 +108,6 @@
 
 
 
-                    <ul class="navbar-nav flex-fill w-100 mb-2">
-                        <li class="nav-item w-100">
-                            <a class="nav-link" href="{{ route('admin.note.show') }}">
-
-                                <i class="fe fe-file-text fe-16"></i>
-                                <span class="ml-3 item-text">Nota à Imprensa</span>
-                            </a>
-                        </li>
-                        <li class="nav-item w-100">
-                            <a class="nav-link" href="{{ route('admin.definition.show') }}">
-
-                                <i class="fe fe-file-text fe-16"></i>
-                                <span class="ml-3 item-text">Definição</span>
-                            </a>
-                        </li>
-                    </ul>
-
 
 
                     <li class="nav-item dropdown">
@@ -147,25 +130,7 @@
                         </ul>
                     </li>
 
-                    <li class="nav-item dropdown">
-                        <a href="#documents" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
-                            <i class="fe fe-file-text fe-16"></i>
-                            <span class="ml-3 item-text">Documentos</span>
-                        </a>
-                        <ul class="collapse list-unstyled pl-4 w-100" id="documents">
 
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.documents.create') }}">
-                                    <span class="ml-1 item-text">Cadastrar Documentos</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.documents.index') }}">
-                                    <span class="ml-1 item-text">Listar Documentos</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
 
                     <li class="nav-item dropdown">
                         <a href="#commission" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
@@ -250,11 +215,51 @@
                     </ul>
 
 
+                    {{-- Menu de Slideshows --}}
+                    <p class="text-muted nav-heading mt-2 mb-1">
+                        <span>Actividades</span>
+                    </p>
+
+                    <li class="nav-item dropdown">
+                        <a href="#documents" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                            <i class="fe fe-file-text fe-16"></i>
+                            <span class="ml-3 item-text">Documentos</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="documents">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.documents.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Documentos</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.documents.index') }}">
+                                    <span class="ml-1 item-text">Listar Documentos</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+
                     {{-- Menu de Notícias --}}
                     <p class="text-muted nav-heading mt-4 mb-1">
                         <span> Notícias </span>
                     </p>
                     {{-- categoria de Notícias --}}
+
+
+
+                    <ul class="navbar-nav flex-fill w-100 mb-2">
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.note.show') }}">
+
+                                <i class="fe fe-file-text fe-16"></i>
+                                <span class="ml-3 item-text">Nota à Imprensa</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
                     <li class="nav-item dropdown">
                         <a href="#news" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
                             <i class="fe fe-rss fe-16"></i>
