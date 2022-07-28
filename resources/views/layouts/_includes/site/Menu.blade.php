@@ -21,7 +21,7 @@
                                                    <ul class="submenu">
                                                     <li><a href="{{route('site.aboute')}}">Sobre o CSMJ</a></li>
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
-                                                       <li><a href="#">Vogais</a></li>
+                                                       <li><a href="{{route('site.vowel')}}">Vogais</a></li>
                                                        <li><a href="{{ route('site.executiveSecretary.index') }}">Secretário Executivo </a></li>
                                                        <li><a href="{{route('site.advice')}}">Conselho/Deliberações</a></li>
                                                    </ul>

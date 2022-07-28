@@ -43,6 +43,8 @@ Route::get('/pesquisar/find', ['as' => 'site.search.find', 'uses' => 'Site\Searc
 
 Route::get('/secretario-executivo', ['as' => 'site.executiveSecretary.index', 'uses' => 'Site\ExecutiveSecretaryController@index']);
 Route::get('/documentos', ['as' => 'site.documents', 'uses' => 'Site\DocumentController@index']);
+Route::get('/vogais', ['as' => 'site.vowel', 'uses' => 'Site\VowelController@index']);
+Route::get('/vogais/{name}', ['as' => 'site.vowel.show', 'uses' => 'Site\VowelController@show']);
 
 
 

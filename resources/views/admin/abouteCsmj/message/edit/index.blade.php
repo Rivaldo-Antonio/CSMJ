@@ -7,7 +7,7 @@
             <h2 class="h5 page-title">
 
                 <a href="{{ route('admin.abouteCsmj.show') }}"><u>Ver Mensagem do Presidente</u> </a>
-                CSMJ - Editar Mensagem do Presidente
+                > CSMJ - Editar Mensagem do Presidente
 
             </h2>
         </div>
@@ -23,7 +23,7 @@
                     </ul>
                 </div>
             @endif
-            <form action='{{ route('admin.president.message.update', 1) }}' method="POST" enctype="multipart/form-data"
+            <form action='{{ route('admin.abouteCsmj.update', 1) }}' method="POST" enctype="multipart/form-data"
                 class="row">
                 @csrf
                 @method('PUT')

@@ -194,6 +194,21 @@ Route::middleware(['auth'])->group(function () {
         /* member */
 
 
+
+        /* video */
+        Route::get('admin/vogal/index', ['as' => 'admin.vowel.index', 'uses' => 'Admin\VowelController@list']);
+        Route::get('admin/vogal/show/{id}', ['as' => 'admin.vowel.show', 'uses' => 'Admin\VowelController@show']);
+
+        Route::get('admin/vogal/create', ['as' => 'admin.vowel.create', 'uses' => 'Admin\VowelController@create']);
+        Route::post('admin/vogal/store', ['as' => 'admin.vowel.store', 'uses' => 'Admin\VowelController@store']);
+
+        Route::get('admin/vogal/edit/{id}', ['as' => 'admin.vowel.edit', 'uses' => 'Admin\VowelController@edit']);
+        Route::put('admin/vogal/update/{id}', ['as' => 'admin.vowel.update', 'uses' => 'Admin\VowelController@update']);
+
+        Route::get('admin/vogal/delete/{id}', ['as' => 'admin.vowel.delete', 'uses' => 'Admin\VowelController@destroy']);
+        /* end video */
+
+
   /* imageNews */
   Route::get('admin/imageNews-csmj/create/{id}', ['as' => 'admin.imageNewscsmj.create', 'uses' => 'Admin\ImageGalleryCsmjController@create']);
   Route::post('admin/imageNews-csmj/store/{id}', ['as' => 'admin.imageNewscsmj.store', 'uses' => 'Admin\ImageGalleryCsmjController@store']);
