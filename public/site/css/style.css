@@ -556,7 +556,7 @@ hr {
     background: #b40000;
     font-family: "Roboto", sans-serif;
     text-transform: inherit!important;
-    padding: 30px 35px;
+
     color: #fff!important;
     cursor: pointer;
     display: inline-block;
@@ -581,7 +581,7 @@ hr {
     top: 0;
     width: 102%;
     height: 102%;
-    background: #ff6f00;
+    background: #3504049e;
     z-index: 1;
     border-radius: 0;
     transition: transform .5s;
@@ -1329,6 +1329,13 @@ hr {
     box-shadow: inset 0 0 0 1000px rgb(138, 25, 15, 0.5);
 }
 
+
+.slider-home-1 {
+    height: 400px;
+    width: 100%;
+    margin-bottom: 40px;
+    box-shadow: inset 0 0 0 1000px rgb(138, 25, 15, 0.5);
+}
 .slider-area {
     background-color: #f8f4f4
 }

@@ -109,7 +109,18 @@ Route::middleware(['auth'])->group(function () {
 
 
 
-        /* slideshow */
+        /* Image Document */
+        Route::get('admin/imagem/index', ['as' => 'admin.firstSlide.index', 'uses' => 'Admin\FirstSlideController@list']);
+        Route::get('admin/imagem/show/{id}', ['as' => 'admin.firstSlide.show', 'uses' => 'Admin\FirstSlideController@show']);
+        Route::get('admin/imagem/create', ['as' => 'admin.firstSlide.create', 'uses' => 'Admin\FirstSlideController@create']);
+        Route::post('admin/imagem/store', ['as' => 'admin.firstSlide.store', 'uses' => 'Admin\FirstSlideController@store']);
+        Route::get('admin/imagem/edit/{id}', ['as' => 'admin.firstSlide.edit', 'uses' => 'Admin\FirstSlideController@edit']);
+        Route::put('admin/imagem/update/{id}', ['as' => 'admin.firstSlide.update', 'uses' => 'Admin\FirstSlideController@update']);
+        Route::get('admin/imagem/delete/{id}', ['as' => 'admin.firstSlide.delete', 'uses' => 'Admin\FirstSlideController@destroy']);
+        /* end Image Document */
+
+
+        /* document */
         Route::get('admin/documentos/index', ['as' => 'admin.documents.index', 'uses' => 'Admin\DocumentController@list']);
         Route::get('admin/documentos/show/{id}', ['as' => 'admin.documents.show', 'uses' => 'Admin\DocumentController@show']);
         Route::get('admin/documentos/create', ['as' => 'admin.documents.create', 'uses' => 'Admin\DocumentController@create']);
@@ -117,7 +128,7 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/documentos/edit/{id}', ['as' => 'admin.documents.edit', 'uses' => 'Admin\DocumentController@edit']);
         Route::put('admin/documentos/update/{id}', ['as' => 'admin.documents.update', 'uses' => 'Admin\DocumentController@update']);
         Route::get('admin/documentos/delete/{id}', ['as' => 'admin.documents.delete', 'uses' => 'Admin\DocumentController@destroy']);
-        /* end slideshow */
+        /* end document */
 
          /* Information note */
 

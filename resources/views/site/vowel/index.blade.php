@@ -26,6 +26,8 @@
             <div class="container">
 
                     <div class="row  justify-content-center mx-auto">
+
+                        <h3>Juízes Conselheiros</h3>
                         @foreach ($vowel as $item)
 
 

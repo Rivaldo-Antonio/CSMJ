@@ -295,11 +295,33 @@
                         </ul>
                     </li>
 
-
                     {{-- Menu de Multimédia --}}
                     <p class="text-muted nav-heading mt-2 mb-1">
                         <span> Multimédia </span>
                     </p>
+
+
+                    <li class="nav-item dropdown">
+                        <a href="#FirstSlide" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Imagem Central</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="FirstSlide">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.firstSlide.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Imagem</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.firstSlide.index') }}">
+                                    <span class="ml-1 item-text">Listar Imagens</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
                     <li class="nav-item dropdown">
                         <a href="#slideshow" data-toggle="collapse" aria-expanded="false"
                             class="dropdown-toggle nav-link">
@@ -363,6 +385,9 @@
                             </li>
                         </ul>
                     </li>
+
+
+
 
                 @endif
 
