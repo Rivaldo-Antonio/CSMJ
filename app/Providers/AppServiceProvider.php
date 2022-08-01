@@ -27,11 +27,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-
-
-       Paginator::useBootstrap();
-      $response['configuration'] = Configuration::first();
-    view()->share($response);
-
+        Paginator::useBootstrap();
+        $response['configuration'] = Configuration::first();
+        view()->share($response);
     }
 }

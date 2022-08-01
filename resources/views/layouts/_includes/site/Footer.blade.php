@@ -110,7 +110,6 @@
 
 <script src="/site/js/jquery.form.js"></script>
 <script src="/site/js/jquery.validate.min.js"></script>
-<script src="/site/js/mail-script.js"></script>
 <script src="/site/js/jquery.ajaxchimp.min.js"></script>
 <script src="/site/js/plugins.js"></script>
 <script src="/site/js/main.js"></script>

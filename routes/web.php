@@ -62,6 +62,7 @@ Route::get('/politicas-de-privacidade', ['as' => 'site.policyPrivacy', 'uses' =>
 
 
 
+
 /* inclui as rotas de autenticação do ficheiro auth.php */
 require __DIR__ . '/auth.php';
 
