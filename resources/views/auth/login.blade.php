@@ -1,61 +1,66 @@
-<x-guest-layout>
-    <x-auth-card>
-        <x-slot name="logo">
-            <a href="{{ route('site.home') }}">
-                {{-- <x-application-logo class="w-20 h-20 fill-current text-gray-500" /> --}}
-                <img src="/site/img/logo/logo.png" alt="Logo" width="350">
-            </a>
-        </x-slot>
+@extends('layouts.merge.site')
+@section('titulo', 'Login')
+@section('content')
+    <!-- Login start -->
+    <div class="login-area pb-100 pt-100" style="padding-top:100px;padding-bottom:100px;background-image:url(/site/img/hero/court.jpg);background-position:center;
+     background-size:initial; height:650px; width:100%;no-repeat;box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.6);">
+        <div class="container">
+            <div  class="row">
 
-        <!-- Session Status -->
-        <x-auth-session-status class="mb-4 alert alert-info" :status="session('status')" />
+                <div style="margin-left:300px;" class="col-md-6 offset-md-3">
+                    <div class="login">
+                        <div class="login-form-container">
+                            <div class="login-text">
+                                <h2>Login</h2>
+                                <span>Por favor, faça login usando as suas credenciais.</span>
+                                <!-- Session Status -->
+                                <x-auth-session-status class="mb-4 alert alert-info" :status="session('status')" />
 
-        <!-- Validation Errors -->
-        <x-auth-validation-errors class="mb-4 alert alert-danger" :errors="$errors" />
+                                <!-- Validation Errors -->
+                                <x-auth-validation-errors class="mb-4 alert alert-danger" :errors="$errors" />
 
-        <form method="POST" action="{{ route('login') }}">
-            @csrf
+                            </div>
+                            <div class="login-form">
+                                <form method="POST" action="{{ route('login') }}">
+                                    @csrf
+                                    <!-- Email Address -->
+                                    <input type="email" name="email" placeholder="{{ __('Email') }}"
+                                        value="{{ old('email') }}" required autofocus>
 
-            <!-- Email Address -->
-            <div>
-                <x-label for="email" :value="__('Email')" />
+                                    <!-- Password -->
+                                    <input type="password" name="password" placeholder="Password" required
+                                        autocomplete="current-password">
+                                    <div class="button-box">
+                                        <div class="login-toggle-btn">
+                                            <!-- Remember Me -->
+                                            <input type="checkbox" id="remember" name="remember">
+                                            <label for="remember">{{ __('Remember me') }}</label>
 
-                <x-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required
-                    autofocus />
+                                            @if (Route::has('password.request'))
+                                                <a href="{{ route('password.request') }}">
+                                                    {{ __('Forgot your password?') }}
+                                                </a>
+                                            @endif
+                                        </div>
+                                        <button type="submit" class="default-btn">{{ __('Log in') }}</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </div>
+    </div>
+    <!-- Login end -->
+@endsection
+@section('CSSJS')
+    <link rel="stylesheet" href="/dashboard/css/style.css">
+@endsection
 
-            <!-- Password -->
-            <div class="mt-4">
-                <x-label for="password" :value="__('Password')" />
 
-                <x-input id="password" class="block mt-1 w-full" type="password" name="password" required
-                    autocomplete="current-password" />
-            </div>
 
-            <!-- Remember Me -->
-            <div class="block mt-4">
-                <label for="remember_me" class="inline-flex items-center">
-                    <input id="remember_me" type="checkbox"
-                        class="rounded border-gray-300 text-indigo-600 shadow-sm focus:border-indigo-300 focus:ring focus:ring-indigo-200 focus:ring-opacity-50"
-                        name="remember">
-                    <span class="ml-2 text-sm text-gray-600">{{ __('Remember me') }}</span>
-                </label>
-            </div>
 
-            <div class="text-center mb-4">
-                @if (Route::has('password.request'))
-                    <a class="underline text-sm text-gray-600 hover:text-gray-900"
-                        href="{{ route('password.request') }}">
-                        {{ __('Forgot your password?') }}
-                    </a>
-                @endif
-            </div>
 
-            <div class="flex items-center justify-end mt-4">
-                <x-button class="ml-3">
-                    {{ __('Log in') }}
-                </x-button>
-            </div>
-        </form>
-    </x-auth-card>
-</x-guest-layout>
+
+

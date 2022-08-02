@@ -109,6 +109,14 @@ Route::middleware(['auth'])->group(function () {
 
 
 
+         /* Supreme Court */
+         Route::get('admin/tribunal-supremo/show', ['as' => 'admin.supremeCourt.show', 'uses' => 'Admin\SupremeCourtController@show']);
+         Route::get('admin/tribunal-supremo/edit/{id}', ['as' => 'admin.supremeCourt.edit', 'uses' => 'Admin\SupremeCourtController@edit']);
+         Route::put('admin/tribunal-supremo/update/{id}', ['as' => 'admin.supremeCourt.update', 'uses' => 'Admin\SupremeCourtController@update']);
+         /* Supreme Court */
+
+
+
         /* Image Document */
         Route::get('admin/imagem/index', ['as' => 'admin.firstSlide.index', 'uses' => 'Admin\FirstSlideController@list']);
         Route::get('admin/imagem/show/{id}', ['as' => 'admin.firstSlide.show', 'uses' => 'Admin\FirstSlideController@show']);

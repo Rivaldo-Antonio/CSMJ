@@ -37,7 +37,7 @@
                                     </li>
                                        <li><a href="#">Tribunais</a>
                                            <ul class="submenu">
-                                               <li><a href="#">Tribunal Supremo</a></li>
+                                               <li><a href="{{route('site.supremeCourt')}}">Tribunal Supremo</a></li>
                                                <li><a href="#">Tibunal da Relação</a></li>
                                                <li><a href="#">Tribunal da 1ª Instância</a></li>
                                            </ul>

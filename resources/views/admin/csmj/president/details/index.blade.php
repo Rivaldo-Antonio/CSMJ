@@ -59,7 +59,7 @@
 
                             <b>Sobre o Presidente:</b>
                             <p class="mb-1 text-dark">
-                                {!! html_entity_decode($presidents->about) !!}
+                                {!! html_entity_decode($presidents->information) !!}
                             </p>
 
 
