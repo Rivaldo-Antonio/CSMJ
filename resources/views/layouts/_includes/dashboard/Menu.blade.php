@@ -258,6 +258,24 @@
                     </li>
 
 
+
+                     {{-- Menu de Slideshows --}}
+                     <p class="text-muted nav-heading mt-2 mb-1">
+                        <span>Tribunais</span>
+                    </p>
+
+                    <ul class="navbar-nav flex-fill w-100 mb-2">
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.supremeCourt.show') }}">
+
+                                <i class="fe fe-award fe-16"></i>
+                                <span class="ml-3 item-text">Tribunal Supremo</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+
                     {{-- Menu de Notícias --}}
                     <p class="text-muted nav-heading mt-4 mb-1">
                         <span> Notícias </span>
@@ -295,11 +313,33 @@
                         </ul>
                     </li>
 
-
                     {{-- Menu de Multimédia --}}
                     <p class="text-muted nav-heading mt-2 mb-1">
                         <span> Multimédia </span>
                     </p>
+
+
+                    <li class="nav-item dropdown">
+                        <a href="#FirstSlide" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Slideshow Inicial</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="FirstSlide">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.firstSlide.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Slideshow</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.firstSlide.index') }}">
+                                    <span class="ml-1 item-text">Listar Slideshow</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
                     <li class="nav-item dropdown">
                         <a href="#slideshow" data-toggle="collapse" aria-expanded="false"
                             class="dropdown-toggle nav-link">
@@ -363,6 +403,9 @@
                             </li>
                         </ul>
                     </li>
+
+
+
 
                 @endif
 

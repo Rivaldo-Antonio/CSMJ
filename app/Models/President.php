@@ -10,7 +10,7 @@ class President extends Model
 {
     use HasFactory, SoftDeletes;
     protected $table = 'presidents';
-    public $fillable = ['title', 'file','email','contact','address','about'];
+    public $fillable = ['title', 'file','information'];
 
      /**
      * The attributes that should be mutated to dates.

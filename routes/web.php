@@ -34,6 +34,8 @@ Route::get('/definição', ['as' => 'site.definition', 'uses' => 'Site\Definitio
 
 Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentController@index']);
 
+Route::get('/tribunal-supremo', ['as' => 'site.supremeCourt', 'uses' => 'Site\SupremeCourtController@index']);
+
 
 
 Route::get('/presidente/mensagem', ['as' => 'site.president.message', 'uses' => 'Site\PresidentController@message']);

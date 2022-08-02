@@ -8,6 +8,7 @@ use App\Models\President;
 use App\Models\SlideShow;
 use App\Models\MessagePresident;
 use App\Http\Controllers\Controller;
+use App\Models\FirstSlide;
 use App\Models\InformationNote;
 
 class HomeController extends Controller
@@ -24,6 +25,7 @@ class HomeController extends Controller
 
 
         $response['lastedslideshows'] = SlideShow::orderBy('id', 'desc')->limit(4)->get();
+        $response['firstSlide'] = FirstSlide::orderBy('id', 'desc')->get();
         $response['slideshows'] = SlideShow::orderBy('id', 'desc')->limit(10)->get();
         $response['news'] = News::where([['state', 'Autorizada']])->orderBy('id', 'desc')->limit(6)->get();
         $response['videos'] = Video::orderBy('id', 'desc')->limit(3)->get();

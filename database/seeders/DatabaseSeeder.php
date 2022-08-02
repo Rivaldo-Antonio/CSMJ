@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
+        \App\Models\SupremeCourt::factory(1)->create();
         \App\Models\ExecutiveSecretary::factory(1)->create();
         \App\Models\AboutCsmj::factory(1)->create();
         \App\Models\President::factory(1)->create();

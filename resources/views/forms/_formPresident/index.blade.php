@@ -38,8 +38,8 @@
             <h5 class="card-title">Sobre o Presidente</h5>
             <p>Digite o corpo da matéria</p>
             <!-- Create the editor container -->
-            <textarea name="about" id="editor1" style="min-height:300px; min-width:100%">
-       {{ isset($presidents->about) ? $presidents->about : '' }}
+            <textarea name="information" id="editor1" style="min-height:300px; min-width:100%">
+       {{ isset($presidents->information) ? $presidents->information : '' }}
         </textarea>
         </div>
     </div>

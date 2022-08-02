@@ -7,8 +7,15 @@
 
         <section id="slideshow">
             <div class="slick">
-                <div class="slider-home1"></div>
-                <div class="slider-bg1"></div>
+
+                @isset($firstSlide)
+                @foreach ($firstSlide as $item)
+                <div style='background-image:url("/storage/{{$item->image}}");background-position:center;background-size:cover;' class="slider-home1">
+
+                </div>
+                @endforeach
+                @endisset
+
 
 
             </div>
@@ -60,6 +67,9 @@
                 </div>
             </div>
         </section>
+
+
+
         <div class="third-section ">
             <div class="container ">
 
@@ -154,7 +164,8 @@
         <!-- deliberações -->
 
         <div class="container ">
-            <div class="row align-items-center slider-home1 ">
+            <div  class="row align-items-center slider-home1">
+
                 <div class="col text-center ">
                     <a href="{{route('site.documents')}}" class="button trans-btn ">
                         Documentos
@@ -163,6 +174,9 @@
 
             </div>
         </div>
+
+
+
 
         <div id="about " class="about-area area-padding p-10 py-10 " style="margin: 0 auto !important; ">
             <div class="container ">
