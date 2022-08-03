@@ -134,7 +134,7 @@ Route::middleware(['auth'])->group(function () {
 
 
 
-        /* Image Document */
+        /* FIrst Slide */
         Route::get('admin/imagem/index', ['as' => 'admin.firstSlide.index', 'uses' => 'Admin\FirstSlideController@list']);
         Route::get('admin/imagem/show/{id}', ['as' => 'admin.firstSlide.show', 'uses' => 'Admin\FirstSlideController@show']);
         Route::get('admin/imagem/create', ['as' => 'admin.firstSlide.create', 'uses' => 'Admin\FirstSlideController@create']);
@@ -142,7 +142,42 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/imagem/edit/{id}', ['as' => 'admin.firstSlide.edit', 'uses' => 'Admin\FirstSlideController@edit']);
         Route::put('admin/imagem/update/{id}', ['as' => 'admin.firstSlide.update', 'uses' => 'Admin\FirstSlideController@update']);
         Route::get('admin/imagem/delete/{id}', ['as' => 'admin.firstSlide.delete', 'uses' => 'Admin\FirstSlideController@destroy']);
-        /* end Image Document */
+        /* end First Slide*/
+
+
+
+
+        /* Supreme Court Image */
+        Route::get('admin/tribunal-supremo-imagem/index', ['as' => 'admin.supremeCourtImage.index', 'uses' => 'Admin\SupremeCourtImageController@list']);
+        Route::get('admin/tribunal-supremo-imagem/show/{id}', ['as' => 'admin.supremeCourtImage.show', 'uses' => 'Admin\SupremeCourtImageController@show']);
+        Route::get('admin/tribunal-supremo-imagem/create', ['as' => 'admin.supremeCourtImage.create', 'uses' => 'Admin\SupremeCourtImageController@create']);
+        Route::post('admin/tribunal-supremo-imagem/store', ['as' => 'admin.supremeCourtImage.store', 'uses' => 'Admin\SupremeCourtImageController@store']);
+        Route::get('admin/tribunal-supremo-imagem/edit/{id}', ['as' => 'admin.supremeCourtImage.edit', 'uses' => 'Admin\SupremeCourtImageController@edit']);
+        Route::put('admin/tribunal-supremo-imagem/update/{id}', ['as' => 'admin.supremeCourtImage.update', 'uses' => 'Admin\SupremeCourtImageController@update']);
+        Route::get('admin/tribunal-supremo-imagem/delete/{id}', ['as' => 'admin.supremeCourtImage.delete', 'uses' => 'Admin\SupremeCourtImageController@destroy']);
+        /* end  Supreme Court Image*/
+
+
+        /* Relationship  Court Image*/
+        Route::get('admin/tribunal-da-relacao-imagem/index', ['as' => 'admin.courtsOfRelationshipImage.index', 'uses' => 'Admin\CourteOfRelationshipImageController@list']);
+        Route::get('admin/tribunal-da-relacao-imagem/show/{id}', ['as' => 'admin.courtsOfRelationshipImage.show', 'uses' => 'Admin\CourteOfRelationshipImageController@show']);
+        Route::get('admin/tribunal-da-relacao-imagem/create', ['as' => 'admin.courtsOfRelationshipImage.create', 'uses' => 'Admin\CourteOfRelationshipImageController@create']);
+        Route::post('admin/tribunal-da-relacao-imagem/store', ['as' => 'admin.courtsOfRelationshipImage.store', 'uses' => 'Admin\CourteOfRelationshipImageController@store']);
+        Route::get('admin/tribunal-da-relacao-imagem/edit/{id}', ['as' => 'admin.courtsOfRelationshipImage.edit', 'uses' => 'Admin\CourteOfRelationshipImageController@edit']);
+        Route::put('admin/tribunal-da-relacao-imagem/update/{id}', ['as' => 'admin.courtsOfRelationshipImage.update', 'uses' => 'Admin\CourteOfRelationshipImageController@update']);
+        Route::get('admin/tribunal-da-relacao-imagem/delete/{id}', ['as' => 'admin.courtsOfRelationshipImage.delete', 'uses' => 'Admin\CourteOfRelationshipImageController@destroy']);
+        /* end  Relationship  Court Image*/
+
+
+        /* Relationship  Court Image*/
+        Route::get('admin/tribunal-da-primeira-instancia-imagem/index', ['as' => 'admin.courtsFirstInstanceImage.index', 'uses' => 'Admin\CourtsFirstInstanceImageController@list']);
+        Route::get('admin/tribunal-da-primeira-instancia-imagem/show/{id}', ['as' => 'admin.courtsFirstInstanceImage.show', 'uses' => 'Admin\CourtsFirstInstanceImageController@show']);
+        Route::get('admin/tribunal-da-primeira-instancia-imagem/create', ['as' => 'admin.courtsFirstInstanceImage.create', 'uses' => 'Admin\CourtsFirstInstanceImageController@create']);
+        Route::post('admin/tribunal-da-primeira-instancia-imagem/store', ['as' => 'admin.courtsFirstInstanceImage.store', 'uses' => 'Admin\CourtsFirstInstanceImageController@store']);
+        Route::get('admin/tribunal-da-primeira-instancia-imagem/edit/{id}', ['as' => 'admin.courtsFirstInstanceImage.edit', 'uses' => 'Admin\CourtsFirstInstanceImageController@edit']);
+        Route::put('admin/tribunal-da-primeira-instancia-imagem/update/{id}', ['as' => 'admin.courtsFirstInstanceImage.update', 'uses' => 'Admin\CourtsFirstInstanceImageController@update']);
+        Route::get('admin/tribunal-da-primeira-instancia-imagem/delete/{id}', ['as' => 'admin.courtsFirstInstanceImage.delete', 'uses' => 'Admin\CourtsFirstInstanceImageController@destroy']);
+        /* end  Relationship  Court Image*/
 
 
         /* document */
