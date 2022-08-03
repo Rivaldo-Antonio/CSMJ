@@ -37,6 +37,11 @@ Route::get('/presidente', ['as' => 'site.president', 'uses' => 'Site\PresidentCo
 Route::get('/tribunal-supremo', ['as' => 'site.supremeCourt', 'uses' => 'Site\SupremeCourtController@index']);
 
 
+Route::get('/tribunal-da-relacao', ['as' => 'site.courteOfRelationship', 'uses' => 'Site\CourteOfRelationshipController@index']);
+
+Route::get('/tribunal-da-primeira-instancia', ['as' => 'site.courtsFirstInstance', 'uses' => 'Site\CourtsFirstInstanceController@index']);
+
+
 
 Route::get('/presidente/mensagem', ['as' => 'site.president.message', 'uses' => 'Site\PresidentController@message']);
 Route::get('/pesquisar', ['as' => 'site.search', 'uses' => 'Site\SearchController@create']);

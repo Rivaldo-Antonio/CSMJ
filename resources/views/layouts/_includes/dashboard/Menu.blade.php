@@ -261,8 +261,10 @@
 
                      {{-- Menu de Slideshows --}}
                      <p class="text-muted nav-heading mt-2 mb-1">
-                        <span>Tribunais</span>
+                        <span>Tribunal Supremo</span>
+
                     </p>
+
 
                     <ul class="navbar-nav flex-fill w-100 mb-2">
                         <li class="nav-item w-100">
@@ -270,6 +272,41 @@
 
                                 <i class="fe fe-award fe-16"></i>
                                 <span class="ml-3 item-text">Tribunal Supremo</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+                    <p class="text-muted nav-heading mt-2 mb-1">
+                        <span>Tribunais da Relação</span>
+
+                    </p>
+
+                    <ul class="navbar-nav flex-fill w-100 mb-2">
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.courteOfRelationship.show') }}">
+
+                                <i class="fe fe-award fe-16"></i>
+                                <span class="ml-3 item-text">Tribunal da Relação</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+
+                    <p class="text-muted nav-heading mt-2 mb-1">
+                        <span>Tribunais da 1ª Instância</span>
+
+                    </p>
+
+                    <ul class="navbar-nav flex-fill w-100 mb-2">
+                        <li class="nav-item w-100">
+                            <a class="nav-link" href="{{ route('admin.courtsFirstInstance.show') }}">
+
+                                <i class="fe fe-award fe-16"></i>
+                                <span class="ml-3 item-text">Tribunal da 1ª Instância</span>
                             </a>
                         </li>
 

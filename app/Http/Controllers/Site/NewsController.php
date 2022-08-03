@@ -49,8 +49,8 @@ class NewsController extends Controller
 
     public function search(Request $request){
         $validation = $request->validate([
-            'search' => 'string|min:5|max:255',
-            
+            'search' => 'string|min:1|max:255',
+
         ]);
         return redirect("/noticia/pesquisa/$request->search");
 
@@ -60,13 +60,13 @@ class NewsController extends Controller
     public function find($title){
 
 
-            $response['news'] = News::where('title','like',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
+        $response['news'] = News::where('title','like',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
 
         if(isset( $response['news'])){
 
             return view('site.news.all.index', $response);
         }
-        else{      return redirect()->route('site.news');}
+        else{return redirect()->route('site.news');}
 
 
 

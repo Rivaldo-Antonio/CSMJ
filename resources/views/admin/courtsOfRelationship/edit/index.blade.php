@@ -1,13 +1,13 @@
 @extends('layouts.merge.dashboard')
-@section('titulo', 'Editar Tribunal de Relaç')
+@section('titulo', 'Editar Tribunal da Relação')
 
 @section('content')
     <div class="card mb-2">
         <div class="card-body">
             <h2 class="h5 page-title">
 
-                <a href="{{ route('admin.courteOfRelationship.show') }}"><u>Ver Tribunal Supremo</u></a>
-                Editar Tribunal Supremo
+                <a href="{{ route('admin.courteOfRelationship.show') }}"><u>Ver Tribunal da Relação</u></a>
+                Editar Tribunal da Relação
 
             </h2>
         </div>
@@ -23,11 +23,11 @@
                     </ul>
                 </div>
             @endif
-            <form action='{{ url("admin/tribunal-supremo/update/{$courteOfRelationship->id}") }}' method="POST" enctype="multipart/form-data"
+            <form action='{{ url("admin/tribunal-de-relacao/update/{$courteOfRelationship->id}") }}' method="POST" enctype="multipart/form-data"
                 class="row">
                 @csrf
                 @method('PUT')
-                @include('forms._formcourteOfRelationship.index')
+                @include('forms._formCourteOfRelationship.index')
                 <div class="col-md-12">
                     <div class="form-group text-center">
                         <button type="submit" class="btn px-5 col-md-4 btn-primary">

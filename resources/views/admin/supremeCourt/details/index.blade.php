@@ -36,19 +36,7 @@
 
                 <div class="container-fluid">
                     <div class="row m-4">
-                        @if ($supremeCourt->file)
-                            <div class="col-12 mb-4">
-                                <div class="row">
-                                    <div class="col-md-12 text-left mt-2">
-                                        <h4>Foto de Capa</h4>
-                                    </div>
-                                    <div class="col-md-12"
-                                        style='background-image:url("/storage/{{ $supremeCourt->file }}");background-position:center;background-size:cover; height:500px;' >
-                                    </div>
 
-                                </div>
-                            </div>
-                        @endif
                         <div class="mb-2 ">
 
                             <b>Título:</b>
@@ -60,7 +48,7 @@
                         </div>
                         <div class="col-md-12 mb-2 ">
 
-                            <b>Sobre o Presidente:</b>
+                            <b>Sobre o Tribunal Supremo:</b>
                             <p class="mb-1 text-dark">
                                 {!! html_entity_decode($supremeCourt->description) !!}
                             </p>

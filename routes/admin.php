@@ -116,6 +116,23 @@ Route::middleware(['auth'])->group(function () {
          /* Supreme Court */
 
 
+          /* Court Of Relationship */
+          Route::get('admin/tribunal-de-relacao/show', ['as' => 'admin.courteOfRelationship.show', 'uses' => 'Admin\CourteOfRelationshipController@show']);
+          Route::get('admin/tribunal-de-relacao/edit/{id}', ['as' => 'admin.courteOfRelationship.edit', 'uses' => 'Admin\CourteOfRelationshipController@edit']);
+          Route::put('admin/tribunal-de-relacao/update/{id}', ['as' => 'admin.courteOfRelationship.update', 'uses' => 'Admin\CourteOfRelationshipController@update']);
+          /* Court Of Relationship */
+
+
+          /* Court Of Relationship */
+          Route::get('admin/tribunal-da-primeira-instancia/show', ['as' => 'admin.courtsFirstInstance.show', 'uses' => 'Admin\CourtsFirstInstanceController@show']);
+          Route::get('admin/tribunal-da-primeira-instancia/edit/{id}', ['as' => 'admin.courtsFirstInstance.edit', 'uses' => 'Admin\CourtsFirstInstanceController@edit']);
+          Route::put('admin/tribunal-da-primeira-instancia/update/{id}', ['as' => 'admin.courtsFirstInstance.update', 'uses' => 'Admin\CourtsFirstInstanceController@update']);
+          /* Court Of Relationship */
+
+
+
+
+
 
         /* Image Document */
         Route::get('admin/imagem/index', ['as' => 'admin.firstSlide.index', 'uses' => 'Admin\FirstSlideController@list']);
