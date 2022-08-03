@@ -276,6 +276,26 @@
                         </li>
 
                     </ul>
+                    <li class="nav-item dropdown">
+                        <a href="#supremeCourtImage" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Imagens</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="supremeCourtImage">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.supremeCourtImage.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Imagem</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.supremeCourtImage.index') }}">
+                                    <span class="ml-1 item-text">Listar Imagens</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
 
 
                     <p class="text-muted nav-heading mt-2 mb-1">
@@ -294,6 +314,27 @@
 
                     </ul>
 
+                    <li class="nav-item dropdown">
+                        <a href="#courtsOfRelationshipImage" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Imagens</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="courtsOfRelationshipImage">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.courtsOfRelationshipImage.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Imagem</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.courtsOfRelationshipImage.index') }}">
+                                    <span class="ml-1 item-text">Listar Imagens</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
 
 
                     <p class="text-muted nav-heading mt-2 mb-1">
@@ -311,6 +352,28 @@
                         </li>
 
                     </ul>
+
+
+                    <li class="nav-item dropdown">
+                        <a href="#courtsFirstInstanceImage" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
+                            <i class="fe fe-image fe-16"></i>
+                            <span class="ml-3 item-text"> Imagens</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="courtsFirstInstanceImage">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.courtsFirstInstanceImage.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Imagem</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.courtsFirstInstanceImage.index') }}">
+                                    <span class="ml-1 item-text">Listar Imagens</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
 
 
                     {{-- Menu de Notícias --}}

@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\SoftDeletes;
 class CourtsFirstInstance extends Model
 {
     use HasFactory, SoftDeletes;
-    protected $table = 'courteOfrelationships';
+    protected $table = 'courtsFirstInstance';
     public $fillable = ['title','description'];
 
      /**
