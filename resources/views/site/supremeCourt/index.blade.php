@@ -28,20 +28,7 @@
 
 
 
-                  <div  class=" col-lg-5 col-md-5 ">
-                    <div class="text-center">
-                        @if (empty($supremeCourt->image))
-                            @else
-                            <img style="height:400px; width:400px;" class="text-center" src="/storage/{{ $supremeCourt->image }}"
-                            class="img-fluid d-block" />
-
-                        @endif
-
-                    </div>
-
-                  </div>
-
-                  <div class="col-lg-7 col-md-7">
+                  <div class="col-lg-12 col-md-7">
                       <div class="mb-5 mb-lg-0">
                         <h3 class="">{{ $supremeCourt->title }}</h3>
                           <div style="text-align:justify;" class="col-md-12 text-dark my-5">

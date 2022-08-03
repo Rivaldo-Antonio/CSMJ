@@ -40,13 +40,11 @@
                 <div class='page test-page' >
 
 
-
-
                 <div class="col-9 col-lg-9">
 
                     <div class="input-group">
                         <input  type="search" name="search"  class="form-control form-control-sm" required placeholder="Pesquisar" aria-label="Search" aria-describedby="search-addon" />
-                        <button style="border-radius:5px;" type="button" class="btn btn-sm">Pesquisar</button>
+                        <button style="border-radius:5px;" type="submit" class="btn btn-sm">Pesquisar</button>
                       </div>
                 </div>
             </div>
@@ -98,4 +96,25 @@
         </section>
     </main>
 
+
+
+
+<script>
+
+ $('#search').on('keyup',function(){
+     var query=$(this).val();
+
+     $.ajax({
+        url:"search",
+        type:"GET",
+        data:{'search':query},
+        success:function(data){
+            $('.blog_item').html(data);
+        }
+ });
+
+</script>
+
 @endsection
+
+

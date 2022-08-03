@@ -1,5 +1,5 @@
 @extends('layouts.merge.dashboard')
-@section('titulo', 'Ver Tribunais de Relação')
+@section('titulo', 'Ver Tribunal da Relação')
 
 @section('content')
     <div class="card mb-2">
@@ -9,7 +9,7 @@
                 <div class="row align-items-center">
                     <div class="col">
                         <h2 class="h5 page-title">
-                            Tribunais de Relação
+                            Tribunal da Relação
                         </h2>
                     </div>
 
@@ -36,19 +36,7 @@
 
                 <div class="container-fluid">
                     <div class="row m-4">
-                        @if ($courteOfRelationship->file)
-                            <div class="col-12 mb-4">
-                                <div class="row">
-                                    <div class="col-md-12 text-left mt-2">
-                                        <h4>Foto de Capa</h4>
-                                    </div>
-                                    <div class="col-md-12"
-                                        style='background-image:url("/storage/{{ $courteOfRelationship->file }}");background-position:center;background-size:cover; height:500px;' >
-                                    </div>
 
-                                </div>
-                            </div>
-                        @endif
                         <div class="mb-2 ">
 
                             <b>Título:</b>
@@ -60,7 +48,7 @@
                         </div>
                         <div class="col-md-12 mb-2 ">
 
-                            <b>Sobre o Presidente:</b>
+                            <b>Sobre o Tribunal da Relação:</b>
                             <p class="mb-1 text-dark">
                                 {!! html_entity_decode($courteOfRelationship->description) !!}
                             </p>

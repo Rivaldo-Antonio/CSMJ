@@ -23,7 +23,7 @@
                     </ul>
                 </div>
             @endif
-            <form action='{{ url("admin/tribunal-supremo/update/{$supremeCourt->id}") }}' method="POST" enctype="multipart/form-data"
+            <form action='{{ route('admin.supremeCourt.update', 1)  }}' method="POST" enctype="multipart/form-data"
                 class="row">
                 @csrf
                 @method('PUT')
