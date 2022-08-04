@@ -97,6 +97,8 @@
 <script src="/site/js/popper.min.js"></script>
 <script src="/site/js/bootstrap.min.js"></script>
 
+
+
 <script src="/site/js/owl.carousel.min.js"></script>
 <script src="/site/js/slick.min.js"></script>
 
@@ -113,6 +115,42 @@
 <script src="/site/js/jquery.ajaxchimp.min.js"></script>
 <script src="/site/js/plugins.js"></script>
 <script src="/site/js/main.js"></script>
+
+
+
+
+<script type="text/javascript">
+
+
+    $(document).ready(function(){
+
+    $('#search').keyup(function(){
+        var query = $(this).val();
+
+        console.log(query);
+        if(query != '')
+        {
+            var _token = $('input[name="_token"]').val();
+            $.ajax({
+                url:"{{ route('site.news.result') }}",
+                method:"POST",
+                data:{query:query, _token:_token},
+                success:function(data){
+                $('#countryList').fadeIn();
+                    $('#countryList').html(data);
+                }
+            });
+        }
+    });
+
+    $(document).on('click', 'li', function(){
+        $('#search').val($(this).text());
+        $('#countryList').fadeOut();
+    });
+
+    });
+
+    </script>
 
 <script>
     $(document).ready(() => {
@@ -158,7 +196,10 @@
     </script>
 @endif
 
+
+
 @yield('JS')
+
 </body>
 
 </html>
