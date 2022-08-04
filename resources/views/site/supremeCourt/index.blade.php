@@ -42,7 +42,7 @@
 
 
 
-                    <div class="col-lg-12  mb-lg-0">
+                    <div class="col-lg-12  mb-lg-0 mt-5">
                         <div class="blog_left_sidebar">
                             <div class="row">
 
