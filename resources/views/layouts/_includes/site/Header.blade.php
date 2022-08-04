@@ -31,6 +31,9 @@
     <link rel="stylesheet" href="/css/sweetalert2.css">
     <script src="/js/sweetalert2.all.min.js"></script>
 
+
+
+
     {{-- Files CSS & Fonts --}}
 
     <link rel="stylesheet" href="/site/css/bootstrap.min.css" />

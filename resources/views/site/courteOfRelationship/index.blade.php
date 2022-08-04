@@ -38,12 +38,6 @@
                   </div>
 
 
-                  <div class="section-tittle text-center ">
-                    <h2><a >Imagens</a></h2>
-
-                </div>
-
-
                     <div class="col-lg-12  mb-lg-0">
                         <div class="blog_left_sidebar">
                             <div class="row">

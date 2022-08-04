@@ -68,7 +68,27 @@ class NewsController extends Controller
         }
         else{return redirect()->route('site.news');}
 
-
-
     }
+
+
+    function fetch(Request $request)
+    {
+        if($request->get('query'))
+        {
+            $query = $request->get('query');
+
+            $data = News::where('title', 'LIKE', "%{$query}%")->get();
+            $output = '<ul class="dropdown-menu" style="display:block; width:100%;">';
+            foreach($data as $row)
+            {
+                $output .= '
+                <li><a class="dropdown-item" href="#">'.$row->title.'</a></li>
+                ';
+            }
+            $output .= '</ul>';
+            echo $output;
+        }
+    }
+
+
 }

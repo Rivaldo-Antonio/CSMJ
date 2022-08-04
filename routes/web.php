@@ -13,7 +13,7 @@ Route::get('/noticias', ['as' => 'site.news', 'uses' => 'Site\NewsController@ind
 Route::get('/noticia/{title}', ['as' => 'site.news.show', 'uses' => 'Site\NewsController@show']);
 Route::post('/noticia/pesquisa', ['as' => 'site.news.search', 'uses' => 'Site\NewsController@search']);
 Route::get('/noticia/pesquisa/{title}', ['as' => 'site.news.find', 'uses' => 'Site\NewsController@find']);
-
+Route::post('/noticia/resultado/', ['as' => 'site.news.result', 'uses' => 'Site\NewsController@fetch']);
 
 
 /* Galeria fotos */
