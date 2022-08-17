@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Models\Category;
 use App\Models\Configuration;
 use App\Models\Election;
 use Illuminate\Pagination\Paginator;
@@ -29,6 +30,7 @@ class AppServiceProvider extends ServiceProvider
     {
         Paginator::useBootstrap();
         $response['configuration'] = Configuration::first();
+        $response['category'] = Category::get();
         view()->share($response);
     }
 }

@@ -17,6 +17,7 @@ class CreateDocumentsTable extends Migration
             $table->id();
             $table->string('title', 255);
             $table->string('file', 255);
+            $table->string('category', 255);
             $table->softDeletes();
             $table->timestamps();
         });

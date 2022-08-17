@@ -10,7 +10,7 @@ class Document extends Model
 {
     use HasFactory, SoftDeletes;
     protected $table = 'documents';
-    public $fillable = ['title', 'file'];
+    public $fillable = ['title','category', 'file'];
 
      /**
      * The attributes that should be mutated to dates.

@@ -190,6 +190,18 @@ Route::middleware(['auth'])->group(function () {
         Route::get('admin/documentos/delete/{id}', ['as' => 'admin.documents.delete', 'uses' => 'Admin\DocumentController@destroy']);
         /* end document */
 
+
+
+         /* Category*/
+         Route::get('admin/categoria/index', ['as' => 'admin.category.index', 'uses' => 'Admin\CategoryController@list']);
+         Route::get('admin/categoria/show/{id}', ['as' => 'admin.category.show', 'uses' => 'Admin\CategoryController@show']);
+         Route::get('admin/categoria/create', ['as' => 'admin.category.create', 'uses' => 'Admin\CategoryController@create']);
+         Route::post('admin/categoria/store', ['as' => 'admin.category.store', 'uses' => 'Admin\CategoryController@store']);
+         Route::get('admin/categoria/edit/{id}', ['as' => 'admin.category.edit', 'uses' => 'Admin\CategoryController@edit']);
+         Route::put('admin/categoria/update/{id}', ['as' => 'admin.category.update', 'uses' => 'Admin\CategoryController@update']);
+         Route::get('admin/categoria/delete/{id}', ['as' => 'admin.category.delete', 'uses' => 'Admin\CategoryController@destroy']);
+         /* end Category*/
+
          /* Information note */
 
          Route::get('admin/nota_informativa/show', ['as' => 'admin.note.show', 'uses' => 'Admin\InformationNoteController@show']);

@@ -629,6 +629,33 @@ hr {
     text-align: center;
 }
 
+
+
+.btn-category {
+    background: #b40000;
+    font-family: "Roboto", sans-serif;
+    text-transform: inherit!important;
+    padding: 20px 35px;
+    color: #fff!important;
+    cursor: pointer;
+    display: block;
+    font-size: 16px!important;
+    font-weight: 400!important;
+    border-radius: 0;
+    line-height: 1;
+    line-height: 0;
+    cursor: pointer;
+    -moz-user-select: none;
+    transition: color .4s linear;
+    position: relative;
+    z-index: 1;
+    border: 0;
+    overflow: hidden;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
 .btnplus::before {
     content: "";
     position: absolute;
