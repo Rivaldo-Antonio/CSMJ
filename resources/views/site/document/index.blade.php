@@ -26,23 +26,22 @@
             <div class="container">
                 <div class="row d-flex mt-5">
 
-                    @foreach ($document as $item)
+
+
+                    @isset($category)
+
+                    @foreach ($category as $item)
+
                     <div class="col-md-4">
-                        <div style="text-align:justify;" class=" mt-2 text-justify">
-                            <h5 style="cursor: pointer;font-weight:bold !important;" class="text-dark">
-                                {{ $item->title }}
-                            </h5>
+                        <a href="{!! url('/documentos/' . urlencode($item->category)) !!}" class="btn-category mt-3" style="margin-left: 5px;">{{$item->category}}</a>
 
-                            <p style=""><a style="color: #333 !important;" target="_blank" href="/storage/{{ $item->file }}">Baixar
-                                documento</a></p>
-
-                        </div>
                     </div>
+
+
+
                     @endforeach
 
-                    <nav class="blog-pagination justify-content-center d-flex mt-0">
-                        <b>  {{ $document->links() }}</b>
-                      </nav>
+                    @endisset
 
 
 

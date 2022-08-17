@@ -257,6 +257,26 @@
                         </ul>
                     </li>
 
+                    <li class="nav-item dropdown">
+                        <a href="#category" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                            <i class="fe fe-grid fe-16"></i>
+                            <span class="ml-3 item-text">Categoria de Documentos</span>
+                        </a>
+                        <ul class="collapse list-unstyled pl-4 w-100" id="category">
+
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.category.create') }}">
+                                    <span class="ml-1 item-text">Cadastrar Categoria</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pl-3" href="{{ route('admin.category.index') }}">
+                                    <span class="ml-1 item-text">Listar Categorias</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
 
 
                      {{-- Menu de Slideshows --}}

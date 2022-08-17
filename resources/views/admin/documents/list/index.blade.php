@@ -21,6 +21,7 @@
                     <tr class="text-center">
                         <th>ID</th>
                         <th>TITULO</th>
+                        <th>CATEGORIA</th>
                         <th>DOCUMENTO</th>
                         <th>ACÇÕES</th>
                     </tr>
@@ -32,6 +33,9 @@
                             <td>{{ $item->id }}</td>
                             @if ($item->title)
                                 <td>{{ $item->title }}</td>
+                            @endif
+                            @if ($item->category)
+                                <td>{{ $item->category }}</td>
                             @else
                                 <td>-</td>
                             @endif

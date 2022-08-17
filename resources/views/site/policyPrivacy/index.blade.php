@@ -8,7 +8,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="ud-banner-content">
-                        <h1>Termos de Uso &  Políticas de Privacidade</h1>
+                        <h1 class="text-center">Termos de Uso &  Políticas de Privacidade</h1>
                     </div>
                 </div>
             </div>
@@ -21,11 +21,11 @@
         <div class="container">
             <div class="row mt-5">
                 <div class="col-md-12 mb-5">
-                    <h2 class="ud-blog-details-title">
+                    <p class="ud-blog-details-title text-center">
                         O acesso ou a utilização do site implica a aceitação pelo utilizador das
                         condições
                         apresentadas seguidamente.
-                    </h2>
+                    </p>
 
                     <div style="text-align:justify;" class="col-md-12 text-justify my-5">
 
@@ -37,27 +37,35 @@
                                 destina-se a regular o processo de tratamento de dados pessoais a realizar pelo CSMJ por
                                 conta da
                                 utilização
-                                deste website. <br>
+                                deste website.
 
 
+                            </p>
 
-
+                            <p>
                                 Constituem dados recolhidos, os seguintes:
-                            <ul class="mt-3">
+                            </p>
+
+
+                            <ul style="list-style-type:disc !important;">
                                 <li>Dados fornecidos diretamente pelo titular;</li>
                                 <li>Dados recolhidos no âmbito da relação constituída com o titular desses dados;</li>
                                 <li>Dados pessoais solicitados ao titular tratados com o seu consentimento;</li>
                             </ul>
-                            </p>
-                            <p class="mt-2">
+
+                            <p class="mt-3">
                                 O tratamento de dados pessoais inclui o registo, recolha, consulta, utilização, adaptação,
                                 alteração,
                                 armazenamento, destruição dos dados, entre outras operações.
-                                <br> <br>
+                            </p>
 
-                                <b>Finalidades</b> <br>
-                                A utilização dos dados recolhidos deve tercomo finalidades:
-                            <ul class="mt-3">
+                                <b class="mt-3">Finalidades</b>
+
+                                <p class="mt-3">
+                                    A utilização dos dados recolhidos deve tercomo finalidades:
+                                </p>
+
+                            <ul  style="list-style-type:disc !important;" class="mt-3">
                                 <li> A prestação de serviços solicitados pelo titular;</li>
                                 <li>Fornecer informação sobre produtos, serviços, atividades de marketing,
                                     campanhas,
@@ -68,8 +76,8 @@
 
 
 
-                            <br><br>
-                            O CSMJ não efetuará o tratamento de dados pessoais que revelem a origem racial ou étnica, as
+                            <p class="mt-3">
+                                O CSMJ não efetuará o tratamento de dados pessoais que revelem a origem racial ou étnica, as
                             opiniões
                             políticas, as convicções religiosas ou filosóficas, ou a filiação sindical, bem como o
                             tratamento de
@@ -77,9 +85,16 @@
                             relativos à
                             saúde ou gênero.
 
-                            <br><br>
-                            Os dados pessoais apenas poderão ser recolhidos caso: <br>
-                            <ul class="mt-3">
+                            </p>
+
+
+
+
+                            <p class="mt-3">
+                                Os dados pessoais apenas poderão ser recolhidos caso:
+                            </p>
+
+                            <ul style="list-style-type:disc !important;" class="mt-3">
                                 <li>O utilizador efectueum registo no website;</li>
                                 <li>O titular dos dados solicite um serviço, responda a um inquérito, ou mais informações
                                     sobre um
@@ -92,14 +107,18 @@
                             </ul>
 
 
-                            </p>
+                            <b class="mt-3"> Consentimento para a receção de informações</b>
                             <p class="mt-3">
-                                <b> Consentimento para a receção de informações</b> <br>
+
                                 O CSMJ dará o seu consentimento prévio relativamente à recepção de comunicações comerciais
                                 para fins
                                 de
                                 marketing, sendo-lhe conferida a
-                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida ao CSMJ. <br>
+                                faculdade de oposição, a todo o tempo, mediante comunicação escrita dirigida ao CSMJ.
+
+                            </p>
+
+                            <p class="mt-3">
                                 As referidas informações comerciais, poderão ser enviadas pelo CSMJ, através de correio
                                 eletrónico,
                                 telefone, SMS
@@ -108,8 +127,10 @@
                                 conteúdo
                                 de telemóvel ou método.
                             </p>
+
+                            <b class="mt-3">Transmissão</b>
                             <p class="mt-3">
-                                <b> Transmissão</b><br>
+
                                 Para além das obrigações referidas na Lei aplicável à proteção de dados ou à salvaguarda e
                                 protecção dos seus próprios interesses, o CSMJ não partilhará quaisquer dados pessoais com
                                 entidades
@@ -124,27 +145,35 @@
                                 interfira no
                                 funcionamento normal do site.
                             </p>
+
+                            <b class="mt-3">Cookies</b>
                             <p class="mt-3">
-                                <b>Cookies</b><br>
+
                                 O CSMJ poderá utilizar cookies no seu website com o objectivo de melhorar a qualidade do
                                 serviço, as funcionalidades disponibilizadas e a experiência do utilizador, não sendo
                                 utilizados
                                 para
                                 definição de perfis.
-                            <ul class="mt-3">
+
+
+                            </p>
+
+                            <ul style="list-style-type:disc !important;" class="mt-3">
                                 <li>Se não permitir a utilização de cookies algumas das funcionalidades poderão não
                                     corresponder ao nível de serviço esperado.</li>
                                 <li>Caso pretenderremover cookies deve consultara secção
                                     "Ajuda" do seu navegador de internet.</li>
                             </ul>
-                            </p>
+
+                            <b class="mt-3">Autoridade de Controlo</b>
                             <p class="mt-3">
-                                <b>Autoridade de Controlo</b> <br>
+
                                 A autoridade de control é a Agência de Protecção de Dados (APD),a quem compete
                                 velar pelo cumprimento da legislação sobre protecção de dados pessoais
                             </p>
+
+                            <b class="mt-3">Alteração</b>
                             <p class="mt-3">
-                                <b> Alteração</b><br>
                                 As disposições do presente termo de uso e privacidade pode ser alterado, sempre que se
                                 justificar ou sempre que se registar qualquer alteração na legislação em vigor sobre a
                                 matéria.

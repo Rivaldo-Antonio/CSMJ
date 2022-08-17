@@ -124,6 +124,45 @@
 
     $(document).ready(function(){
 
+
+
+    $('#search').keyup(function(){
+        var query = $(this).val();
+
+        console.log(query);
+        if(query != '')
+        {
+            var _token = $('input[name="_token"]').val();
+            var url=window.location.href;
+            $.ajax({
+                url:"{{ route('site.documents.result') }}",
+                method:"POST",
+                data:{query:query, _token:_token},
+                success:function(data){
+                $('#countryList').fadeIn();
+                    $('#countryList').html(data);
+                }
+            });
+        }
+    });
+
+    $(document).on('click', 'li', function(){
+        $('#search').val($(this).text());
+        $('#countryList').fadeOut();
+    });
+
+    });
+
+    </script>
+
+<script>
+
+
+<script type="text/javascript">
+
+
+    $(document).ready(function(){
+
     $('#search').keyup(function(){
         var query = $(this).val();
 

@@ -35,6 +35,11 @@
                             <p class="mb-1 text-dark">
                                 <h4> {{ $document->title }}</h4>
                             </p>
+
+                            <b>Categoria:</b>
+                            <p class="mb-1 text-dark">
+                                <h4> {{ $document->category }}</h4>
+                            </p>
                         </div>
                         <div class="col-md-12 mb-2">
 

@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Classes\Logger;
 use App\Http\Controllers\Controller;
+use App\Models\Category;
 use App\Models\Document;
 use Illuminate\Http\Request;
 
@@ -38,6 +39,7 @@ class DocumentController extends Controller
     public function create()
     {
         //Logger
+
         $this->Logger->log('info', 'Entrou em Criar Documentos');
         return view('admin.documents.create.index');
     }
@@ -53,11 +55,13 @@ class DocumentController extends Controller
 
         $validation = $request->validate([
             'title' => 'required|min:6|max:255',
+            'category' => 'required|min:3|max:255',
             'file' =>  'mimes:pdf,docx,xlsx,jpg,png,jpeg'
         ]);
         $file = $request->file('file')->store('Document');
         $document = Document::create([
             'title' => $request->title,
+            'category' => $request->category,
             'file' => $file
         ]);
         //Logger
@@ -89,7 +93,9 @@ class DocumentController extends Controller
     public function edit($id)
     {
         //
+
         $response['document'] = Document::find($id);
+
         //Logger
         $this->Logger->log('info', 'Entrou em editar um Documento com o identificador ' . $id);
         return view('admin.documents.edit.index', $response);
@@ -106,6 +112,7 @@ class DocumentController extends Controller
     {
         $validation = $request->validate([
             'title' => 'required|min:6|max:255',
+            'category' => 'required|min:3|max:255',
             'file' =>  'mimes:pdf,docx,xlsx,jpg,png,jpeg'
         ]);
 
@@ -117,6 +124,7 @@ class DocumentController extends Controller
 
         Document::find($id)->update([
             'title' => $request->title,
+            'category' => $request->category,
             'file' => $file
         ]);
         //Logger
