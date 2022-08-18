@@ -6,7 +6,7 @@
             <p>Digite o corpo da matéria</p>
             <!-- Create the editor container -->
             <textarea name="information" id="editor1" style="min-height:300px; min-width:100%">
-              {{ isset($aboutCsmj->information) ? $aboutCsmj->information : '' }}
+              {{ isset($presidents->information) ? $presidents->information : '' }}
         </textarea>
         </div>
     </div>
