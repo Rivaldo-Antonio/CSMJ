@@ -34,7 +34,7 @@
                         <div class="col-md-4">
                             <div>
 
-                                <form action="{{ route ('site.documents.search') }}" method="post">
+                                <form action="{{ route('site.documents.search') }}" method="post">
                                     @csrf
                                     <div class='page test-page' >
 
@@ -59,12 +59,11 @@
 
 
 
-                    @isset($showDocument)
+                    @isset($document)
 
-                    @foreach ($showDocument as $item)
+                    @foreach ($document as $item)
 
 
-                    @if ($item->category == $category->category)
 
                     <div class="col-md-4">
                         <div style="text-align:justify;" class=" mt-2 text-justify">
@@ -78,7 +77,6 @@
                         </div>
                     </div>
 
-                    @endif
 
 
 
@@ -87,7 +85,7 @@
                     @endforeach
 
                     <nav class="blog-pagination justify-content-center d-flex mt-0">
-                        <b>  {{ $showDocument->links() }}</b>
+                        <b>  {{ $document->links() }}</b>
                       </nav>
 
                     @endisset
