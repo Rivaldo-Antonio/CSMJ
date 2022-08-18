@@ -9,11 +9,7 @@ use Illuminate\Http\Request;
 
 class DocumentController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     *
-     * @return \Illuminate\Http\Response
-     */
+
     public function index()
     {
         $response['document'] = Document::orderBy('id', 'desc')->paginate(9);
@@ -23,7 +19,7 @@ class DocumentController extends Controller
 
     public function show($category)
     {
-        //
+
         try {
             $response['showDocument'] = Document::orderBy('id', 'desc')->paginate(9);
             $response['category'] = Category::where([['category', urldecode($category)]])->first();
@@ -38,9 +34,9 @@ class DocumentController extends Controller
 
     public function search(Request $request){
         $validation = $request->validate([
-            'search' => 'string|min:1|max:255',
+            'search_01' => 'string|min:1|max:255',
         ]);
-        return redirect("/documentos/pesquisa/$request->search");
+        return redirect("/documentos/pesquisa/$request->search_01");
 
 
     }
@@ -55,7 +51,9 @@ class DocumentController extends Controller
 
             return view('site.document.single.index', $response);
         }
-        else{return redirect()->route('site.news');}
+        else{
+            return redirect()->route('site.news');
+        }
 
     }
 
@@ -66,7 +64,12 @@ class DocumentController extends Controller
         {
             $query = $request->get('query');
 
-            $data = Document::where('title', 'LIKE', "%{$query}%")->get();
+            $url= explode("ocumentos/",$request->get('uri') );
+
+
+
+            $data = Document::where('title', 'LIKE', "%{$query}%")->where('category','LIKE',"%{$url[1]}%")->get();
+
             $output = '<ul class="dropdown-menu" style="display:block; width:100%;">';
             foreach($data as $row)
             {

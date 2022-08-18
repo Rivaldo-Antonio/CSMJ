@@ -122,22 +122,24 @@
 <script type="text/javascript">
 
 
+
     $(document).ready(function(){
 
 
 
-    $('#search').keyup(function(){
+    $('#search_01').keyup(function(){
         var query = $(this).val();
+        var uri=window.location.href.substring(window.location.href.indexOf("documentos/") + 1);
 
-        console.log(query);
         if(query != '')
         {
             var _token = $('input[name="_token"]').val();
-            var url=window.location.href;
+
+
             $.ajax({
                 url:"{{ route('site.documents.result') }}",
                 method:"POST",
-                data:{query:query, _token:_token},
+                data:{query:query,uri:uri, _token:_token},
                 success:function(data){
                 $('#countryList').fadeIn();
                     $('#countryList').html(data);
@@ -147,15 +149,16 @@
     });
 
     $(document).on('click', 'li', function(){
-        $('#search').val($(this).text());
+        $('#search_01').val($(this).text());
         $('#countryList').fadeOut();
     });
 
     });
 
-    </script>
+</script>
 
-<script>
+
+
 
 
 <script type="text/javascript">
@@ -166,7 +169,6 @@
     $('#search').keyup(function(){
         var query = $(this).val();
 
-        console.log(query);
         if(query != '')
         {
             var _token = $('input[name="_token"]').val();
@@ -190,6 +192,7 @@
     });
 
     </script>
+
 
 <script>
     $(document).ready(() => {

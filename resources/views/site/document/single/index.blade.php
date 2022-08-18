@@ -27,7 +27,7 @@
 
 
 
-                    <div class="row">
+                    <div class="row mb-5">
                         <div class="col-md-8">
 
                         </div>
@@ -42,7 +42,7 @@
                                     <div class="">
 
                                         <div class="input-group">
-                                            <input  type="search" name="search" id="search" class=" form-control form-control-sm w-25" required placeholder="Pesquisar" aria-label="Search" aria-describedby="search-addon" />
+                                            <input  type="search" name="search_01" id="search_01" class=" form-control form-control-sm w-25" required placeholder="Pesquisar" aria-label="search_01" aria-describedby="search_01-addon" />
                                             <div id="countryList"></div>
                                             <button style="border-radius:5px;" type="submit" class="btn btn-sm">Pesquisar</button>
                                           </div>
