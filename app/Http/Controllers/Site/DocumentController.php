@@ -45,7 +45,7 @@ class DocumentController extends Controller
     public function find($title){
 
 
-        $response['document'] = Document::where('title','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
+        $response['document'] = Document::where('title','LIKE',"%{$title}%")->orwhere('created_at','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
 
             return view('site.document.single.index', $response);
 
