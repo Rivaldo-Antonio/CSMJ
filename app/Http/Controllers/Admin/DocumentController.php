@@ -28,6 +28,7 @@ class DocumentController extends Controller
         $response['document'] = Document::orderBy('id', 'desc')->get();
         //Logger
         $this->Logger->log('info', 'Listou Documentos');
+
         return view('admin.documents.list.index', $response);
     }
 

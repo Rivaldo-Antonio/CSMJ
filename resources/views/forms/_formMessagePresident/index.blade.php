@@ -5,8 +5,8 @@
             <h5 class="card-title">Mensagem do Presidente</h5>
             <p>Digite o corpo da matéria</p>
             <!-- Create the editor container -->
-            <textarea name="aboute" id="editor1" style="min-height:300px; min-width:100%">
-              {{ isset($aboutCsmj->aboute) ? $aboutCsmj->aboute : '' }}
+            <textarea name="information" id="editor1" style="min-height:300px; min-width:100%">
+              {{ isset($aboutCsmj->information) ? $aboutCsmj->information : '' }}
         </textarea>
         </div>
     </div>
