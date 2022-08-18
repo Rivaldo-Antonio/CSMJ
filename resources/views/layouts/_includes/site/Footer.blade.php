@@ -124,9 +124,6 @@
 
 
     $(document).ready(function(){
-
-
-
     $('#search_01').keyup(function(){
         var query = $(this).val();
         var uri=window.location.href.substring(window.location.href.indexOf("documentos/") + 1);
