@@ -21,8 +21,8 @@ class DocumentController extends Controller
     {
 
         try {
-            $response['showDocument'] = Document::orderBy('id', 'desc')->paginate(9);
-            $response['category'] = Category::where([['category', urldecode($category)]])->first();
+            $response['document'] = Document::where([['category', urldecode($category)]])->paginate(9);
+
             return view('site.document.single.index', $response);
         } catch (\Throwable $th) {
             return redirect()->route('site.home');
@@ -45,15 +45,10 @@ class DocumentController extends Controller
     public function find($title){
 
 
-        $response['document'] = Document::where('title','like',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
-
-        if(isset( $response['document'])){
+        $response['document'] = Document::where('title','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
 
             return view('site.document.single.index', $response);
-        }
-        else{
-            return redirect()->route('site.news');
-        }
+
 
     }
 
