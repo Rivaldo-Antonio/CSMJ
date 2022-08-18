@@ -25,7 +25,7 @@ class HelpController extends Controller
             'g-recaptcha-response' => 'required|recaptchav3:register,0.5'
         ]);
 
-        Mail::to("portal@csmj.ao")->send(new MailContact($request->all()));
+        Mail::to("geral@csmj.ao")->send(new MailContact($request->all()));
         return redirect()->back()->with('helpCreate', '1');
     }
 }
