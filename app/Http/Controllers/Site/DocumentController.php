@@ -47,7 +47,7 @@ class DocumentController extends Controller
 
         $response['document'] = Document::where('title','LIKE',"%{$title}%")->orwhere('created_at','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
 
-            return view('site.document.single.index', $response);
+        return view('site.document.single.index', $response);
 
 
     }
