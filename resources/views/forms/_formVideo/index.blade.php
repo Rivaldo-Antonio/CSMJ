@@ -1,11 +1,13 @@
-<div class="col-md-8">
-    <div class="row">
-    <div class="form-group col-md-6">
+
+<div class="col-md-7">
+    <div class="form-group">
         <label for="title">Titulo do Video</label>
         <input type="text" name="title" id="title" value="{{ isset($video->title) ? $video->title : '' }}"
             class="form-control border-secondary" placeholder="Titulo do Video" required>
     </div>
-    <div class="col-md-6">
+</div>
+
+    <div class="col-md-5">
         <div class="form-group">
             <label for="date">Data de gravação do Video</label>
             <input type="date" name="date" id="date" value="{{ isset($video->date) ? $video->date : '' }}"
@@ -13,8 +15,7 @@
         </div>
     </div> <!-- /.col -->
 
-</div>
-</div> <!-- /.col -->
+ <!-- /.col -->
 
 <div class="col-md-12">
     <div class="form-group">

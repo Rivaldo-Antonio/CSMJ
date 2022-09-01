@@ -36,12 +36,12 @@
                                         <i class="fa fa-clone fa-sm" aria-hidden="true"></i>
                                     </button>
                                     <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                                        <a href='{{ url("admin/video/show/{$item->id}") }}'
+                                        <a href='{{ url("admin/video-csmj/show/{$item->id}") }}'
                                             class="dropdown-item">Detalhes</a>
 
-                                        <a href='{{ url("admin/video/edit/{$item->id}") }}'
+                                        <a href='{{ url("admin/video-csmj/edit/{$item->id}") }}'
                                             class="dropdown-item">Editar</a>
-                                        <a href='{{ url("admin/video/delete/{$item->id}") }}'
+                                        <a href='{{ url("admin/video-csmj/delete/{$item->id}") }}'
                                             class="dropdown-item">Eliminar</a>
 
 

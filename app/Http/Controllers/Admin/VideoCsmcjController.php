@@ -122,7 +122,8 @@ class VideoCsmcjController extends Controller
         ]);
         //Logger
         $this->Logger->log('info', 'Editou um Video com o identificador ' . $id);
-        return redirect()->route('admin.videoCsmj.index')->with('edit', '1');
+        return redirect("admin/video-csmj/show/$id")->with('edit', '1');
+
     }
 
     /**
@@ -133,10 +134,9 @@ class VideoCsmcjController extends Controller
      */
     public function destroy($id)
     {
-
         //Logger
         $this->Logger->log('info', 'Eliminou um Video com o identificador ' . $id);
         Videocsmj::find($id)->delete();
-        return redirect()->route('admin.videoCsmj.index')->with('destroy', '1');
+        return redirect()->back()->with('destroy', '1');
     }
 }
