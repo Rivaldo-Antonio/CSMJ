@@ -32,20 +32,19 @@ class DocumentController extends Controller
 
 
 
-    public function search(Request $request){
+    public function search(Request $request,$category){
         $validation = $request->validate([
             'search_01' => 'string|min:1|max:255',
         ]);
-        return redirect("/documentos/pesquisa/$request->search_01");
+        return redirect("/documentos/pesquisa/$request->search_01/$category");
 
 
     }
 
 
-    public function find($title){
+    public function find($title,$category){
 
-
-        $response['document'] = Document::where('title','LIKE',"%{$title}%")->orwhere('created_at','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
+        $response['document'] = Document::where('title','LIKE',"%{$title}%")->where('category','LIKE',$category)->orwhere('created_at','LIKE',"%{$title}%")->orderBy('id', 'desc')->paginate(6);
 
         return view('site.document.single.index', $response);
 

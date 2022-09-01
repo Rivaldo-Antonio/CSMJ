@@ -9,11 +9,11 @@
                 <div class="row">
                     <div class="col-xl-5 col-lg-6 col-md-8">
                         <div class="hero-caption hero-caption2">
-                           
-                             
+
+
                             <h2>Documentos</h2>
-                          
-                           
+
+
                         </div>
                     </div>
                 </div>
@@ -38,8 +38,13 @@
                         <div class="col-md-4">
                             <div>
 
-                                <form action="{{ route('site.documents.search') }}" method="post">
+                                @isset($document)
+                                @foreach ($document as $item)
+
+                                <form action="{{ route('site.documents.search',$item->category) }}" method="post">
                                     @csrf
+                                    @endforeach
+                                    @endisset
                                     <div class='page test-page' >
 
 
@@ -80,10 +85,6 @@
 
                         </div>
                     </div>
-
-
-
-
 
 
                     @endforeach
