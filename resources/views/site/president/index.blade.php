@@ -45,7 +45,7 @@
                       <div class="mb-5 mb-lg-0">
                         <h3 class="">{{ $president->title }}</h3>
                           <div style="text-align:justify;" class="col-md-12 text-dark my-5">
-                            {!! html_entity_decode($president->about) !!}
+                            {!! html_entity_decode($president->information) !!}
                         </div>
 
                       </div>

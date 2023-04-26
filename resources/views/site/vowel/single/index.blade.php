@@ -10,7 +10,7 @@
                     <div class="col-xl-5 col-lg-6 col-md-8">
                         <div class="hero-caption hero-caption2">
                             @isset($vowel)
-                            <h2>Vogais-{{$vowel->name}}</h2>
+                            <h2>Vogal-{{$vowel->name}}</h2>
                             @endisset
 
 
