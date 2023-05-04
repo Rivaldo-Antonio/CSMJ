@@ -62,7 +62,7 @@
 
                             <div class="card border-0 bg-transparent">
                                 <div>
-                                    <img  class="img-fluid" src="/storage/{{$courtsFirstInstanceImage->image }}" alt="">
+                                    <img  class="img-fluid rounded" src="/storage/{{$courtsFirstInstanceImage->image }}" alt="">
                                 </div>
 
                             </div> <!-- .card -->
