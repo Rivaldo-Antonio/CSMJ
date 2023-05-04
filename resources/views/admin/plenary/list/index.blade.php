@@ -26,7 +26,7 @@
                         <tr class="text-center text-dark">
                             <td>{{ $item->id }}</td>
                             <td>{{ $item->name }} </td>
-                            <td><a href="{{ $item->file }}" target="_blank" style="text-decoration: underline;">Ler</a> </td>
+                            <td><a href="/storage/{{ $item->file }}" target="_blank" style="text-decoration: underline;">Ler</a> </td>
 
                             @csrf
                             <td>

@@ -46,7 +46,7 @@ class ImageGalleryCsmjController extends Controller
         }
         //Logger
         $this->Logger->log('info', 'Cadastrou Imagens da Galeria com o Identificador ' . $id);
-        return redirect("admin/imageNews-csmj/show/$id")->with('create_image', '1');
+        return redirect()->back()->with('create_image', '1');
     }
 
 
