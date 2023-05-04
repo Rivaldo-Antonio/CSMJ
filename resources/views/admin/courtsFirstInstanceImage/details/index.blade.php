@@ -61,8 +61,8 @@
                         <div class="card-deck mb-4">
 
                             <div class="card border-0 bg-transparent">
-                                <div class="card-img-top img-fluid rounded"
-                                    style='background-image:url("/storage/{{ $courtsFirstInstanceImage->image }}");background-position:center;background-size:cover;height:400px;'>
+                                <div>
+                                    <img  class="img-fluid" src="/storage/{{$courtsFirstInstanceImage->image }}" alt="">
                                 </div>
 
                             </div> <!-- .card -->
