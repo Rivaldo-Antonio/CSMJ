@@ -21,8 +21,7 @@ class HelpController extends Controller
             'name' => 'required|string|max:60',
             'email' => 'required|email',
             'subject' => 'required|string|max:255',
-            'msg' => 'required|string',
-            'g-recaptcha-response' => 'required|recaptchav3:register,0.5'
+            'msg' => 'required|string'
         ]);
 
         Mail::to("geral@csmj.ao")->send(new MailContact($request->all()));

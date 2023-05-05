@@ -57,16 +57,7 @@
                                         <textarea class="form-control border-secondary w-100" name="msg" cols="30" rows="9" placeholder="Mensagem"></textarea>
                                     </div>
                                 </div>
-                                <div class="form-group{{ $errors->has('g-recaptcha-response') ? ' has-error' : '' }}">
-                                    <div class="col-md-12">
-                                        {!! RecaptchaV3::field('register') !!}
-                                        @if ($errors->has('g-recaptcha-response'))
-                                            <span class="help-block">
-                                                <strong>{{ $errors->first('g-recaptcha-response') }}</strong>
-                                            </span>
-                                        @endif
-                                    </div>
-                                </div>
+                               
                             </div>
                             <div class="form-group mt-3">
                                 <button type="submit" class="button button-contactForm boxed-btn">
