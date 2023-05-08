@@ -66,7 +66,9 @@
 
                             <div class="card border-0 bg-transparent">
                                 <div class="card-img-top img-fluid rounded"
-                                    style='background-image:url("/storage/{{ $supremeCourtImage->image }}");background-position:center;background-size:cover;height:400px;'>
+                                    style='background-position:center;background-size:cover;'>
+
+                                    <img class="img-fluid rounded" src="/storage/{{ $supremeCourtImage->image }}" alt="">
                                 </div>
 
                             </div> <!-- .card -->

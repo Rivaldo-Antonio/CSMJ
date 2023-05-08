@@ -34,7 +34,7 @@ class PresidentMessageController extends Controller
     public function update(Request $request, $id)
     {
         $validation = $request->validate([
-            'information' => 'required|min:20'
+            'information' => 'required|string'
 
         ]);
 

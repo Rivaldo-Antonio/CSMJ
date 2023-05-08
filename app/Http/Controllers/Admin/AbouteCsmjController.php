@@ -35,7 +35,7 @@ class AbouteCsmjController extends Controller
     public function update(Request $request, $id)
     {
         $validation = $request->validate([
-            'aboute' => 'min:20'
+            'aboute' => 'string'
         ]);
 
         AboutCsmj::find($id)->update([

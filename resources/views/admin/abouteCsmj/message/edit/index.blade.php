@@ -6,7 +6,7 @@
         <div class="card-body">
             <h2 class="h5 page-title">
 
-                <a href="{{ route('admin.abouteCsmj.show') }}"><u>Ver Mensagem do Presidente</u> </a>
+                <a href="{{ route('admin.abouteCsmj.show') }}"><u>Ver Mensagem sobre o CSMJ</u> </a>
                 > CSMJ - Editar Mensagem do Presidente
 
             </h2>
@@ -27,7 +27,7 @@
                 class="row">
                 @csrf
                 @method('PUT')
-                @include('forms._formMessagePresident.index')
+                @include('forms._formAboutCsmj.index')
                 <div class="col-md-12">
                     <div class="form-group text-center">
                         <button type="submit" class="btn px-5 col-md-4 btn-primary">

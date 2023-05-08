@@ -40,7 +40,9 @@
                                         <h4>Foto do presidente</h4>
                                     </div>
                                     <div class="col-md-12"
-                                        style='background-image:url("/storage/{{ $presidents->file }}");background-position:center;background-size:cover; height:500px;' >
+                                        style='background-position:center;background-size:cover;' >
+
+                                        <img src="/storage/{{ $presidents->file }}" class="img-fluid rounded" alt="">
                                     </div>
 
                                 </div>
