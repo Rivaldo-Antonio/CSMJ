@@ -17,7 +17,7 @@
                                <nav>
                                    <ul id="navigation">
                                        <li><a href="{{ route('site.home') }}">Home</a></li>
-                                       <li><a href="#">CSMJ</a>
+                                       <li><a style="cursor:auto" href="#">CSMJ</a>
                                                    <ul class="submenu">
                                                     <li><a href="{{route('site.aboute')}}">Sobre o CSMJ</a></li>
                                                        <li><a href="{{route('site.president')}}">Presidente</a></li>
@@ -29,13 +29,13 @@
 
                                        <li><a href="{{ route('site.news') }}">Notícias</a></li>
 
-                                       <li><a href="#">Galeria</a>
+                                       <li><a style="cursor:auto" href="#">Galeria</a>
                                         <ul class="submenu">
                                             <li><a href="{{ route('site.gallery') }}">Imagens</a></li>
                                             <li><a href="{{ route('site.videos') }}">Vídeos</a></li>
                                         </ul>
                                     </li>
-                                       <li><a href="#">Tribunais</a>
+                                       <li><a style="cursor:auto" href="#">Tribunais</a>
                                            <ul class="submenu">
                                                <li><a href="{{route('site.supremeCourt')}}">Tribunal Supremo</a></li>
                                                <li><a href="{{route('site.courteOfRelationship')}}">Tribunais da Relação</a></li>
@@ -45,7 +45,7 @@
 
 
 
-                                       <li><a href="#">Actividades</a>
+                                       <li><a style="cursor:auto" href="#">Actividades</a>
                                                    <ul class="submenu">
                                                     <li><a href="{{ route('site.documents') }}">Documentos</a></li>
                                                     <li><a href="{{ route('site.videos') }}">Intervenções e Mensagens</a></li>
