@@ -31,7 +31,9 @@
 
                                             <div class="card border-0 bg-transparent">
                                                 <div class="card-img-top img-fluid rounded"
-                                                    style='background-image:url("/storage/{{ $gallery->cover }}");background-position:center;background-size:cover;height:400px;'>
+                                                    style='background-position:center;background-size:cover;'>
+
+                                                    <img src="/storage/{{ $gallery->cover }}" class="img-fluid rounded" alt="">
                                                 </div>
                                             </div> <!-- .card -->
                                         </div> <!-- .card-deck -->

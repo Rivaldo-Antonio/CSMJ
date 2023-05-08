@@ -40,7 +40,10 @@
                                         <h4>Foto do Secretário Executivo</h4>
                                     </div>
                                     <div class="col-md-12"
-                                        style='background-image:url("/storage/{{ $executiveSecretary->file }}");background-position:center;background-size:cover; height:500px;' >
+                                        style=';background-position:center;background-size:cover;' >
+
+                                        <img src="/storage/{{ $executiveSecretary->file }}" class="img-fluid rounded" alt="">
+
                                     </div>
 
                                 </div>

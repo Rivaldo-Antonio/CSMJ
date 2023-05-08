@@ -5,11 +5,11 @@
             <div class="container ">
                 <div class="footer-menu ">
                     <div class="row ">
-                        <div class="col-md-6 col-lg-4">
-                            <img src="/site/img/logo/icon-cmj.png " width="300 " alt="Logo" style="margin-left: -20px;">
+                        <div class="col-md-6 col-lg-4 col-12 mt-3">
+                            <img src="/site/img/logo/icon-cmj.png" width="300 " alt="Logo" style="">
                         </div>
-                        <div class="col-md-6 col-lg-4 ">
-                            <h4 class="text-white ">CSMJ</h4>
+                        <div class="col-md-6 col-lg-4 col-12 mt-3 ">
+                            <h4 class="text-white">CSMJ</h4>
 
                             <ul>
                                 <li><a href="{{ route('site.president') }} ">Presidente</a></li>
@@ -20,7 +20,7 @@
                             </ul>
 
                         </div>
-                        <div class="col-md-6 col-lg-4 ">
+                        <div class="col-md-6 col-lg-4 col-12 mt-3">
                             <h4 class="text-white ">Informações</h4>
                             <p>
                                 <ul>
@@ -41,16 +41,16 @@
             <div class="container ">
                 <div class="bottom-top ">
                     <div class="row ">
-                        <div class="col-xl-12 ">
+                        <div class="col-lg-12 col-xl-12 col-sm-4 col-md-6">
                             <div class="d-flex justify-content-between flex-wrap align-items-rigth ">
-                                <div class="footer-info-rigth d-none d-lg-block ">
+                                <div class="footer-info-rigth  d-lg-block ">
                                     <ul class="text-white">
-                                        <li>Telefone: {{ $configuration->telefone }} &nbsp;&nbsp;  | &nbsp;&nbsp; Email: {{ $configuration->email }} &nbsp;&nbsp; | &nbsp;&nbsp; <a href="{{ route('site.policyPrivacy') }}">Termos de Uso &
+                                        <li class="">Telefone: {{ $configuration->telefone }} |  Email: {{ $configuration->email }} &nbsp;&nbsp; |  <a href="{{ route('site.policyPrivacy') }}">Termos de Uso &
                                             Políticas de Privacidade</a></li>
                                     </ul>
                                 </div>
                                 <div class="footer-info-right ">
-                                    <ul class="footer-social ">
+                                    <ul class="footer-social mt-2">
 
                                         <li>
                                             <a href="javascript:trocarIdioma('pt')" data-toggle="tooltip" title="Português "><img src="/site/img/flag/pt.png " alt=" " width="20 "></a>
@@ -67,7 +67,7 @@
                 </div>
                 <div class="footer-border ">
                     <div class="row align-items-center ">
-                        <div class="col-xl-12 ">
+                        <div class="col-xl-12 col-12">
                             <div class="footer-copy-right text-center text-white">
                                 <small class="mb-0">
                                     Conselho Superior de Magistratura Judicial © Todos Direitos Reservados | By

@@ -6,7 +6,7 @@
         <div class="card-body">
             <h2 class="h5 page-title">
 
-                <a href="{{ route('admin.president.show') }}"><u>Ver Secretário Executivo</u></a>
+                <a href="{{ route('admin.executiveSecretary.show') }}"><u>Ver Secretário Executivo</u></a>
                 CSMJ - Editar Secretário Executivo
 
             </h2>

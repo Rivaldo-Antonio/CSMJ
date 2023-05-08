@@ -45,7 +45,7 @@
 
 
 
-                                       <li><a href="">Actividades</a>
+                                       <li><a href="#">Actividades</a>
                                                    <ul class="submenu">
                                                     <li><a href="{{ route('site.documents') }}">Documentos</a></li>
                                                     <li><a href="{{ route('site.videos') }}">Intervenções e Mensagens</a></li>

@@ -2533,7 +2533,7 @@ hr {
 
 .footer-wrappper {
     background: #951c12;
-    padding: 30px 88px 0 88px;
+    padding: 30px 88px 0 8px;
 }
 
 .footer-wrappper .footer-area .footer-pera p {
@@ -2558,7 +2558,6 @@ hr {
 }
 
 .footer-wrappper .footer-area .footer-menu {
-    text-align: left;
     margin-bottom: 28px
 }
 
@@ -2598,7 +2597,7 @@ hr {
 
 @media (max-width:575px) {
     .footer-wrappper .footer-area .footer-menu ul>li a {
-        padding: 11px 7px
+        padding: 11px 0px;
     }
 }
 
