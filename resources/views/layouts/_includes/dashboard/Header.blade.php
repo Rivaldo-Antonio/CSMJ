@@ -11,9 +11,9 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/site/img/logo/INSIGNIA-DAREPÚBLICA-fundo.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/site/img/logo/INSIGNIA-DAREPÚBLICA-fundo.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/site/img/logo/INSIGNIA-DAREPÚBLICA-fundo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/site/img/logo/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/site/img/logo/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/site/img/logo/favicon.png">
 
     <title>@yield('titulo')</title>
     <!-- Simple bar CSS -->
