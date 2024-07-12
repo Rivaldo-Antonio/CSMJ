@@ -10,6 +10,7 @@ use App\Models\MessagePresident;
 use App\Http\Controllers\Controller;
 use App\Models\FirstSlide;
 use App\Models\InformationNote;
+use Carbon\Carbon;
 
 class HomeController extends Controller
 {
@@ -22,6 +23,9 @@ class HomeController extends Controller
      */
     public function index()
     {
+
+        Carbon::setLocale('pt_BR');
+        $response['actualDate'] = Carbon::now()->translatedFormat('l, d \d\e F \d\e Y');
 
 
         $response['lastedslideshows'] = SlideShow::orderBy('id', 'desc')->limit(4)->get();
