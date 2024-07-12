@@ -12,8 +12,8 @@
 
         <li class="nav-item dropdown">
 
-            <a class="nav-link dropdown-toggle text-muted pr-0" href="#" id="navbarDropdownMenuLink" role="button"
-                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <a class="nav-link dropdown-toggle text-muted pr-0" href="#" id="navbarDropdownMenuLink"
+                role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                 <span class="fe fe-user fe-16"></span>
 
             </a>
@@ -42,7 +42,7 @@
             <!-- nav bar -->
             <div class="w-100  d-flex">
                 <a class="navbar-brand mx-auto  flex-fill text-center" href="{{ route('admin.home') }}">
-                    <img rel="icon" src="/site/img/logo/logo.png" style="width:220px; margin:auto" />
+                    <img rel="icon" src="/site/img/logo/icon-cmj.png" style="width:220px; margin:auto" />
 
                 </a>
             </div>
@@ -69,8 +69,6 @@
                 </ul>
 
                 @if ('Editor' == Auth::user()->level || 'Administrador' == Auth::user()->level)
-
-
                     {{-- Menu de Slideshows --}}
                     <p class="text-muted nav-heading mt-2 mb-1">
                         <span> O CSMJ</span>
@@ -128,7 +126,8 @@
 
 
                     <li class="nav-item dropdown">
-                        <a href="#plenary" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#plenary" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-file-text fe-16"></i>
                             <span class="ml-3 item-text">Plenário</span>
                         </a>
@@ -150,7 +149,8 @@
 
 
                     <li class="nav-item dropdown">
-                        <a href="#commission" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#commission" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-file-text fe-16"></i>
                             <span class="ml-3 item-text">Comissão Permanente</span>
                         </a>
@@ -188,47 +188,48 @@
                         </li>
 
 
-                    <li class="nav-item dropdown">
-                        <a href="#galleryCsmj" data-toggle="collapse" aria-expanded="false"
-                            class="dropdown-toggle nav-link">
-                            <i class="fe fe-image fe-16"></i>
-                            <span class="ml-3 item-text"> Galerias</span>
-                        </a>
-                        <ul class="collapse list-unstyled pl-4 w-100" id="galleryCsmj">
+                        <li class="nav-item dropdown">
+                            <a href="#galleryCsmj" data-toggle="collapse" aria-expanded="false"
+                                class="dropdown-toggle nav-link">
+                                <i class="fe fe-image fe-16"></i>
+                                <span class="ml-3 item-text"> Galerias</span>
+                            </a>
+                            <ul class="collapse list-unstyled pl-4 w-100" id="galleryCsmj">
 
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.create') }}">
-                                    <span class="ml-1 item-text">Cadastrar Galeria</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.index') }}">
-                                    <span class="ml-1 item-text">Listar Galerias</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.create') }}">
+                                        <span class="ml-1 item-text">Cadastrar Galeria</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pl-3" href="{{ route('admin.galleryCsmj.index') }}">
+                                        <span class="ml-1 item-text">Listar Galerias</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
 
 
-                    <li class="nav-item dropdown">
-                        <a href="#videoCsmcj" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
-                            <i class="fe fe-video fe-16"></i>
-                            <span class="ml-3 item-text"> Vídeos </span>
-                        </a>
-                        <ul class="collapse list-unstyled pl-4 w-100" id="videoCsmcj">
+                        <li class="nav-item dropdown">
+                            <a href="#videoCsmcj" data-toggle="collapse" aria-expanded="false"
+                                class="dropdown-toggle nav-link">
+                                <i class="fe fe-video fe-16"></i>
+                                <span class="ml-3 item-text"> Vídeos </span>
+                            </a>
+                            <ul class="collapse list-unstyled pl-4 w-100" id="videoCsmcj">
 
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.create') }}">
-                                    <span class="ml-1 item-text">Cadastrar Video</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.index') }}">
-                                    <span class="ml-1 item-text">Listar Vídeos </span>
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.create') }}">
+                                        <span class="ml-1 item-text">Cadastrar Video</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pl-3" href="{{ route('admin.videoCsmcj.index') }}">
+                                        <span class="ml-1 item-text">Listar Vídeos </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
                     </ul>
 
 
@@ -238,7 +239,8 @@
                     </p>
 
                     <li class="nav-item dropdown">
-                        <a href="#documents" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#documents" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-file-text fe-16"></i>
                             <span class="ml-3 item-text">Documentos</span>
                         </a>
@@ -258,7 +260,8 @@
                     </li>
 
                     <li class="nav-item dropdown">
-                        <a href="#category" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#category" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-grid fe-16"></i>
                             <span class="ml-3 item-text">Categoria de Documentos</span>
                         </a>
@@ -279,8 +282,8 @@
 
 
 
-                     {{-- Menu de Slideshows --}}
-                     <p class="text-muted nav-heading mt-2 mb-1">
+                    {{-- Menu de Slideshows --}}
+                    <p class="text-muted nav-heading mt-2 mb-1">
                         <span>Tribunal Supremo</span>
 
                     </p>
@@ -343,7 +346,8 @@
                         <ul class="collapse list-unstyled pl-4 w-100" id="courtsOfRelationshipImage">
 
                             <li class="nav-item">
-                                <a class="nav-link pl-3" href="{{ route('admin.courtsOfRelationshipImage.create') }}">
+                                <a class="nav-link pl-3"
+                                    href="{{ route('admin.courtsOfRelationshipImage.create') }}">
                                     <span class="ml-1 item-text">Cadastrar Imagem</span>
                                 </a>
                             </li>
@@ -414,7 +418,8 @@
                     </ul>
 
                     <li class="nav-item dropdown">
-                        <a href="#news" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#news" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-rss fe-16"></i>
                             <span class="ml-3 item-text">Notícias</span>
                         </a>
@@ -505,7 +510,8 @@
 
 
                     <li class="nav-item dropdown">
-                        <a href="#video" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#video" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-video fe-16"></i>
                             <span class="ml-3 item-text"> Vídeos </span>
                         </a>
@@ -523,10 +529,6 @@
                             </li>
                         </ul>
                     </li>
-
-
-
-
                 @endif
 
                 @if ('Administrador' == Auth::user()->level)
@@ -535,7 +537,8 @@
                         <span> Utilizadores</span>
                     </p>
                     <li class="nav-item dropdown">
-                        <a href="#user" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle nav-link">
+                        <a href="#user" data-toggle="collapse" aria-expanded="false"
+                            class="dropdown-toggle nav-link">
                             <i class="fe fe-user-plus fe-16"></i>
                             <span class="ml-3 item-text"> Utilizadores</span>
                         </a>
@@ -570,8 +573,6 @@
                             </a>
                         </li>
                     </ul>
-
-
                 @endif
 
             </ul>
