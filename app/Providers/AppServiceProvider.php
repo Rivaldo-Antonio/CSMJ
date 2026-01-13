@@ -26,13 +26,22 @@ class AppServiceProvider extends ServiceProvider
      *
      * @return void
      */
-    public function boot()
-    {
+   public function boot()
+{
+    Paginator::useBootstrap();
 
+    $response = [];
 
-        Paginator::useBootstrap();
+    if (Schema::hasTable('configurations')) {
         $response['configuration'] = Configuration::first();
+    }
+
+    if (Schema::hasTable('categories')) {
         $response['category'] = Category::get();
+    }
+
+    if (!empty($response)) {
         view()->share($response);
     }
+}
 }

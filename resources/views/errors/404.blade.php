@@ -29,13 +29,13 @@
                              </h5>
                              <ul class="ud-404-links">
                                  <li>
-                                     <a href="{{ route('site.home') }}">Home</a>
+                                     <a href="">Home</a>
                                  </li>
                                  <li>
-                                     <a href="{{ url('contactos') }}">Suporte</a>
+                                     <a href="">Suporte</a>
                                  </li>
                                  <li>
-                                     <a href="{{ route('site.news') }}">Últimas Notícias</a>
+                                     <a href="">Últimas Notícias</a>
                                  </li>
                              </ul>
                          </div>

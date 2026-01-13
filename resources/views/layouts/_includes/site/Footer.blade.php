@@ -12,10 +12,10 @@
                             <h4 class="text-white">CSMJ</h4>
 
                             <ul>
-                                <li><a href="{{ route('site.president') }} ">Presidente</a></li>
-                                <li><a href="{{ route( 'site.advice') }} ">Conselho/Deliberações</a></li>
-                                <li><a href="{{ route( 'site.executiveSecretary.index') }} ">Secretário Executivo</a></li>
-                                <li><a href="{{ route( 'site.vowel') }} ">Vogais</a></li>
+                                <li><a href="">Presidente</a></li>
+                                <li><a href="">Conselho/Deliberações</a></li>
+                                <li><a href=" ">Secretário Executivo</a></li>
+                                <li><a href=" ">Vogais</a></li>
 
                             </ul>
 
@@ -24,10 +24,10 @@
                             <h4 class="text-white ">Informações</h4>
                             <p>
                                 <ul>
-                                    <li><a href="{{ route( 'site.news') }} ">Notícias</a></li>
-                                    <li><a href="{{ route( 'site.gallery') }} ">Galeria</a></li>
-                                    <li><a href="{{ route( 'site.videos') }} ">Intervenções e Mensagens</a></li>
-                                    <li><a href="{{ route( 'site.documents') }} ">Documentos</a></li>
+                                    <li><a href=" ">Notícias</a></li>
+                                    <li><a href=" ">Galeria</a></li>
+                                    <li><a href="">Intervenções e Mensagens</a></li>
+                                    <li><a href=" ">Documentos</a></li>
                                 </ul>
                             </p>
                         </div>
@@ -45,7 +45,7 @@
                             <div class="d-flex justify-content-between flex-wrap align-items-rigth ">
                                 <div class="footer-info-rigth  d-lg-block ">
                                     <ul class="text-white">
-                                        <li class="">Telefone: {{ $configuration->telefone }} |  Email: {{ $configuration->email }} &nbsp;&nbsp; |  <a href="{{ route('site.policyPrivacy') }}">Termos de Uso &
+                                        <li class="">Telefone: {{ $configuration->telefone }} |  Email: {{ $configuration->email }} &nbsp;&nbsp; |  <a href="">Termos de Uso &
                                             Políticas de Privacidade</a></li>
                                     </ul>
                                 </div>
@@ -108,12 +108,15 @@
 <script src="/site/js/jquery.nice-select.min.js"></script>
 <script src="/site/js/jquery.counterup.min.js"></script>
 <script src="/site/js/waypoints.min.js"></script>
+<!--
 <script src="/site/js/contact.js"></script>
+-->
 
 <script src="/site/js/jquery.form.js"></script>
 <script src="/site/js/jquery.validate.min.js"></script>
 <script src="/site/js/jquery.ajaxchimp.min.js"></script>
 <script src="/site/js/plugins.js"></script>
+
 <script src="/site/js/main.js"></script>
 
 
@@ -134,7 +137,7 @@
 
 
             $.ajax({
-                url:"{{ route('site.documents.result') }}",
+                url:"",
                 method:"POST",
                 data:{query:query,uri:uri, _token:_token},
                 success:function(data){
@@ -157,7 +160,6 @@
 
 
 
-
 <script type="text/javascript">
 
 
@@ -170,7 +172,7 @@
         {
             var _token = $('input[name="_token"]').val();
             $.ajax({
-                url:"{{ route('site.news.result') }}",
+                url:"",
                 method:"POST",
                 data:{query:query, _token:_token},
                 success:function(data){

@@ -308,6 +308,18 @@ Route::get('admin/gallery-csmj/edit/{id}', ['as' => 'admin.galleryCsmj.edit', 'u
 Route::put('admin/gallery-csmj/update/{id}', ['as' => 'admin.galleryCsmj.update', 'uses' => 'Admin\GalleryCsmjController@update']);
 Route::get('admin/gallery-csmj/delete/{id}', ['as' => 'admin.galleryCsmj.delete', 'uses' => 'Admin\GalleryCsmjController@destroy']);
 /* end gallery */
+
+
+/* candidaturas */
+//Route::get('admin/candidaturas/show/{id}', ['as' => 'admin.candidaturas.show', 'uses' => 'Admin\CandidaturasController@show']);
+Route::get('admin/candidaturas',['as' => 'admin.candidaturas.index', 'uses' => 'Admin\CandidaturasController@list']);
+Route::get('admin/candidaturas/show/{id}', ['as' => 'admin.candidaturas.show', 'uses' => 'Admin\CandidaturasController@show']);
+
+
+
+
+/* end candidaturas */
+
          /* video csmj */
          Route::get('admin/video-csmj/index', ['as' => 'admin.videoCsmcj.index', 'uses' => 'Admin\VideoCsmcjController@list']);
          Route::get('admin/video-csmj/show/{id}', ['as' => 'admin.videoCsmcj.show', 'uses' => 'Admin\VideoCsmcjController@show']);
